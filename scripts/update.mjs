@@ -74,12 +74,19 @@ out.change = dayAgo
   : null;
 
 // 4) الأخبار من Google News (مصر، بالعربية)
+const EG_SITES = "(site:youm7.com OR site:masrawy.com OR site:ahram.org.eg OR site:elwatannews.com OR site:almasryalyoum.com OR site:shorouknews.com OR site:cairo24.com OR site:elbalad.news OR site:vetogate.com OR site:akhbarelyom.com)";
+const gq = (q) => "https://news.google.com/rss/search?q=" + encodeURIComponent(q + " when:1d") + "&hl=ar&gl=EG&ceid=EG:ar";
 const FEEDS = [
-  ["أهم الأخبار", "https://news.google.com/rss?hl=ar&gl=EG&ceid=EG:ar"],
-  ["اقتصاد", "https://news.google.com/rss/search?q=" + encodeURIComponent("مصر اقتصاد when:1d") + "&hl=ar&gl=EG&ceid=EG:ar"],
-  ["أسعار", "https://news.google.com/rss/search?q=" + encodeURIComponent("أسعار الذهب الدولار مصر when:1d") + "&hl=ar&gl=EG&ceid=EG:ar"],
-  ["رياضة", "https://news.google.com/rss/search?q=" + encodeURIComponent("الكرة المصرية when:1d") + "&hl=ar&gl=EG&ceid=EG:ar"],
+  ["أهم الأخبار", gq("مصر " + EG_SITES)],
+  ["اقتصاد", gq("(البنك المركزي المصري OR الجنيه المصري OR الحكومة المصرية OR الاقتصاد المصري)")],
+  ["أسعار", gq("أسعار الذهب الدولار مصر")],
+  ["محافظات", gq("(محافظ القاهرة OR محافظ الجيزة OR محافظ الإسكندرية OR محافظة) " + EG_SITES)],
+  ["رياضة", gq("(الدوري المصري OR الأهلي OR الزمالك OR منتخب مصر)")],
 ];
+// خبر مصري: من مصدر مصري أو عنوانه عن مصر
+const EG_SRC = /اليوم السابع|مصراوي|الأهرام|الوطن|المصري اليوم|الشروق|القاهرة 24|صدى البلد|فيتو|الدستور|أخبار اليوم|البوابة|الفجر|الأسبوع|مدى مصر|المال|البورصة|اليوم الجديد|الطريق|المصريون|بلدنا اليوم|الجمهورية|الأخبار/;
+const EG_WORD = /مصر|المصري|المصرية|القاهرة|الجيزة|الإسكندرية|محافظ|السيسي|مدبولي|الجنيه|الأهلي|الزمالك|الصاغة|قناة السويس|البنك المركزي/;
+const isEgypt = (title, source) => EG_SRC.test(source || "") || EG_WORD.test(title);
 const decode = (s) =>
   s.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, "$1")
     .replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
@@ -98,7 +105,7 @@ for (const [cat, url] of FEEDS) {
       const source = tag(it, "source");
       if (source && title.endsWith(" - " + source)) title = title.slice(0, -(source.length + 3));
       const key = title.replace(/\s+/g, " ").slice(0, 60);
-      if (!title || seen.has(key)) continue;
+      if (!title || seen.has(key) || !isEgypt(title, source)) continue;
       seen.add(key);
       const link = tag(it, "link");
       news.push({ cat, title, source, url: /^https:\/\//.test(link) ? link : "", t: new Date(tag(it, "pubDate") || now).toISOString() });
