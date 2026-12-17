@@ -95,7 +95,7 @@ const tag = (x, t) => decode((x.match(new RegExp(`<${t}[^>]*>([\\s\\S]*?)</${t}>
 
 // يقرأ مجموعة خلاصات ويرجع أخباراً بدون تكرار
 const seen = new Set();
-async function collect(feeds, { per = 3, filter = isEgypt, maxAgeDays = 2 } = {}) {
+async function collect(feeds, { per = 3, filter = isEgypt, maxAgeDays = 2, must = null } = {}) {
   const list = [];
   for (const [cat, url, n0] of feeds) {
     try {
@@ -104,7 +104,7 @@ async function collect(feeds, { per = 3, filter = isEgypt, maxAgeDays = 2 } = {}
       let n = 0;
       for (const it of items) {
         if (n >= (n0 || per)) break;
-        let title = tag(it, "title");
+        let title = tag(it, "title").replace(/\s+/g, " ").trim();
         const source = tag(it, "source");
         if (source && title.endsWith(" - " + source)) title = title.slice(0, -(source.length + 3));
         const key = title.replace(/\s+/g, " ").slice(0, 60);
@@ -112,6 +112,9 @@ async function collect(feeds, { per = 3, filter = isEgypt, maxAgeDays = 2 } = {}
         // تجاهل صفحات الأقسام (عنوان أقل من 5 كلمات) والأخبار القديمة
         if (!title || title.split(/\s+/).length < 5 || seen.has(key) || (filter && !filter(title, source))) continue;
         if (now - t > maxAgeDays * 86400e3) continue;
+        // عربي فقط، ومن غير منشورات السوشيال ميديا
+        if (!/[\u0600-\u06FF]{3}/.test(title) || /facebook|youtube|tiktok|instagram|^x$/i.test(source)) continue;
+        if (must && !must.test(title)) continue;
         seen.add(key);
         const link = tag(it, "link");
         list.push({ cat, title, source, url: /^https:\/\//.test(link) ? link : "", t: t.toISOString() });
@@ -136,14 +139,14 @@ if (news.length >= 4) {
 const gw = (q, d) => "https://news.google.com/rss/search?q=" + encodeURIComponent(q + ` when:${d}d`) + "&hl=ar&gl=EG&ceid=EG:ar";
 const SECTIONS = {
   law: [
-    ["قانون العمل", gw("(قانون العمل OR وزارة العمل OR علاقات العمل) مصر", 7)],
-    ["التأمينات", gw("(التأمينات الاجتماعية OR قانون التأمينات OR المعاشات OR هيئة التأمين الاجتماعي) مصر", 7)],
-    ["تشريعات", gw("(مجلس النواب يوافق OR قرار جمهوري OR قانون جديد OR اللائحة التنفيذية) مصر", 7)],
+    ["قانون العمل", gw('("قانون العمل" OR "وزارة العمل" OR "علاقات العمل") مصر', 7)],
+    ["التأمينات", gw('("التأمينات الاجتماعية" OR "قانون التأمينات" OR "هيئة التأمين الاجتماعي" OR المعاشات) مصر', 7)],
+    ["تشريعات", gw('("مجلس النواب يوافق" OR "قانون جديد" OR "اللائحة التنفيذية" OR "مشروع قانون") مصر', 7)],
   ],
   hr: [
     ["الأجور", gw("(الحد الأدنى للأجور OR العلاوة الدورية OR زيادة المرتبات OR الأجور) مصر", 7)],
     ["التوظيف", gw("(فرص عمل OR وظائف OR التوظيف OR سوق العمل) مصر", 7)],
-    ["الموارد البشرية", gw("(الموارد البشرية OR بيئة العمل OR الإجازات الرسمية OR التدريب المهني) مصر", 7)],
+    ["الموارد البشرية", gw('("الموارد البشرية" OR "بيئة العمل" OR "الإجازات الرسمية" OR "التدريب المهني") مصر', 7)],
   ],
   tech: [
     ["الذكاء الاصطناعي", gw("الذكاء الاصطناعي", 3), 3],
@@ -152,9 +155,15 @@ const SECTIONS = {
   ],
 };
 const SEC_FILTER = { law: isEgypt, hr: isEgypt, tech: null };
+// كلمات لازم تكون في عنوان الخبر عشان يدخل القسم
+const SEC_MUST = {
+  law: /قانون|تشريع|التأمين|تأمينات|معاش|النواب|لائحة|قرار وزاري|العمال|علاقات العمل/,
+  hr: /أجور|الأجر|مرتب|رواتب|توظيف|وظائف|فرص عمل|العمال|العاملين|الموارد البشرية|علاوة|إجاز|تدريب|سوق العمل|التعيين|الموظفين/,
+  tech: /ذكاء|اصطناعي|تقني|تكنولوجيا|رقمي|اتصالات|برمج|بيانات|سيبراني|إنترنت|OpenAI|Google|Microsoft|Apple|Nvidia|Anthropic|ChatGPT|جوجل|مايكروسوفت|آبل|إنفيديا|أوبن إيه آي/,
+};
 out.sections = out.sections || {};
 for (const [k, feeds] of Object.entries(SECTIONS)) {
-  const list = await collect(feeds, { per: 2, filter: SEC_FILTER[k], maxAgeDays: 10 });
+  const list = await collect(feeds, { per: 2, filter: SEC_FILTER[k], maxAgeDays: 10, must: SEC_MUST[k] });
   if (list.length >= 3) out.sections[k] = list.slice(0, 6);
   else log("section kept old:", k, list.length);
 }
