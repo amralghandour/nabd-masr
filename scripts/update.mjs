@@ -45,8 +45,13 @@ try {
   const g = await get("https://api.gold-api.com/price/XAU");
   const oz = Number(g.price);
   if (!oz || !egp) throw new Error("no price");
-  const g24 = (oz / OZ) * egp;
+  // فرق السوق المحلي: أسعار الصاغة في مصر أعلى من السعر العالمي المحوّل.
+  // القيمة في data.json (goldPremium) ويمكن تعديلها يدوياً.
+  const prem = Number(old.goldPremium) > 0.8 && Number(old.goldPremium) < 1.3 ? Number(old.goldPremium) : 1;
+  const g24 = (oz / OZ) * egp * prem;
+  if (old.gold?.premium !== prem) out.history = [];
   out.gold = {
+    premium: prem,
     ounce_usd: round(oz, 1),
     k24: round(g24),
     k21: round(g24 * 0.875),
@@ -61,7 +66,7 @@ try {
 }
 
 // 3) سجل 48 ساعة لحساب التغير اليومي
-out.history = (old.history || []).filter((h) => now - new Date(h.t) < 48 * 3600e3);
+out.history = (out.history || old.history || []).filter((h) => now - new Date(h.t) < 48 * 3600e3);
 if (out.gold?.k21 && out.usd?.rate) out.history.push({ t: now.toISOString(), k21: out.gold.k21, usd: out.usd.rate });
 const dayAgo = out.history.find((h) => now - new Date(h.t) <= 24 * 3600e3 + 1800e3);
 out.change = dayAgo
