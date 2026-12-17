@@ -230,6 +230,7 @@ async function realUrl(gn) {
     body: "f.req=" + encodeURIComponent(JSON.stringify(req)),
     signal: AbortSignal.timeout(12000),
   });
+  if (!r.ok) throw new Error("status " + r.status);
   const txt = await r.text();
   const u = JSON.parse(JSON.parse(txt.split("\n\n")[1])[0][2])[1];
   if (!/^https?:\/\//.test(u)) throw new Error("bad decode");
@@ -279,20 +280,33 @@ for (const n of all) {
 }
 const stat = { todo: todo.length, decoded: 0, fetched: 0, ok: 0, fail: {} };
 const fail = (why) => (stat.fail[why] = (stat.fail[why] || 0) + 1);
-const queue = todo.slice(0, 40);
-await Promise.all(Array.from({ length: 5 }, async () => {
+const urlCache = old.gurl || {};
+out.gurl = {};
+for (const n of all) { const k = n.title.slice(0, 60); if (urlCache[k]) out.gurl[k] = urlCache[k]; if (out.sums[k]?.u) out.gurl[k] = out.sums[k].u; }
+const queue = todo.slice(0, 25);
+let throttled = false;
+await Promise.all(Array.from({ length: 3 }, async () => {
   for (let n; (n = queue.shift()); ) {
     const k = n.title.slice(0, 60);
     try {
-      const u = n.url ? await realUrl(n.url) : "";
+      let u = out.gurl[k];
+      if (!u) {
+        if (throttled || !n.url) { fail("skipped"); continue; }
+        u = await realUrl(n.url);
+        await new Promise((r) => setTimeout(r, 400));
+      }
       if (!u || /news\.google\.com/.test(u)) { fail("decode"); continue; }
       stat.decoded++;
-      n.src = u;
+      out.gurl[k] = u;
       const { text } = await getText(u);
       stat.fetched++;
       const s = summarize(text, n.title);
-      if (s) { n.sum = s; stat.ok++; out.sums[k] = { s, u }; } else { fail("extract"); out.sums[k] = { s: "", u, tries: (cache[k]?.tries || 0) + 1 }; }
-    } catch (e) { fail(e.message.slice(0, 30)); }
+      if (s) { n.sum = s; stat.ok++; out.sums[k] = { s, u }; }
+      else { fail("extract"); out.sums[k] = { s: "", u }; }
+    } catch (e) {
+      if (/429/.test(e.message) && !out.gurl[k]) throttled = true;
+      fail(e.message.slice(0, 30));
+    }
   }
 }));
 out.sumStat = stat;
