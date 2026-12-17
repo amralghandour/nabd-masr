@@ -118,6 +118,36 @@ dialog::backdrop{background:#060d22b3}
 @media(max-width:600px){.app{grid-template-columns:1fr;justify-items:center;text-align:center}.qrw{width:180px}}
 .dqr{display:flex;gap:14px;align-items:center;margin-top:14px}
 .dqr .qrw{width:130px;flex:none;padding:6px}
+.nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 18px 10px;max-width:1240px;margin:0 auto}
+.nav a{flex:none;color:#d5ddf2;text-decoration:none;font-size:15px;font-weight:600;padding:8px 14px;border-radius:99px;background:#ffffff10;min-height:40px;display:inline-flex;align-items:center}
+.nav a:hover{background:#ffffff22;color:#fff}
+.wx{display:grid;gap:18px;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+@media(max-width:820px){.wx{grid-template-columns:1fr}}
+.wnow{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.wnow svg{width:86px;height:86px;flex:none}
+.wt{font:800 clamp(44px,6vw,60px)/1 Cairo,sans-serif}
+.wd{font-size:18px;font-weight:700}
+.wm{color:var(--mute);font-size:14px;display:flex;gap:14px;flex-wrap:wrap;margin-top:4px}
+.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.day{border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;font-size:14px}
+.day svg{width:36px;height:36px;display:block;margin:4px auto}
+.day b{display:block}
+.cities{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.city{border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;align-items:center;gap:10px}
+.city svg{width:40px;height:40px;flex:none}
+.city b{display:block;font-size:15px}
+.city span{color:var(--mute);font-size:13px}
+.city .tt{margin-inline-start:auto;font:800 24px/1 Cairo,sans-serif}
+.list{display:grid;gap:0}
+.li{display:grid;gap:2px;padding:12px 0;border-top:1px solid var(--line)}
+.li:first-child{border-top:0}
+.li a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;line-height:1.5}
+.li a:hover{text-decoration:underline}
+.li small{color:var(--mute);font-size:13px}
+.li .tag{margin-bottom:2px}
+.secs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.secs .card h2{font-size:22px}
+@media(max-width:700px){.bar{position:static}html{scroll-padding-top:12px}#inst{min-height:38px;font-size:14px}}
 /* footer */
 footer{margin-top:44px;background:var(--band);color:#b9c4e3;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding-block:26px}
@@ -140,6 +170,7 @@ footer p{margin:3px 0;max-width:70ch}
   <span class="pill" id="lv"><span class="dot"></span><span id="lvt">جاري التحميل</span></span>
   <button class="ghost" id="inst">ثبّت التطبيق</button>
  </div>
+ <nav class="nav" aria-label="أقسام الصفحة"><a href="#prices">الأسعار</a><a href="#weather">الطقس</a><a href="#news-sec">الأخبار</a><a href="#law">القوانين والتأمينات</a><a href="#hr">الموارد البشرية</a><a href="#tech">التكنولوجيا والذكاء الاصطناعي</a></nav>
 </div>
 
 <header class="hero">
@@ -155,7 +186,7 @@ footer p{margin:3px 0;max-width:70ch}
 </header>
 
 <main class="wrap">
- <div class="grid">
+ <div class="grid" id="prices">
   <div class="card">
    <h2><span class="ic" style="background:#c9a22722"><svg viewBox="0 0 24 24"><path d="M2 19h20l-2.5-6h-15z" fill="#c9a227"/><path d="M6 12h12l-2-5H8z" fill="#e2c35a"/></svg></span>الذهب</h2>
    <p class="note">سعر الجرام التقديري في الصاغة بالجنيه، بدون المصنعية</p>
@@ -172,11 +203,29 @@ footer p{margin:3px 0;max-width:70ch}
    <div id="fuel"></div>
   </div>
  </div>
+ <section id="weather">
+  <div class="sh"><h2>الطقس</h2><span class="note" id="wwhen"></span></div>
+  <div class="card wx">
+   <div>
+    <div class="wnow" id="wnow"></div>
+    <div class="days" id="wdays"></div>
+   </div>
+   <div class="cities" id="wcities"></div>
+  </div>
+ </section>
 
- <section>
+ <section id="news-sec">
   <div class="sh"><h2>أهم الأحداث في مصر</h2><span class="note" id="nwhen"></span></div>
   <div class="chips" id="chips" role="toolbar" aria-label="تصنيف الأخبار"></div>
   <div class="news" id="news"></div>
+ </section>
+
+ <section>
+  <div class="secs">
+   <div class="card" id="law"><h2>القوانين والتأمينات</h2><p class="note">قانون العمل والتأمينات الاجتماعية وأحدث التشريعات المصرية</p><div class="list" id="s-law"></div></div>
+   <div class="card" id="hr"><h2>الموارد البشرية في مصر</h2><p class="note">الأجور والتوظيف وسوق العمل وآخر التحديثات</p><div class="list" id="s-hr"></div></div>
+   <div class="card" id="tech"><h2>التكنولوجيا والذكاء الاصطناعي</h2><p class="note">آخر أخبار الذكاء الاصطناعي وتكنولوجيا المعلومات</p><div class="list" id="s-tech"></div></div>
+  </div>
  </section>
 
  <section class="app" id="app">
@@ -197,7 +246,7 @@ footer p{margin:3px 0;max-width:70ch}
  <div class="wrap">
   <div>
    <p>الأسعار استرشادية وتتحدث تلقائياً كل 30 دقيقة. الذهب محسوب من سعر الأوقية العالمي وسعر الصرف مع إضافة فرق السوق المحلي، وقد يختلف قليلاً من تاجر لآخر. تأكد منها قبل أي تعامل.</p>
-   <p>أسعار الوقود يحددها قرار لجنة التسعير التلقائي للمنتجات البترولية، ولا تتغير يومياً. الأخبار المصرية من Google News ومصادر مصرية.</p>
+   <p>أسعار الوقود يحددها قرار لجنة التسعير التلقائي للمنتجات البترولية، ولا تتغير يومياً. الأخبار من Google News ومصادر مصرية، والطقس من Open-Meteo.</p>
   </div>
   <div class="sig">
    <small>تصميم وإعداد</small>
@@ -257,7 +306,30 @@ function render(){
  $("news").innerHTML=news.filter(n=>cat==="الكل"||n.cat===cat).map(n=>{const l=safe(n.url);return `<article class="n"><span class="tag">${esc(n.cat)}</span><h3>${esc(n.title)}</h3><p>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</p>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">اقرأ الخبر ←</a>`:""}</article>`}).join("");
  $("nwhen").textContent=data.at?"آخر تحديث: "+when(data.at):"";
  const fresh=data.at&&Date.now()-new Date(data.at)<90*60000;
- $("lv").classList.toggle("on",!!fresh);$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
+ $("lv").classList.toggle("on",!!fresh);renderWx();renderSecs();$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
+}
+
+const WX={0:["صحو","sun"],1:["صحو غالباً","sun"],2:["غائم جزئياً","part"],3:["غائم","cloud"],45:["شبورة","fog"],48:["شبورة","fog"],51:["رذاذ خفيف","rain"],53:["رذاذ","rain"],55:["رذاذ كثيف","rain"],56:["رذاذ متجمد","rain"],57:["رذاذ متجمد","rain"],61:["أمطار خفيفة","rain"],63:["أمطار","rain"],65:["أمطار غزيرة","rain"],66:["أمطار متجمدة","rain"],67:["أمطار متجمدة","rain"],71:["ثلوج","cloud"],73:["ثلوج","cloud"],75:["ثلوج","cloud"],77:["ثلوج","cloud"],80:["زخات أمطار","rain"],81:["زخات أمطار","rain"],82:["زخات غزيرة","rain"],95:["عواصف رعدية","storm"],96:["عواصف رعدية","storm"],99:["عواصف رعدية","storm"]};
+const SUN='<circle cx="24" cy="24" r="9" fill="#f5b301"/><g stroke="#f5b301" stroke-width="3" stroke-linecap="round"><path d="M24 5v5M24 38v5M5 24h5M38 24h5M10.6 10.6l3.5 3.5M33.9 33.9l3.5 3.5M10.6 37.4l3.5-3.5M33.9 14.1l3.5-3.5"/></g>';
+const CL=(x=0,y=0,c="#9aa9c9")=>`<path transform="translate(${x} ${y})" d="M14 36h20a8 8 0 0 0 0-16 11 11 0 0 0-21-2A8 8 0 0 0 14 36z" fill="${c}"/>`;
+const ICON={sun:SUN,part:'<g transform="translate(-6 -6) scale(.8)">'+SUN+'</g>'+CL(2,4),cloud:CL(0,2),fog:CL(0,-4)+'<g stroke="#9aa9c9" stroke-width="3" stroke-linecap="round"><path d="M8 40h30M12 45h24"/></g>',rain:CL(0,-4,"#7f90b8")+'<g stroke="#3d8bfd" stroke-width="3" stroke-linecap="round"><path d="M16 38l-2 6M24 38l-2 6M32 38l-2 6"/></g>',storm:CL(0,-4,"#6b7aa0")+'<path d="M25 33l-6 9h5l-3 7 8-10h-5l3-6z" fill="#f5b301"/>'};
+const ic=c=>`<svg viewBox="0 0 48 48" aria-hidden="true">${ICON[(WX[c]||["","cloud"])[1]]}</svg>`;
+const wl=c=>(WX[c]||["—"])[0];
+function renderWx(){
+ const w=data.weather;if(!w||!w.cities?.length){$("weather").hidden=true;return}
+ $("weather").hidden=false;
+ const c=w.cities[0];
+ $("wnow").innerHTML=`${ic(c.code)}<div><div class="wd">${esc(c.name)} الآن</div><div class="wt"><bdi>${num(c.temp)}°</bdi></div><div class="wd">${wl(c.code)}</div><div class="wm"><span>الإحساس ${num(c.feels)}°</span><span>الرطوبة ${num(c.hum)}%</span><span>الرياح ${num(c.wind)} كم/س</span><span>العظمى <bdi>${num(c.max)}°</bdi></span><span>الصغرى <bdi>${num(c.min)}°</bdi></span></div></div>`;
+ $("wdays").innerHTML=(c.days||[]).slice(1,4).map(d=>`<div class="day"><b>${new Date(d.d+"T12:00:00").toLocaleDateString("ar-EG",{weekday:"long"})}</b>${ic(d.code)}${wl(d.code)}<br><bdi>${num(d.max)}°</bdi> / <bdi>${num(d.min)}°</bdi>${ok(d.rain)&&d.rain>=20?`<br><small>أمطار ${num(d.rain)}%</small>`:""}</div>`).join("");
+ $("wcities").innerHTML=w.cities.slice(1).map(x=>`<div class="city">${ic(x.code)}<div><b>${esc(x.name)}</b><span>${wl(x.code)}<br><bdi>${num(x.max)}°</bdi> / <bdi>${num(x.min)}°</bdi></span></div><span class="tt"><bdi>${num(x.temp)}°</bdi></span></div>`).join("");
+ $("wwhen").textContent=w.at?"آخر تحديث: "+ago(w.at):"";
+}
+function renderSecs(){
+ const S=data.sections||{};
+ for(const k of["law","hr","tech"]){
+  const l=S[k]||[];
+  $("s-"+k).innerHTML=l.length?l.map(n=>{const u=safe(n.url);return `<div class="li"><span class="tag">${esc(n.cat)}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:`<b>${esc(n.title)}</b>`}<small>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</small></div>`}).join(""):'<p class="note">الأخبار هتظهر هنا مع أول تحديث.</p>';
+ }
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;render()}});
 
