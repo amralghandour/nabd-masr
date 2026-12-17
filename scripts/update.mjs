@@ -268,7 +268,7 @@ function summarize(html, title) {
   if (s.length < 70 || !/[\u0600-\u06FF]{3}/.test(s)) return "";
   return twoLines(s);
 }
-// Claude Haiku 5.5 (اختياري): لو فيه ANTHROPIC_API_KEY في أسرار الريبو، يلخّص نص المقال بالذكاء الاصطناعي؛ غير كده الملخص المجاني
+// Claude Haiku 5.5 (اختياري، يشتغل بالمفتاح): لو فيه ANTHROPIC_API_KEY في أسرار الريبو، يلخّص نص المقال بالذكاء الاصطناعي؛ غير كده الملخص المجاني
 let ai = null;
 if (process.env.ANTHROPIC_API_KEY) {
   try { const { default: Anthropic } = await import("@anthropic-ai/sdk"); ai = new Anthropic(); }
