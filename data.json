@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T18:07:52.828Z",
+ "at": "2026-12-17T18:08:51.227Z",
  "usd": {
   "rate": 54.2
  },
@@ -27,15 +27,15 @@
  ],
  "gold": {
   "premium": 1.028,
-  "ounce_usd": 3711.4,
-  "k24": 6649,
-  "k21": 5818,
-  "k18": 4987,
-  "k14": 3889,
-  "pound": 46541
+  "ounce_usd": 3702.6,
+  "k24": 6633,
+  "k21": 5804,
+  "k18": 4975,
+  "k14": 3880,
+  "pound": 46431
  },
  "change": {
-  "k21": 4,
+  "k21": -10,
   "usd": 0,
   "since": "2026-12-17T18:02:06.682Z"
  },
@@ -59,6 +59,11 @@
    "t": "2026-12-17T18:07:52.828Z",
    "k21": 5818,
    "usd": 54.2
+  },
+  {
+   "t": "2026-12-17T18:08:51.227Z",
+   "k21": 5804,
+   "usd": 54.2
   }
  ],
  "fuel": {
@@ -77,13 +82,6 @@
    "source": "يلاكورة",
    "url": "https://news.google.com/rss/articles/CBMi2gRBVV95cUxOLVlrYlIxTEFPQWlDUkZKeU1RWlJ6cGd4MVZPdHQwcDU2TE5ZRHdQZWh6Vkl2XzhTbDV2ZVZ0SXFrZzBDeXY1RlBaX0NSUDdDQW4wNnZBR09QeVp2S0pwN2dXanM0bFptYjl5Und6dFZSdWNpbVpMWktISTM5VjJqclVzaU03TmpuZFVZVmtKdTk4ZFNwbHJfT3ltbUc0bGJwc183eUdKb3RPcmktaWRubHhybXNxM2FSYWlZOUdOTWhuVXdpZlo5Tm54VjRuWm1uNnZjLS1RZmRkOFJvaVEtbjZuVk9lQWViZktYOVJKVWl4cjlDcWZjYkRIVkZvWjl4Q1pQWTJLb0ZHRW5RRE05MVlVOEdKeUcxa3E5dkg3Q1ltSmp6ejRMTXVHczN2NXdpSHN4emwzQjliakx4MEtuVzM3RE5obDZReE92anEwQ2JNTE4xRjRDVC1JcVQ3Rk1fVDVtcGFWM0ltZTZieXhiNnpPLVY0aWQxU0RMT2wzbzJtWnRnYTNoYWctY3ZqZ0xWY3Nza2Uza0tJd3hOV3FONF9mUUZDcXVZWG91dlkxNGt0Q1RFSF9hNFFMbmpqY3A0THpmTlF1V2NDSDRVYnZqUHFpeVNIZ2lKOG9iYXdURG9vNERPZVBDZzlkU1pEcWUyU0VSRVlRNkhUZDZCMnhXc0MtdHdHM1RlSmZoMVF6ZnBYUkY2U1RmQTFIZmR1eGNVOGRER2hBQWVTazRkc0ZCaDR1OUpVVXdKX1dhRlNRUXRSUFhYd1hVRkNiVzlYRllZaFNMVWEwS0otUdIB3wRBVV95cUxQekNidFpXYzdPckxtUWQtYzV2Wi0xWWJyLThrYU0xQzRkU3pxWlRhN2xKWm9DNEpsZ09UQ0c5V1FpVy1FZlBLUUNfem5jQXNfcUQ0VHNGenBfS1lxaENxYkpfaks3c1lCSmtYQTdWLTI5OXh0NDRQUVVIVVl2VGxKaTZpZDdldnpfUE1HU1AzckU3TWRmdGY0b2F2bFplWVhDYzNYTlUyU3dmTnZINjg0bXkwc0JjdnhBUkw0RDg5SkREbnhfV0g5c0FabHB0cjlucWl6QVJPQzBzY1RBS3hIQVFmVGxELXc4U0VJcFNMS3FyeDhfZlpSRlZyZ3Y4eDBkRzlHTms2d0poR2VYMWhJWWJxelp6RjVkUUhma3VHZ2lYN0VyenMxTEJ3aWhXNmhCdHFOcnBQU200ZHZQeWV5MnpxSVh2akgxMW8xRlhUQ1pmVWhfNkF3OTdEX1FIbE5PWTg0MmozQjQ5RHA1UEY3YVJnOXQzZ2kwLUl4Ym16bkZKM0g5cjJub1pyR0tHN3RONVc0Sk8wMnM0bHMwVHVFRkR0OGN5SG1hUVZRbFl2b1MzQndLU21SRm9LcFVXUkxBaGxCb2VGOTRnNjBSS0JQbkUyWUFJZ05lSW5LUFNZUlB5NFMtVEUtZE10Q29BMTNnMEpxcEtnVzRLTUlKZUNtY1Q1LXVkRExkSDJfYmJ2amM4ZmpodnpUNkR0bmxhR0U3R1pTZF9jaXBQVlZyOG1NUXZON1JaNURMcEh0YkVFS0prelNUcUVBY2ZzV0lEZlNyOHo3YXlxQWJyeGJCUDNZ?oc=5",
    "t": "2026-12-17T17:28:00.000Z"
-  },
-  {
-   "cat": "أهم الأخبار",
-   "title": "سفير مصر ببيروت يستقبل مجموعة من الكوادر المصرية العاملة بمكاتب الأمم المتحدة ووكالاتها المتخصصة في لبنان",
-   "source": "بوابة الأهرام",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNjZTQlNiWU5aRE1PS0tnUC13MzNTblQwQlVLRmpIUnhVdG45YzJqeGktTTc5ejNUS0Z4akFpeHJVZWptOVpPNEx1S3ZMRFF4WDAtODBB?oc=5",
-   "t": "2026-12-17T16:55:00.000Z"
   },
   {
    "cat": "اقتصاد",
@@ -171,76 +169,76 @@
   },
   {
    "cat": "أهم الأخبار",
+   "title": "QNB مصر يوقع بروتوكولاً مع تنمية المشروعات بـ300 مليون جنيه لتمويل المشروعات الصغيرة والمتوسطة",
+   "source": "Masrawy",
+   "url": "https://news.google.com/rss/articles/CBMi3wRBVV95cUxPWUxCSk10UGhJMDIxSXhmOUFfV2VVbVFnM0JVNHhnYXJzSGdSN2taUGp0VXdlcEpvT0FoN0M3Y2hVNUljb0c1M0dPeEpianVkZTNpWFBmcjF5MkNKZThNZS1sTzRuRnpDa01YSkpQdjlGdjB3R2s0cVV0Qnd0Z0J2aXQyT0lNcEZlR0JTdEF1TjJLN3UtWWQ2R2MzSTZaV1BlWTVNSEpySzFJdUl5VTFrbWlvcUN1MGduSmRQUzdoNjRxTm9uY2RUeGtrSExNSlZoS2hlOG01LTBya2tLbzVuYXJ3aklaYnVnaWtBU3hkME9xc0xsQWJhUmJaSjBQeENBWURFQVpDNDZZbEhnaGk3dDFSMTAweWtldWVDdWkwZUM3ZVE5bzFxc2JSOHNLZW1LYnZ5UlhwYXA2TXdCOEpTejZyNC1ZajQtYnF3NmRaOEstQkZid3ZCN3o5MVVfTTgtYjViVVdtTG1fbTEyYkE3R0pMUV9yLXY4bFdwOFhKVkpoem52QmR1OXdHZHVuUWhtR3FnZnhmYzIxZHdkRjVnXzM0Z3NLZ3I5QUhnNlFMZWUtNGlnVWYxVWVLWnNnUFVBMGxBeXIxUzFGZ1pLMHJQUDhhMkRHYk5OQnRYNGZwUHZzU0czOHVzNnM0aXh0eC1oYkJCbUVfS2prdG5YNU5xRTZSS2tXckFDLUxwMl9NNDB1TElGWUNhRHI5Tjh2Y1pFQkM0aVlNeEowcTlKd3ZZa29HVEY3RUg1U254ZDhkb3pHSGp5ODlNemxsSG45SkpjNDlncHFTWW1CdlJyUTlB0gHnBUFVX3lxTFBoRENkNUVNcm54MmRSeDBPdHFncVh6cUJiOExUYXlIc2lMSkk5RTFoRlBTUVJuaVFfc1o0ZnU3SUdZY3pvakFkWWxmVHNILXF6V3pGc2wtVER5Nzdxckdocy1BZnR6cXJwQmtrWjA5XzM0U2R5amlibWpJR09naWEycTA0eHotbUJjTExpMVN2d1ZBXzBrOWIyd0hVdFQxTFpFZjB4SmwxTTZzSTlja2lGRlZmR1FXVlNqbHFTUEFqNXBTclE3WnNldnBEX3lYQTdmVnNYaHZtZzFjWFlvaDlKaDR6Y09SdDkwaDBzeXFrVVkxbWhjVUk0WWdvNDFjNUtwbXFmWEFGeHQxVTR2cUFhdklwbmFNYW9GcG1Yd2xyZ25XcGZoeUp4YXQ0M2ItcUlGRm1FSDFYT0ZoWVhfMjFseHlZSjFxRWFWSWF2MWlFdTQ5aDhtU2tLbkJldTkxclJMcHl0NGJabFpoMXl4YmtwWTRlbldva05pYUQ4dlZvUUNlZDRWMFFseEp5dVlHa0Y0Yl9JbTRWZXpEaWFSa1ZDRnBjSE9NbzVaMzJ5Z29NTDJUVm9CTHhOSDZ5TFp6NDJyOE1oem9MejViM21rd0VjYklwNHRIQ1F1NmhXbWxPckdDSEN5VUtrMXpGT0pRelZOSW00Rm0tRlRtN2NCbVEyRDZUZzVSUHpHVkFsZTd3NGhiN2ljNS0wb1g2a2JleGc0aHBmcjlFaEpOSXJEdVF0dVk0TkdSMjQtS1lmM05ONWplUVRvLUh3bTRzLThBVUExbzNaRkpJVUNrckQxQjlKbXFBNEdmSnE3Q3BEX1NGeXJJT2ZVRjJHRlU4OUhfbFFZZ3d5dkhQNlJFYTBKcWZmdmNRdXplQnA5NUk4eHVYU0F3cmlUUm5XQkpoOGc4aW9uRzN5YVRNQkNoVmFxa1dEWEN0LUU3QzB3dTVGdWNDcHB3WHRqUlA2RWdtS3J2TFlJbDlOUXhR?oc=5",
+   "t": "2026-12-17T09:49:10.000Z"
+  },
+  {
+   "cat": "أهم الأخبار",
    "title": "مدبولى يتابع تنفيذ البنية التحتية لمشروعات الاستدامة الزراعية لمستقبل مصر",
    "source": "اليوم السابع",
    "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPQ1pvS2tRWXc1N3NxVnB6YUE3WWVST2FMNy13TmktanZRWFFhTWNOM1I2a3JMWUdfUmV1Z0dGNWYzTVhBYUxmMzZWdm9JTFdIV0pDb1RvWFVxUEplVEFrQ3pWSzRzeWRBMDctMVRPdmJfLU1jVlJIdU5oUTB3bTBOQU1oZDhEVXVFUzF4eWZ3bU5DRUcxWXAtYTUzUWVWdVd0UzBrUUYyLUV4V2pLdk50ZlpMQlBhNldWSVBYNEt3OWRIM0ZDX2hVWW5nMy03QjJpMnVBY1FncF94aWg5d21QdUpfa0JZQmp6N3hDLXBFVXVsazEtX3FLMFJ6dm9OWlg5MjhacXJOMjZTMFd6UlBzQXI2b0phZmtpSlM4U2ViWHJaaV9vemJ1Y3lSZzBSaEtKZ083dHhIcEJvVk5mbU10ek04V3Nac2h5NHVCdHR0ZXJHNnlmR3V6eURZYWRGMDhUdzNYYUhZVU9ocDJmUE44QVdXMkpoVFZUWHVVVXNnZ3lMS3E2Q3E4czNaRm1NVDJQcHRUUG1oUXQwdndJQmpBU1Y0QkhSelMzM2tZNkR6aFh1NTlHXy0xenJPblc1UlAxRWdqcEFzNjlfMm5aR2c5bk95dEdzdkx1WVlTT1R5MU5XRXdicEFBRkZwbnlrRlBlZTQ2SVd4ekEwcnRhR3ZaaHpFRG9aeHlxbTU4a1ZSdFRBYWpjN2xGS2pPaHBYVkRKcExkYWJ3bDNlbjZBbGItZFF6RW1USXRrQndxMFI4bmZwQ1J5bVdRYlFnQzdUTmU0QkpCdzdndk9EWktIWXAxTE9pYzE1TnPSAeIEQVVfeXFMTmFsRFZUSW1sbjd4eEItZzVNXzcyQWt1QjA4ZGxIemJCa01lUGJ1Ukl3QkhDTmhXS3ZTTnRIS2xsQmhpaTZsQUpYMzZZRkRpdGpFckRYd1lVVlFmdFEtaDIxbkJ0cjdia2ItNENMNzUtWGxUYTE5cXFmcTAzVE9GazFyMEY4a1JuM2tXbnZSWFZCeXRGSTdEZjRScVFmdmxXdjBncGdzZjRHS3J4M2ZMNml2NVV1ejl5UU5qbU5ZUVVaTVNFVFFKeUZONVk5VVpuX0pEa3ZVeUVsWWJaXzlfTTl0bW5WWkZtWVVFeVRlc2VLOTJ1RGUyWFVQUDBoMHRwM29Jbi1WWFhJZjVVMDJ4WXd4Z0FIOUNzRzRkcjBBNzFyc2pSZ19abjNjNnM1bkM0OXZBQkg0a204QmZnNmRKZDBCbDhBbGJabWsyYkdsdC14YzAtenpoVFlYcl9zLUxTUGhtbGVVNG1OYzBrY3h4a0dZN1FPdFYtSEhFTkxUZWQ3aFRWeUlGWU9Cd2ZvU2FJN1MxWnFUVVZweW1xUFdMRVRkbmVCSXpvRnQxY1Q4Ukw0YmM2RWRuSHM0RGdKY1dnT05UUlBTYkJtN2NwZEk3X3RyZ09mN19lRFNwZGdZSGdlSjN5Y3VmNWg1QzRWSmVfQUdnVWhMV2FmVi1GazhHcWpBTlk2Vk11VFUxLWlhaGxGdFFYaGxaNmVKNkpZeDkzSUZoclU2dlhCRnpxbXNGbnBRTmtOVWdHS3R0OTdRTmxZTVdybGRqX1JHNTZsSXF3Q2J2ZThHVDFPSWszX1RNMy1KUQ?oc=5",
    "t": "2026-12-17T09:38:00.000Z"
   }
  ],
- "fxAt": "2026-12-17T18:07:52.828Z",
- "goldAt": "2026-12-17T18:07:52.828Z",
- "newsAt": "2026-12-17T18:07:52.828Z",
+ "fxAt": "2026-12-17T18:08:51.227Z",
+ "goldAt": "2026-12-17T18:08:51.227Z",
+ "newsAt": "2026-12-17T18:08:51.227Z",
  "goldPremium": 1.028,
  "goldPremiumNote": "معايرة على سعر الصاغة يوم 17 ديسمبر 2026 (عيار 21 نحو 5810 جنيه)",
  "sections": {
   "law": [
    {
-    "cat": "قانون العمل",
-    "title": "الوزراء يوافق على استمرار الدورة الحالية لإدارات المنظمات النقابية العمالية",
-    "source": "اليوم السابع",
-    "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxNUEpKYk8yQ2ZBRVBnSzlVSGlsZkd1Y3hYaFZUYm5jRjB3VTd2SFJMdVpqalFXOUlXenYwUjJkTWxBUmJtNEc5bHNlMHRsRjlCNGljQ2N1MTF0eFBXOWNXV09LWVlkWF9fTXAtWm81SlM2aHV1OVBfNEg3M0hkcHdHcnc0YzNrTEg1cjlDeU9FNjRBTVlSRTRhQnNqeWQ5SXJhSmF6Tk9hOVNyOUdrRC1UeWNRSEhfQ056RC1GeUxOOENBVi1pRHZJUHdySVd0bk5yRGN0bWh6UlpDY1ZfOG10ekpoNG1fdDM4eEZ4Slp6MEFieGtCZDgzLUYzMVZkUlRhOWtqSDA1ZlJJbFdycU9HbnRVVGQxMHl5SHpLMHNaeWR0bHVTS3dmcXVjRGRPQnNTV3k1QTNDeERiVDdoZ0hWd0V2bUxEaXVrS2FJemZSX0QwQ3JNNHNCbEY5dHc4Q1J0WDhVWFlHR0R2R2l3MF9zZ200OE5wZjZtU082Qm9oTkRMMGRsZmZSZjJwT1A4MDJmZHpuQ0ZQbG9jZF80SmhucDFDUUFncmhReVhoRWVEel91S3JidzA4ZDBkVGF0UUQ2dE91ZGxya0ZVTnFTOE1Rem8zU2hST2libldJNWpnWjJ2bmlCNW4tQ2wzZmo4aUZRbnNTTDQ2NW1vSERQVmFSNXRKd2xzMmxyREx3Q3A1N3FXZHE4R2lFNTJGa0FvV0d6ZGczWXhmMS1FNWhUY0h2OC1uQV9JYWNxNzlHbnM2TGhpRjI2d0wySy1mT3pDWEFpTjNENFZsV3NPSFI2OWRDcDVZYWFGY0hHb3FIcFFUS24ydGZPOHRB0gHyBEFVX3lxTE0tX0cyV19OR0gtMHl6Wkhiamp0Uk9PN2huUVFac0Q0aDliMW53ZHZEcGxTNXlwTmFSY3JWd0NRUnBlLVNEVW0wMFpHSkN2RmZPU2paMHVsZkhpR1NBNzNlbHQ2MTRRQVRGVF9nWXVIUUFoR2lCM1hRUXBXYlZCVlF2bl9MbHBXZV9WOG4xTFVVajhXb1YyRjFrbjFZYWpnbUI3Y1lhTldxZXN1WHlrWDZQVk5uQ0Rsci02cHBWd20yaE9vekN6SGpsWnJrOEo0ZVl4NUJ5TWQ2QmNoTkFRcVh5WWdTakI2Yzh6ak8zVFJiZURHVXMyZzdpckVmVEtjVENOYl82WkxBQjhPRE5QSTFNanhjZmdkZC1kdVlpRE1mb3p3SzNXa2RTWmdEV2JYajF0WjRyRjYyc1AxVjBzSUp0UmtuMUk1MDY3d1dQNjNHMVVCOGdXRnBhcHJtbE00cGYwcXgxUnU0bDNVLUNVZUNLM1RZc1lkSzQxcFdVQlJjVTRVdkZ6ak1wRHpLVWJOTVB0TGRpbTQ4TlhGWDJ4V1NTRGRJS2JQRkZHcTh5Qkw3QUF0bUVFWW9zcURsQ0NsQjNkTGZSVkpoM3BoamtYaTNyeGhzTnpqaTRMendJc0JFbVNhdlNmTnpwZDd5RFBQaVJWRGFQdGJlUnZfTEs2eHdRWjBVanB6MV9jb0o1ZktvNmNKbHh4aDNHdnliOFNxRGJZa3VuUFVCMTV0cEJSRFRINnYxX05lalVuOWxxb2taeUJyY3c2Y2ROU0J5ZjEwUnJaZWs0SWhZeG9oSjVlbU84NFpTYk9MclFlUFE2NjAtRkl3?oc=5",
-    "t": "2026-12-16T13:51:00.000Z"
-   },
-   {
     "cat": "تشريعات",
-    "title": "مجلس النواب يوافق نهائيًا على تعديل قانون التعليم",
-    "source": "جريدة البورصة",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1S2RGVFFZMi1mb3JkSldDdUFUaDZ6SXNxVHd5NmgwLTBXaXlQY1ktY3R1RjVpZ2hGVzhIZU9uckFmVFlndnpqRjAtbVJxdWMxWnhfSXlR?oc=5",
-    "t": "2026-12-15T12:11:45.000Z"
-   },
-   {
-    "cat": "تشريعات",
-    "title": "\"النواب\" يوافق نهائيا على تعديل بعض أحكام قانون التعليم 139لسنة 1981",
-    "source": "الهيئة الوطنية للإعلام",
-    "url": "https://news.google.com/rss/articles/CBMi-wNBVV95cUxQeG8zNTB2VHMzcjFQVEs3TE95UVFnbktmeVBGWFZGcHQyVnNLb2p3Wkd3Z0ZuYVNibkJmSUFNYmEzZjV3UDlid3NTY091R0E1Wk0xWHMza2EtcGNCLW9JazlyRnZRWVBTc2RlVHAxdkxIMTBvT0s5aFVsSGtLVmVlTlZiQWdocDhGQXlHUk9yRWtIaUt0bFBGeFM3SHZMUmZvWnVjTFFPOHJTbDR5eDdRTjBRWkZpRFZVczdOdGhqOGdZRmdGWTNaWGxtY0JBenpxOXd2UDdadVdnSzQ2NmxTMF80TjhEcTRMbTBrMUV1WTRURHdZTkxUUFp4UlRqNjVvdER5ZVNPcnBMelhCLXhZU09RUkI0M3pEZk5RLTdxS3VZeU5BR0VGM1BoN1Fibm9BYmFGVmhQRk5NNWZzRTAzVWRnNlRVWTBrb2FnU0pLSWhCT2R3T0tDNTdaQnI0a2Z3Q2w3Sm8zOEtjbC1sQThDZWxBMTJ5TFpWRGpVblYtcnVpVmhJcFg5SHpTTzI5RENlN0hsTi1GV2cyZ0NCZDJVVVAwOGZ5MldyZE9tLUxudm81Q19XdnVzT3REOWFhaWx1c2E4Zm4yNDExeEhzSnM1WnN5UjNXSHVtbWFLVzdIWFdMNnRMWVBscTNBWFdYSEdNYTZFVVY1WFIzVDQ?oc=5",
-    "t": "2026-12-15T12:11:00.000Z"
-   },
-   {
-    "cat": "قانون العمل",
-    "title": "رئيس الوزراء يلقي كلمة في احتفالية توقيع بروتوكولات إنشاء عدد من مدارس التكنولوجيا التطبيقية الدولية للعام الدراسي 2027/2028\n\nمدبولي: الدولة المصرية وضعت بتوجيهات فخامة الرئيس التعليم الفني والتكنولوجي في مقدمة أولوياتها\n\nنُضيف اليوم 68 مدرسة جديدة من خلال تسعة بروتوكولات تعاون في تخصصات ترتبط مباشرة باحتياجات الاقتصاد المصري\n\nهذه البروتوكولات ترجمة حقيقية لمخرجات \" منتدى مصر 2026\" .. والحكومة جادة في تنفيذ تلك المخرجات التي عبرت عن مطالب حقيقية للعديد من الخبراء والمتخصصين والشباب الذين حضروا فعاليات هذا المنتدى المهم\n\nوزارات الدولة أصبحت شريكًا مباشرًا في هذه المنظومة.. وحين تشارك كل وزارة في إعداد الكوادر التي ستعمل في قطاعها نضمن أن يكون التعليم مرتبطًا بالوظيفة\n\nالحكومة ستواصل دعم التوسع في مدارس التكنولوجيا التطبيقية وتشجيع مشاركة القطاع الخاص المصري والدولي إيمانًا بأن الاستثمار في الإنسان هو الاستثمار الأبقى أثرًا\n\nألقى الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، كلمة اليوم، بمقر مجلس الوزراء في العاصمة الجديدة؛ بمناسبة احتفالية توقيع بروتوكولات إنشاء عدد من مدارس التكنولوجيا التط",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1CdEtOS3FzS3Njb1JBclh2NUtGcUV2a2YyZ0dxLWQwMG56ZlF2TG1RZnMyRVBVa3NlNlRnU1hISEM5N2dJeUxRSW41VXhXVWh3cktTQjNmQTl1TjViLUlqcFJoNGRwc3VDLVBZM0VfZlpfblk?oc=5",
-    "t": "2026-12-14T15:08:53.000Z"
+    "title": "نقابة لصناع المحتوى.. مشروع قانون يثير الجدل في مصر",
+    "source": "سكاي نيوز عربية",
+    "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxOcGpmZG83ZVZTZEk2QXVldlgtUDcwUllYSjV4UENlaWthSWdiNGFoSjFVQWhxcElxaWhucWhLSVNPSWpFUXpJSjVfS0w4clFqZHpYcHFyRTkyV2l6Mzk0UnFzZ2daVEtUTndTcVJpOXdGUkI2N04yRmJONHZvajZvWEZpUGhJY1dKVWdmcERpazY2UGdpcnJxQkc5ZE5UVVlMTVBpVDdCYXZFNHpVaWxDaUliQ0JnMGctUXRIWDY4d2dRbXF4NzI4cUhhNEdFRkJHalBkVVlYVm9lRUptVG5XUlVfejNDNWVrcmFidU9aeEdwNm5mMUp5X1NfemxoakpHQTJUNHZ2RGZKYWRWbHZrV0JvdDBFcEVyTzFhZE9Oekc4NUZrbmlaeDJLZGJrd3prMXpiSWpKRG9sSFU2azFXcnJZOEpleVZpRldzZUxsN29Wa3JPTWR5a3NDdHhKUzJvQjNMa2M4NE1xOFhvb0tDVzRlVEtSQjhXdjllVm56S3pyRVdEQ0Y2VUlfeHVvTHBKaXcyZllLX2l4QzBfTWcwWNIBpgNBVV95cUxNRW8tWnYzMVBOMm50NDc1d2xCWXhWTXZGVU81S2gtWnRnSXJyajZqSWhfLXdkSThMSFBHNDZPS0lwa05kXzVRWUtBb3BnRnZHYk0tMVdBZjVDSHpSSll4Z3FaZzFOaW5OLW44c2E1SUVYZWtpM0dBcDV3ZmFJMVFxMWZOTTVaX2Z3QVl6MW5zXzJEWmJ5X3FVWWR2Nl91bTRsbG5yZHNoV0dfbm9VYmxjUlVTal9TMTM3dm1IaEtSQjlBNWVnTFdDMG93eFowcmQ2N05DVm5FUWprOGQ1MmFxb3hqVlpGRHJyVkhOc0pLaEVaYVR2bC1BWEM1YmdqTEdaOGhyRGxpazQxbTJRS0lCSEwzdWczaVFfTDI0QW9LNlVPUWJ0NGJ6T1VBUk9TZGlaTWRBem0zak1YREp5cVlvekZlY3VZVUZ1cDJwd1U1TlJVak9xczdqdktpMDhPbDA4OXF3VEJRRE5IWjYwZ1VVeGQ3R3cxSnFXU2xqZnl2bFhJYWh6Y2RFV1hVd1A4aDZ0RkYtOC1YNDYzSmtEWmQzaldPbkFEUQ?oc=5",
+    "t": "2026-12-16T05:02:00.000Z"
    },
    {
     "cat": "التأمينات",
-    "title": "وزيرة التضامن الاجتماعي تستعرض أمام وفد البرلمان البريطاني التجربة المصرية في الحماية الاجتماعية ودعم غزة",
-    "source": "وزارة التضامن الاجتماعي",
-    "url": "https://news.google.com/rss/articles/CBMi1AdBVV95cUxPcXlOWnA5R19iU1JnZjBsTE16ZHhTMVFud3FJUERmQTlNMVY3eDN1Sm5WYnk1dmFub3JRcDF0YWhHNmJtWXY4ZnY2Qk5IbU5wdEVSLWp2bHFFTWUtdmtWV2RTZm9ELUdPV0xsbmc4Uk5ESDROZXJybnlHaHVlY1JfbWM2OUZVQ1RSclJTcHJ6bUNxOHpjV2dlQzE0Z3docVJYd3ZMaFV2dDJ2d0FFX1QyX3hnYTVpblZYRHVJbmhGRS1SRDBUNFlBZWdWM2x0YzJPdFpMbjJCTkhtMlIyM2VFRmxaaDJKUGJxQWJTdG9XTGFBOTM3Ymp6ZWEybnh3MW85eUNfcVNETWp4b2Z6ZGlzdU5Uc2pzUVVsMnlDY01XUFQ1Y3RqcDlxU3pGclkyOVByX1diX3pCN0ZSSkthXzBnSV9DVWZzRkE5akRpUVRLR0lZWXVmNFdzMGFXVEVTcDhiVC1pWmRCc1JWT3JVNl9RS0JaY2ZqRUwyanhia0xWaHpXMlRkSFd5MDVOeGNzanItZTE2cUgyRVdadVlOZHNLZldibkllT050SHRIM2dtdnFDTlR4ZjBIQ1dsbHVXenNYWUdBTWVfaE9wa2JOT0xxQjllOVMtR0ZQTHNxREJjc29zMGY3cG5EWVNHQWl3VWNkUnhmRnluYjZtM04xSzFiS3lGQ3ZGbTBmOTFZeVRIRHRDenhUblJIUWtzcmJmdWp1V3VhZkdKS3U3cHI0SEZ2VjF1dDJEYkN2MV9OOFZjdldkMHdxTy14dHJUQ1J3YXVXdndXbUxYWl9MRDBYOGszN1JoMnZha2F0LW1fY2FlNGFJUXU3dDVBYzhLdkpXZTZQczNack9sQVZTTGhfMGNrc0dJaklaSDVRbWJxMjBPbXEwYUN2VnBIOXoxS0E1RWp3cWdTbzFFeVozdUc1Zi03SGlQUWZmQVhhbzVQTzkzTnNIelZBTmZGV2s3aFFvczdrX200QnEycXJuTFRBVkdYR3JGd3FrbHNVUE9IQ0lRS2kxazJMdlRTa0JSRE4xUWtlbkpJdDQyRUZmdHY0NEdHT3UyMEJkYmUxZEJsczd2OXRlek1ISzN3T3RjNWhnUzZOdWhrbFhRWUNHU2FSMU9NNUNMMG56VW9tdl9tUkJqV041bUk4NEpmVkpEc29JTEg0SHVNZGE5OFEwV2lnZTE1cEtMQVZDVm5EVEVMQXNDbG1oT2oyd0RoME02N09lZDlYa212a2hYT3ZRdlpEYnVBVzc1R0d4SGtoYkRGV2VtWjVRMThST29oS2VGY3NRLVA2Mk1zag?oc=5",
-    "t": "2026-12-14T13:22:35.000Z"
-   },
-   {
-    "cat": "التأمينات",
-    "title": "موعد صرف معاشات شهر يناير 2027 رسميًا بعد قرار التأمينات الاجتماعية وتفاصيل الزيادة الجديدة",
+    "title": "موعد زيادة المعاشات 2027 في مصر.. هل تصرف الزيادة الجديدة في يناير؟ ومفاجأة لأصحاب المعاشات",
     "source": "المصري اليوم",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrSWRUTVUyYmgxTVA3NTVwNEM2SUhOaG4yMzFmLWQ5YVh3NWRIaGd4RW9TeWNPc3k3UHFjbnR4RzVBVzh0SHR1QVluQ3lob1BidmxaUWJ5ZHA0N1JLanNn?oc=5",
-    "t": "2026-12-10T21:59:00.000Z"
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MSFpTM0Rtb1NDZ2pBX2FWUk84VnRKVjNLT2hpdlF1NnVUcVNZYjM5NU1sc21pdGhNUm8tWl8wM1BnUUFkZlYyeENsb2dKUHhZSU9RRFNwWEpBelJOUXJF?oc=5",
+    "t": "2026-12-15T11:21:00.000Z"
+   },
+   {
+    "cat": "التأمينات",
+    "title": "أصحاب المعاشات.. هل يستحقون هذا الجزاء؟",
+    "source": "بوابة الأهرام",
+    "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxNZkFNdlpRd1RSLTNRNnRteVZwU3RGMWdBSHgxMnNJUDdPYmhMV2ZfLVZ5NVdDWWljblhsdmg2UkxiTDBydnVrQlVsMGdKc2VXQTlPVWlYQzVWYlBjT1hvaTJxR0VuTm1DbUw0Z3poRnhJQWtXZ2NxeVlSaUctT3lwZ0V2SnIwSjM0dUdyOThvb2NReTkzWWtQM24zTDhNY3FXTHh4eTM4UG1Db0c3YkxPYjJqcm1xUUdTbXpzMC1vMFpoTElQWFBIMlNRV0FiNG0xNjdZVVF5MEoxLVV3ckVXM0JhbzU3eFBwMVpiNUloVEhkX3dTU1YxSzlvandpSDlMVkJTV0dJNnJ0M1RLcW0zRmtWb3FPbTE0MUZ0SFpKSmhSRjh4bGNsbVZENnlhRW9FdHc4Y2dKRHNraGZQUDJudmhUZklHdTVOdlZZLXllcjVQUXdZbWJROEVRNU9OWkRlZDNWVXFpbkJjZHdrcm5VZEdoMzBXMmZWQkR5QnFFVEZIbGVyS0N0R0NESHpKQXFxTTFtdDh6MDZ1SFpnQWN4YTJkSTA5eExyVmliVXVlckl4eEc2NUtPNGJ2THUxS0owcUVjaA?oc=5",
+    "t": "2026-12-14T22:23:37.000Z"
+   },
+   {
+    "cat": "قانون العمل",
+    "title": "فرص العمل بالخارج.. كيف تستعد وزارة العمل لتأهيل العمالة المصرية للمنافسة دوليًا؟",
+    "source": "صدى البلد",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9iajk1X1NERVdlS1lUdUhkQ0lNQjl0RXEwVTRYX0ktSXEyQVhDZDRVVWlJUjZlUEJDYmdJS1RrdV9VYng3dS04?oc=5",
+    "t": "2026-12-14T18:22:00.000Z"
+   },
+   {
+    "cat": "تشريعات",
+    "title": "برئاسة أبو هشيمة.. «اقتصادية الشيوخ» توافق على مشروع قانون تنظيم تبادل المعلومات الضريبية على المستوى الدولي بعد إجراء تعديلات على مواده",
+    "source": "اليوم السابع",
+    "url": "https://news.google.com/rss/articles/CBMijwRBVV95cUxOQzIxLWE1LXo4bFBnY25xcHNXVXl6T0FZTFVYenBmYzhFb3l2amdpNkhZZ0picXk1bHRHWHF2SG9tZXFOcnlKYWxVNlU5STFZaHpCMW15czRDN0NSc0o5NHdQeUU0OWtHYzA4dmN1ZjY4aUJqb0ZhZUlzdWktby1zS2Y1blNVekdyMXN0eHR3QnFMc2ZvZjZKR1VWSWVESUE2UGdCVWdVcmJTeVUyakQxV3pQMnZHeElURTNhWjFKXzZsMjNsdkNCai02SnQ1MUI4Q0RfeG9ySVA0Tzl1RGx6TUJ6Um13YUNDY0pMVWZpYXNoLUwwTjhjRGItWEU1ODYzME1STkIydlZQSFFtMmdGeWJGR3N1VUk0VTVoS1JTSl9aaFdCblpnVFJkV0M3RlR6blpXTHJFeWhtdm9KRksyOHdQazRVVW8wcFJ0blY5VlkxYjFCZFBTRHJNTGtCNUE1RFZiMWVhRUdPZVlKT2xwcUlKRFNDVmNNT0xNZjk1aXZ3ekpmUlF5YlZPSEs1R0ZiSWcwS081ZkIyQW8wQUNYLURGZXJ4alVHVkVjRG9MU0lRX2FtUkkyQjc2SHF6ckh0bWFhN2hUamNEeXR4T210ZXhqU1JVU1pGaTJZQmZyY1Jyd0xQSXZ1dThHU0VoRDRMc2FfQ0FTVi1udzB5SVp2NGdzTUhDMmFhaE44enIwONIBigRBVV95cUxOcVRCR2hSU1VrcjlWNU1KRmlqMjFOWUpuLUx1UDdGODVvNTQ0cUhRYlNPeDVsSXYwRzFlOWZVOHpWWFhoSS00OTVmUFBHV1o3MHpjc0xfZEpEdE5pQTBIQlBZQ0F1akV6ZUp3WVhaUmMxMGNKTW5LeDA4VDlVVVd2VVpsMHV5c05sZ1hXZHp0N0NJbzJqd1pMMHAyVDhCNWd5eUFwMUdDbGtRVlpCUXhFWFlhY1d2a3g4VFZoUmxzaFpWcmk1VGNaRFZvMXROS1JlUUZZSW02MkJvSDU3U0JuVVk2SUhoVGo5SllTRW5DOWxaT1RZVUVKVDZPaFVHR0tlTWlmcXR2SkVUYlhkekJxdDZqZXBody1QRjM1Nk5kbmgtSzhZZTZhWENRMnBHa0JRZnhYR1NzUkFHMG5PRFRsNnFyM0o4VjhxVm5KYXRTUE5YeUlLb2xMMUFybVk0OWF0Tm14VVg4WnZJN2ZYRnNtcGIyU1RMMWdIZ0xaWlFtY3QtU0loWmZmZElMV0p1eDZETDBULWtFVTF1cFNUQ1lMUG96R0VpbWRKVlg1MXJGS0dtOXd6aDY4VXdfMGpBMk5RS0s2bklwQ1ZzQWhnQ1JwdjVhY3F6RkZ1UXdBSVZCcHhDaUt1cVFuQ19fTU9LT2Z3MzVrTlNFWjZCQ1RIQ3ZEOGhjcUZ0X1R2WHc?oc=5",
+    "t": "2026-12-14T17:14:00.000Z"
+   },
+   {
+    "cat": "قانون العمل",
+    "title": "\"العمل\" المصرية تحذر: التسجيل في منح العمالة غير المنتظمة لا يتم إلكترونياً",
+    "source": "مباشر",
+    "url": "https://news.google.com/rss/articles/CBMiwARBVV95cUxOZ2p6NTdXQlFyQ0w3ZmhLbVAzR0pOQXF4dTN2a2d5eUlzanpQWEk5T281bkk0blVBVENRTmRPdlItV29tck0zMm5QZEZvckctd3ZxQnNtaHYxOU8xTGRreTNMVXE5cjloWk9Ud21HZkZvNlE3NkNCTHlna1k4MGlxdjN6QTAxTThJWDZNMGlsQzhqSjVPdnpsSFlLZUxPZmhhZkxoazdoM1FtS1ZaMUlicnlTNG5vMU9EX3FGS0lyNDNZaG85eE9ZNFNDS0ZoeHJtdHZyOHZVckRQdUpnTXRoaHVXNGJDekxrN0luYXd6eVFENWhTUVFwN0ZEcmZVZkJHRXp2c1A1SE5SbHJfU0g2WnRTVUFsamZPZF9uNjhocW4xcTgzOVVMR2IzNUlIRHNsdU9PR3ZYSmVxY2x3Q3N3Skp4MG41WDlXV1ZMa1dxOEl0dEJLaE8wWUxYQWY3MWlCb0kxUVREaEEtYk5zS1ZYYjhBRTJYcy1fTE9rT29JaUNHalhmUGwzX3V2dG9zeUIxcWk5VzJhRkd4QTc5RFptdlRpVFpaaW1vUlRXMl9QZUMtODAwMWZaamdPcU5YYXJ6Z1kzUjB1QmpXeUx5X3ZkaVNuaENKc0dYVUVNWEhzalZCOG1GTmlwc2l0VngweHF6WXIzRkJTTDVhZ01XazhBYWEzd0dnVGVQRzdZZFdoVjlmR0xQTTJPT3cwSml5LXZzRFlRbFowU2VEUzFacmxCX1BFb21zU3FDcEU5U3EwY00?oc=5",
+    "t": "2026-12-11T10:22:48.000Z"
    }
   ],
   "hr": [
    {
     "cat": "الموارد البشرية",
-    "title": "بيان صادر عن وزارة الاتصالات وتكنولوجيا المعلومات:\n\nخلال زيارته لمحافظة الوادي الجديد   \nالمهندس/ رأفت هندي وزير الاتصالات وتكنولوجيا المعلومات يشهد توقيع 4 اتفاقيات تعاون لدعم التحول الرقمي والتنمية المجتمعية الرقمية وبناء القدرات الرقمية بالمحافظة\n\n- ويكرم الفرق الفائزة في هاكاثون «الوادي الجديد يبتكر» الذي يستهدف تحفيز الشباب على الابتكار وريادة الأعمال الرقمية وتطوير حلول تكنولوجية مبتكرة قابلة للتطبيق\n\nالمهندس/ رأفت هندي: نعمل على إتاحة فرص التدريب الرقمي لجميع المواطنين في مختلف المحافظات .. وتصميم البرامج التدريبية بما يتناسب مع الخصائص الجغرافية والاقتصادية والاجتماعية لكل محافظة\n\n- تدريب وتمكين 1000 شاب وفتاة من أبناء المحافظة على مهارات تكنولوجيا المعلومات والاتصالات لتأهيلهم لسوق العمل والعمل الحر\n\nشهد المهندس/ رأفت هندي وزير الاتصالات وتكنولوجيا المعلومات، والسيدة/ حنان مجدي محافظ الوادي الجديد، بديوان عام المحافظة، مراسم توقيع 4 اتفاقيات تشمل مذكرتي تفاهم وبروتوكولي تعاون، في مجالات التطوير المؤسسي الرقمي، والتنمية المجتمعية الرقمية المستدامة، وبناء القدرات الرقمية، والبحث",
-    "source": "Facebook",
-    "url": "https://news.google.com/rss/articles/CBMiqgVBVV95cUxOVnVTSHBxNGFWSTlwcGxYSDRYTjdWMzlqQ0ctb2t0VlVlZmRRTWZRZjBDZ0FWSV81emI4ME5GdFo2TFVHYW1lM3BxOVVWd0g5ODdmOEh5dTJycHQ4QmlzaXhtSXpQWXcxanlENTdwTHM2dUFFTHQtdDVQaVc4OThNVWZieXB3eFEwQktjTVhkMng2b0lDazhiNHREY0VLY2lKUDBhdUw5UmJqajFCNW8zMnpXbzAxVWN5cjN2ZHpWdjJ4OUd3dGh6Zm9UV282eHhNQ2xOUjdwbHpNMDB4b1hYakNJelR2QmNfajRlTnJBb3NnbElRY0UyOFJqTFRqZFlsNkVNQ0NqaURXUlJiM3V2WFNjV2Uyc1kyTXhDUEU4bzdWYUtVdDlnYkFncXMxTkVFdFZneHhpTHRTY1BJb0p5Mm9YeFdEV0Y2RXMwRFVhNnN1VGV1YkpaazhWNTNfRzMwdGpGaG5OcVJuV1NWcVd5R0Y3WkRaaWxCRjhqX0FCajVLcnRSU1d6dWhyNFpoZFFPS2QwQUtobGd6QTdhdl8xTWE3dGlQd2VfR2ZlSHY1dmFUZTg1X3VpTGwtVjh0NG52T2ZidkNqaGVyQ2NUcVNUbzEtRFVRdzN4LUV0UHVJWjEtQWdPdS1DVkpLb1QzNDhfa1R6dnZBU3RQYjdzSUVYaEwyVlkwZG5qVmZybEVubFFVdVVOM2E2em9scW53UzdKeGl1aEJkaFpsTloxUmVsUmR1a0g0Q3dSTWdzdU1aM2R6azQxSENueVlGQnN4aGNMdGk2ZEVsLWU0M2k5cGJYRWtfY0YwMHQxMjI0WUhnRlNMbVZ4VzNwMm9mY2xjZzlndHRDZnQ1TmhPRzlWS2dIdk4xX2xIcmtuVnFFUVJidVRKQ0hvd1Jrd1NB?oc=5",
-    "t": "2026-12-17T14:06:11.000Z"
-   },
-   {
-    "cat": "الموارد البشرية",
-    "title": "توصيات مؤتمر PERSPECTIVES لتعزيز الاستثمار في العنصر البشري وتطوير بيئات العمل",
-    "source": "جريدة البورصة",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03SkUtMkpwOFZ5Y1N1aDd1S2ZRQVBUVTk2M2lmSWFRV250cldoaXRoUWZ5b3NkV3VXSlRsLVVDal94OENIbFlkQWhzei1VSEJRY3BlRFhn?oc=5",
-    "t": "2026-12-15T13:12:02.000Z"
+    "title": "الإجازات الرسمية في مصر.. موعد أول عطلة مقبلة",
+    "source": "المصري اليوم",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1YUWJUMFpnZ0lqZXFCRzNMUFlsTVUtZi1jRXJqWnRRQ05vRnloRlNIdDdGcnNqbnZ0aTZ2UXNmOU5FLVNYS3hVWDdNREMwUWYteFVKSHRZYW4tTEdTN3RR?oc=5",
+    "t": "2026-12-16T09:40:00.000Z"
    },
    {
     "cat": "الأجور",
@@ -269,6 +267,13 @@
     "source": "صدى البلد",
     "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95ZnZDVWRHckYzd1RzVmpVdUR5eE44NmpoVC1JaFRGVnB4QlA5V1lnNGJQOHl5Sk41M19OX3J6ZVBCWkZscndB?oc=5",
     "t": "2026-12-11T17:06:00.000Z"
+   },
+   {
+    "cat": "الموارد البشرية",
+    "title": "مصر تنضم رسميا للتحالف الأوروبي للتدريب المهني ورئيس الكفاية الإنتاجية في بروكسل",
+    "source": "اليوم السابع",
+    "url": "https://news.google.com/rss/articles/CBMizwRBVV95cUxOWTl5blRCZUVhV2YyUUJQUG1IaVFvU3ljY3NJUFEwQTFkUUxuZlc4Nl9hMmtEUTBQclRpdWVRODZnelJzYTF3WmpaN2E2ZGVDbndfVGQ2ZXFmYk9lY3U2WjdqY0E0ekRJWW1wWDBNZFZXdlU3Tk9HRlg0Y3FYUmhITTdPbC1UaXZ6Q1pTQWdrbGROUXI2aUxHOE1UVk5LeGg3MUhaOWFWZExmRnFTVTBvdVd3bGY0UkozdmJ3Y1hjWHJJNl9ucmN4cXo3VkhmVC0zaHl2RHBUOW1JeWVTUkdyTWxZU3BHMnFtOVVMNVJ2WDRmZFA1UFhBUGZPNi1Ibm9oVzZyMVE5Nm5wYWVYMnFJaG9ZS1QyemtqcF9nVnlrUGpuOUJCa1Vudk9YSk5kbWIzUVpKcFpLdXN2bjBBRjQyeW0xa3JLTEJpWkxLUi1VNGM2di1PU1Q3WGJNWXIybjVRTXU2MjZZZWlWeFBHU3dhTFNrU3JXWGdyWDZMNVc2TzRBa09MX05wbFp4WVdYQ3pWTThkakhnQjZCalpLcG5TajdqSlZiTDhtMlhoMFIzUWVvOGFSNWo4djREVlowLUNjZ1VZMFBDNThTMklhMU1pNXdqZXFlV1FiWmUwMFVRcC1jaG5QbktsVjYtVW5MUXExdmhHbjUyTURUc05adS1hdmFBTzcxR0p0b3N4N2lyM3ROclFyb1pPY0p3a3RJUC04d05EV3djY3NFSncxcDU3eXIzb3p0WUJLVUZPVmpFNXQ1aTZVVTBFWExLSW96blHSAcoEQVVfeXFMUDJsQWJpZVRlOC1NaEtrbG50QWR1a3lhMThGNmtFQ0d1WFN0eFNpeXJfN0I4Z3piR2ZsS2NsaURwTUxXaFRnSUsxOXpiQm1xNEFDQnNqb3hHMmRHQUpmZlNPSW9LRmt1c1J1X0o0dllEV1pTYWFlTDgwQkczQndCcUsxS1NEdlVXZXpPQmpqc0ZTeVlXT3ZUcEtFQVV3S2VHTlF3TGx1MWJqZDc3VURncjk5WFhTZmx3SUVkSHRESVk0UWY5V1FjYUU0WlVjRUdUZVI1dE5KYVdPM2RIQVZIa25yMGI4TkplN28xcjhzVUFXQ1NKWlVrV0xORmxfSWFJTTYtWk9RcnVZTm8wOU51ZjBrSXpwYm84RUhOZElGMm53ODFCMG9tQzE4VzJ1bW1tM3dqMElJNnZ2ZFFMNVgwbEJtMTNzRUQteTZ1N3BoT0RPdDZOSHRRbm9oYzh1NVVqNjBIN0JDaS1JNl9Sd1ItVXRSRFFmYmN6aEJHSXRXSEsta3A5TzdaX3U1dTdJSDkyekdZcDByT09IdDFNd2lsSzZ0N1RodUhGZU8ydWNTdC1CNEFYdkQ0SnM4NC1PYnVRdlk2aTZueGtNWnd6Smw2bkZ2OThaV19icFJJTUw3NV9LaG96bm9iZnQ0UTZpbUl2LWRCTmI4OTlaU1dfSjRKcVU3VXl6Y3lDMVZoTU4xYWgxOFZOTmFlVVpVdkRNUGpfNU52Um9iNzJkdmY0VnNwdjRvTG5uOHRBdHl2dGJzN2FFcjhOMlRJTzNTQQ?oc=5",
+    "t": "2026-12-11T09:03:00.000Z"
    }
   ],
   "tech": [
@@ -287,13 +292,6 @@
     "t": "2026-12-17T15:16:00.000Z"
    },
    {
-    "cat": "تقنية",
-    "title": "Google quiere comenzar a vender su coche autónomo lo antes posible",
-    "source": "Highmotor",
-    "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxPU21XOVU2emV4SEpya0wzSWdGVG4wdzNrWFR5Z3JuN1l5YmFyVjZFZHZiWUFTMk1hSmYzb0xDM0N2WWowa05DaW5CNk52WDBwM09PdzZ2RU9XRTlfZUhWSml0WmI0aTJjSWwzTWNWc1pld2NEVkM2eTh3aUlTU1B3dThEUkczUm92cjFjbl9mWG1tTmtCQ1hoVmgwbHFWNE5hY2w0azMxS2tQTm01bVl2enhFX3hvVTZvMThCZUx6amUwcEVRWFNhRDFYdUtJV3FtYk42NFhwNi1PZ0xGaTFyVFZkVmY2ckdIWHl0VTczWEhuM2VkdXZ0N3RVS1czYW8xdjVieEYyNFRMaU5NZE5GUmZ2T01DVnhvUDF5QXBQYVVibDZvZGNmR1RlMUkxZFBhYktrZTB6bm9McmZyN3UzdjZjZmZiWHk0V3A4MzExaDJZcUdh?oc=5",
-    "t": "2026-12-17T15:11:48.000Z"
-   },
-   {
     "cat": "الذكاء الاصطناعي",
     "title": "مايكروسوفت: الذكاء الاصطناعي لن ينهي دور الإنسان",
     "source": "سكاي نيوز عربية",
@@ -309,15 +307,22 @@
    },
    {
     "cat": "تقنية",
-    "title": "كيف تحوّل Deutsche Telekom المحادثات إلى تواصل حقيقي",
-    "source": "OpenAI",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LTHRta1ZOaDE0SW5XN1Q2TC14U0lsaTI3MUZFYnBSTVhveFhKczR6X3MzT3JFZHpfSlFWVTNTd2Z3MngtOU05NzQ2RExzOWFjS25WWlo1bmpUYUJteF8ySG14T2xlVjhfN1JBaTZjREdFdW5VYUxybw?oc=5",
-    "t": "2026-12-16T10:58:37.000Z"
+    "title": "جوجل تتيح للمدارس تعطيل أدوات الذكاء الاصطناعي في محرك البحث",
+    "source": "صحيفة الوطن",
+    "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNVnBZR1MzcDY4OE5XcGNXRXdvbDhFVDhaMnJZR3cxaGtidi1VdHh0bXdmdHpHeUg5RFlaS25tR1g4aF9YZkRjWTlCdXpiOXZWeWZGYlpvTDhRejNXSnAwWTNEOEpuVzczWmxwR3VPMVYtTDNfNTItTl9RMDdDbjNZaGpzSjQ1cDhZS2RVT0luOE9NQ3VZVmhaSEZkSUxMRFVLd21sZDNMS2Qzc1RfcE9JMVpCam90M2owUTdLTF80Y0tiNzRZc0hoUzZmZDl1eWtKckdrb3k3S2ozdXFVYUJSRmNnbnlUVDFmZHYyZWx1RFhERDRiNUtqY3B3bzByNTBqbkV4UXQ2S0RQWFg1YkpsNUktNzZVZzhwSVVtUGdKUVBSSzFVSUdoRGJSOFBVbFZsLTZSbjg0UlYyMHAyWDQ0OUtRVDJBYXJERGtXUHdiRWN1Y2ZsblZLRzFiNC1xSDVOZFEtRlctazVJZ1AzaklfdjJzeVpHU2pRelpJa3ZMTTdveThYMk8xMnk4ZjdrRUl5clZZU1RqMEZXTmp5OThzd1I4U3E?oc=5",
+    "t": "2026-12-17T04:25:41.000Z"
+   },
+   {
+    "cat": "تقنية",
+    "title": "أطلقت شركة OpenAI تقنية الذكاء الاصطناعي التي تتحكم في أجهزة الكمبيوتر أسرع بخمس مرات.",
+    "source": "Vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjBmV0k0Nm0taEVfUGJqd2hTY3RJLXBiNXlUcGU2UzJ0RDducVpFemVzWW1TV0RNWThxWEFEa1FMNGtYLWdhQVNZYjVEUDA4bC1YdzBQTGlBdzE5a0VUcENST0xCcDljZ2xBUWl4Wm5SazNmcE0taGhtX3dqVTg1dnFRMWY?oc=5",
+    "t": "2026-12-16T07:26:31.000Z"
    }
   ]
  },
  "weather": {
-  "at": "2026-12-17T18:07:52.828Z",
+  "at": "2026-12-17T18:08:51.227Z",
   "cities": [
    {
     "name": "القاهرة",
