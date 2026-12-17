@@ -105,7 +105,8 @@ for (const [cat, url] of FEEDS) {
       const source = tag(it, "source");
       if (source && title.endsWith(" - " + source)) title = title.slice(0, -(source.length + 3));
       const key = title.replace(/\s+/g, " ").slice(0, 60);
-      if (!title || seen.has(key) || !isEgypt(title, source)) continue;
+      // تجاهل صفحات الأقسام (مثل "كتاب الأهرام" أو "نتائج البحث"): الخبر الحقيقي عنوانه 5 كلمات فأكثر
+      if (!title || title.split(/\s+/).length < 5 || seen.has(key) || !isEgypt(title, source)) continue;
       seen.add(key);
       const link = tag(it, "link");
       news.push({ cat, title, source, url: /^https:\/\//.test(link) ? link : "", t: new Date(tag(it, "pubDate") || now).toISOString() });
