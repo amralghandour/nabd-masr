@@ -23,6 +23,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Check secret names (names only)
+        env:
+          S: ${{ toJSON(secrets) }}
+          V: ${{ toJSON(vars) }}
+        run: node -e 'console.log("secret names:", Object.keys(JSON.parse(process.env.S||"{}")).join(", ")); console.log("variable names:", Object.keys(JSON.parse(process.env.V||"{}")).join(", "))'
       - name: Install Claude SDK (للملخصات بـ Haiku لو المفتاح موجود)
         run: npm i --no-save --no-package-lock --silent @anthropic-ai/sdk || true
       - run: node scripts/update.mjs
