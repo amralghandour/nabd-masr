@@ -1,5 +1,5 @@
 {
- "at": "2026-12-17T19:45:42.674Z",
+ "at": "2026-12-17T21:51:47.656Z",
  "usd": {
   "rate": 54.2
  },
@@ -27,15 +27,15 @@
  ],
  "gold": {
   "premium": 1.028,
-  "ounce_usd": 3711.6,
-  "k24": 6649,
-  "k21": 5818,
-  "k18": 4987,
-  "k14": 3890,
-  "pound": 46544
+  "ounce_usd": 3693.7,
+  "k24": 6617,
+  "k21": 5790,
+  "k18": 4963,
+  "k14": 3871,
+  "pound": 46319
  },
  "change": {
-  "k21": 4,
+  "k21": -24,
   "usd": 0,
   "since": "2026-12-17T18:02:06.682Z"
  },
@@ -119,6 +119,11 @@
    "t": "2026-12-17T19:45:42.674Z",
    "k21": 5818,
    "usd": 54.2
+  },
+  {
+   "t": "2026-12-17T21:51:47.656Z",
+   "k21": 5790,
+   "usd": 54.2
   }
  ],
  "fuel": {
@@ -131,6 +136,21 @@
   "next": "نهاية مارس 2027"
  },
  "news": [
+  {
+   "cat": "رياضة",
+   "title": "هل يرحل إمام عاشور عن الأهلي للدوري السعودي؟ تقارير سعودية تكشف \"فيديو\"",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMi5wNBVV95cUxOVW82RnR6dmthMTI1UXUxeERuSzNqM1hqQlNPMHVJV0dhaVpVTjVaNXp2akQ0VlZmdnc5N2FwcFJyTjlHYzU4TEU4SVdTdXZhWUw5ajl3WUtPcnc0dU9kVGJ2Y3JDcDJabUNqS3pvaFpQMHJmSGZ1OWtwM2RxVjBDc2NGNmQ2VXFTLTBBa2dOM0lXcjR0ZkRmWUF0UjdEeUptZDNvTDExal9WNUpUcDVqaDFMVWdaaWNBLTUzbUx1b1RJdHpSbGVNQmNKN1JaN000WTJha1hvWlNGbjJvSmIyNVhHb2lZaWRwcnJ1TFN2Q0s0TDRHSHh5bnpRbE5XMzRGY2tXejFIckZZbmtpOThtVEFvd0RLZlFaSzRPRVRqcy1HR242bmFxNldVbmVxRU1hUjhkUFNNbVFzV3FJT0RBLXBZanJzdDNCLTJ5VmM0dGtJNXlBTElXYU5FS2k1YmxNZDVLSUV0UHZ6TDhFMG9LREltOERVNklEYTgzRzRwejhYNzFoWjdkVWJoVVJmczNITWZSWS1LbEJLdzc1VmNnM2EzX1NfeklmOTJXT1RzVkFxLVVZNVRLbHdlS3EybC1OZi1XQ1hSUk9WN2ZFSWs5SXIzU1JFVk9vVTlrUGh1ZUpZdDBxa0tz0gHiA0FVX3lxTE1NVTBXTHNfRnA0MVJVSDM5TERGVndYMDdjTHlXR2dBOGVxdDFIY1NIcHRSNmdrZTVUMTM0VGpXd3dqTlFSS3o2dUNVaHI5a29SYWVDWVA3anVZbUctZUdwT1JfTGVTWkFiX3RfMnZ6YzFyLVZNVXpTU2JNUzMyVGZtREZvQkFwbXpJY3NLOTdEY2NqQlBPYURlb1YwMEdDMk11UzRaM3ZGc05zc3ozVEItUmlrQjBSd21NeHVPdTBxcUZBalVkX0tHalZ5VW82aV9ZUXM3V2N1cW96R3JMNzJTYjdXeE42QjR1cWttUnFPNml2clMxTHowd1NEV1hkaUxHdUtuMEhmaGV4TmFSUjg3XzZKd2NDV0YybE16dVp0anI5aTRRZ3dMcFV6by1Ja2gxUkVOU1Y1Y1Y3SkhNR042eE9yOGpzRnRVejBsV2RmSjVlZ2h6amNTdXNNWm1KbkhXT0hfNXViWHFnNy1wR0VyZnBPd1JFZDZHUlU4aWRzSnpLQkdFYXhtMFZyMGF4RXJzUGpGTG1INVl3SktJR3M4RUpMejFnUlJheEVOUUh3UmxGWmVjZkNoQ2tGb2ZaMUFoMUlFei1Fb3IwRjVsX0Q1TzBna0NtUXBHYWdUOU1hTVh3?oc=5",
+   "t": "2026-12-17T21:00:00.000Z",
+   "sum": "بث تليفزيون اليوم السابع تغطية خاصة من إعداد وتقديم نورهان طمان بعد أن كشفت تقارير صحفية عن اقترب إمام عاشور، لاعب وسط الفريق الأول بالنادي وكشف حامد الحارثي، مقدم البرامج بقناة ثمانية السعودية، عن تطورات جديدة بشأن اهتمام التعاون بالتعاقد مع نجم الأهلي…"
+  },
+  {
+   "cat": "أهم الأخبار",
+   "title": "كاملة أبو ذكري: الفيلم القصير هو اللي علمني وكنت أتمنى الاستمرار فيه",
+   "source": "بوابة الأهرام",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBSMllMcEpISzVCeGpXeHo1eUhaNjNIWFFvdjMxNk10TElkN2NOWnVoa3MwVUpTWU9oWGwwOHE4cW9vb2R2emxfWXpTcThpa1BfWlFwS0llYw?oc=5",
+   "t": "2026-12-17T20:26:00.000Z"
+  },
   {
    "cat": "اقتصاد",
    "title": "المركزي المصري يلمح إلى أن رفع الفائدة في أكتوبر يكفي لكبح التضخم",
@@ -156,6 +176,13 @@
    "sum": "تراجعت أسعار الذهب في مصر خلال تعاملات اليوم الخميس 17 ديسمبر 2026، ليسجل جرام الذهب عيار 21، الأكثر انتشارا في السوق المصرية، نحو 5810 جنيهات وجاء تراجع الذهب في مصر رغم محاولات المعدن الأصفر استعادة مكاسبه عالميا…"
   },
   {
+   "cat": "أهم الأخبار",
+   "title": "سفير مصر ببيروت يستقبل مجموعة من الكوادر المصرية العاملة بمكاتب الأمم المتحدة ووكالاتها المتخصصة في لبنان",
+   "source": "بوابة الأهرام",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hNjZTQlNiWU5aRE1PS0tnUC13MzNTblQwQlVLRmpIUnhVdG45YzJqeGktTTc5ejNUS0Z4akFpeHJVZWptOVpPNEx1S3ZMRFF4WDAtODBB?oc=5",
+   "t": "2026-12-17T16:55:00.000Z"
+  },
+  {
    "cat": "أسعار",
    "title": "أسعار الذهب في مصر بحلول تعاملات مساء الخميس 17 ديسمبر 2026",
    "source": "مباشر بنوك مصر",
@@ -170,14 +197,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwRBVV95cUxNekZVOEZHR0VSVGNkeEhHM0lnMGZYMHQxNndYZHBLeUdHSklHaGE1ZmV6SlVUcEFLX2hYY2hyUVZWUXdnWkRYU3U0al9ZblVTeHU3U2hORVA1ejZSYUhmRnhNSjhwbnE3SXRidDJvQmlsTXYtMC1MSG1YbzFKQmdwRWJyS2l0blJqVzRPS1V0WGJnMDFmYXNOcVJodWIyajEwS1RDbW1LTXY4WFJHSE42dzlhM200dmZEZEhOYlF4U3NLMTJxSFVEYVpTRmVyak1qSDgtb0RDNlRsbWJZTy1MRm5OMEt6U3N6MS1ZSlRnV3BWblhwNTFhd29NeXMzbkFMbkxZdmc2bkpLczh4Yi1jSV8ybWtxVXI1ejVuY3VSS3dIU2RVNVRkYS1jVzZZcENJMXFnZ1N5SndsMG0wMnFNZVhjYjNscUlmUC04cjlHVTBKTnp0Vy0zN04tQWotajVwajRGZVNEZXdHbl80Q09TdmppdkZ3ZHBlaFNJZk1xRURpWEUtOG9EeGNscXBaYzhneFExNm5hQmRhRnFIR3MyN205RDJRQlVCdkJGMHZUTU1mak5TdlNQbTI3ODk2bHI1QXg0LXZsNUcxcGRFRTRySmdZbXJxaFN5MG1KdllaZV9QaVlMdFc0VS1rSy1JV1RkVG1jUnZmWFg5eURMVGp1VzlBSEpNdGtoUnRQem40UjBlODRBOXJR0gGSBEFVX3lxTE9GR1liRlFnTXdobDlUaEc1MXNSUFRxSlozOUM5TW5GZDhxY3hsSk9EWWRpV0N6T25RTGZSUmZ4TUs5a2xiY2paVmV0VThrZTdjdXRoRmsxZXBzSDB3QlV0V255UDV2cTJITDlTTkxJODdBUDZNWUMwOEUxZklkZEF1VW14Wld0ZzhsMUttQ2p3S25zakRLLUZnWHk4UXVnaXJlSXpuVzQtNEpUQXZrZ21vRGZtODZBNHEweVRwb0thTFF0TmhJNXEzZVpjN1Y1Q3ZyVzNTNDhRSXY1YTF1U1hDbFFNVkdObTlBdGk5ZmNvaHIxWE1BdUluRU1CSS1pVVgxVlVGRnU4YVhBbXVpN3JfdThuV1hoeUhwdzhabzA0RjQ0b0JLUlhKODk4V1pXeU9WVnJ4LTlIdGc1WXVHRUdwU3BobUFSRzhpOTM4aTVpSjVQRFp2TTFxZWc1V0o2QzdCRGJ3MlhGd1AtLTdBR19ScDlITHB1TUF6RTFmdDJkanFMeXQxLVM1Vk9INVZVdUYzd0s5XzBFWC1YbURNODlNdGVUZ1Z3QktBTEtqa0EwSGphNTE0U3NrekVSV1laZXYzQldpU0VPQVJyRVZKOHpVQUJJVDhhVnhJMFI5Wlc3OWxQbkNXOFhNQ3ZUaTNGYWl5ZW1yWWI3elozcW9wTTg4TV8xQndOcXlUdFV2ZHNIb2ZR?oc=5",
    "t": "2026-12-17T15:56:59.000Z",
    "sum": "عقد الدكتور إبراهيم صابر، محافظ القاهرة، اجتماعًا موسعًا لمتابعة الموقف التنفيذي ومعدلات الإنجاز في ملف التصالح في بعض مخالفات البناء، وذلك بحضور المهندس عصام شعث مساعد وزير التنمية."
-  },
-  {
-   "cat": "أهم الأخبار",
-   "title": "مصر تحصد جائزة GAH للشراكة الأفريقية في بناء قدرات الطيران المدني",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxQRV83cWpGckdIQUZ2bWVxVXlFZmd1TWZpXzR5ZnpuN3R5a2RaNzdSUzN1N1c4U0xCbklhTkJ2UmE0cVZtZmQyLWNCakkyVkRVaW1MelEwU01PZTlEcWlHM2lhWkluQkZzd2ZORFVmejROZ2xNWWItXzliR1BXUmhWVXRpTy1oQTlDVUN4TTBJYWp0LXk0bjFsSF9PRzB6TDRSYmMtT2pkMnI5d0RlRGRxU0tiX0ZjU2F3ejBCS096LWlVR2MyNXFudDRPeE85RTl0V2lIQVZJSTB4MGNHMnk5MGwxSjNqZUwycEtNekpkMlFOa0M2czJMbm0xaktOSW9IdnpTVlA1elJlQW1hSGxlNm1XQ2FoaDA4RHFFZG5OSDBiWEQ5b1B0amdmcjhLSmFDOXp6SnlDbDdCU3VMNXRKcFdKaVVWU2RMekZhaHIwdmxKOWJ5RlNacWlkMFg0dXMwV00zTTd4bDdZa2VJdTNQU3Nlc09PZzdzUDFvTmVhaXZZV2duSGhqbmJUOVliU3dQS2R2VHFPNGJSd21TY2NwR2RvQ1hGMGtlZzZHQ1BvOER0TjFfeU9Gd2pmTzZYZGV5bkdBRDVPakZobEZWY245cXVBc2tMUElvTWxJ0gHWA0FVX3lxTE9uc01YYU1YWUxnWjNTYUVJS1JyTHdwUzd5UjJlTXN4ZHBqcVdSRC1aTTVpYmRXb2VQNnhGald5Wm5WektJQXNPaTFUb0NvZXRGSFg3NUVIazVxWmFiQm9GbUZ6XzdHeU1sYUNfRFVJc2g5VUVDZnlVbklzR2RDUE9DaXF4UnBiWGVEQ2RjdmNmWjJpSDRrYmtDbVUwa0ZyeGRiTW1qNFBFb0xsNjJXaEpOcEpnejJpbEVSUkJ0aXhaWGlNV2NveTNfNUNaakNRWXBYcVM4WDBMZmR2NmJUdm1QQ0pFcnhiMzAyRUZTY1FIbzZCdE16Q2dJR0FldDJVcHdRemNJMnhWTnYwWlRJM21pd0V3RzdfNzhKdDBGMjhhaWRLTWtVMXRKU1ZhRnpnTXU3TUlTZWZ5UjVDRXdteTNqeWYxOU9yeDFGSm9wR0lsVVZPdlFuYnhGNWRNcTAxS2N6dmx6OE9EU2JrUU5TaU5BaHkwSVFqMzE0d1VNTHlBQkdCQU9qTkRaak5uRi00OFRZcGxpbDlhakpEc2dSU1dDakVkeGdWOXkxdlZjSWEydEZ3Z2REbEVUaEpwVFlKLW5ueW5rWG1hVUxqU1N6TGpDaXVjVkZ3?oc=5",
-   "t": "2026-12-17T15:21:00.000Z",
-   "sum": "حصدت مصر جائزة الشراكة الإفريقية لبناء القدرات في مجال الطيران المدني (GAH African Aviation Capacity Partnership Award)، تقديرًا لإسهاماتها في إتاحة خبراتها للدول الأفريقية"
   },
   {
    "cat": "اقتصاد",
@@ -210,14 +229,6 @@
    "t": "2026-12-17T12:47:00.000Z"
   },
   {
-   "cat": "رياضة",
-   "title": "مصدر من اتحاد السلة يكشف لـ في الجول سبب توقيع غرامة على الزمالك أكبر من الأهلي",
-   "source": "FilGoal",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE80a3FvZnZVWURDSlE0bkw4SVI1cHhMdWt5ZktDV2NxODUySlhsZHFJVWg5UGFXdHlEQXl1YjlWaTRqb2JMbWgyamx3Ul91TlI40gHrBEFVX3lxTE5lWTBIQkZXNGx4bk40ckdHbUpWOThiT1A2Z0ktS3dhUW50U1JZcHdSd3hObGlreVdGSFlLbkZ4RnpIUjNlQ29ZU19QbXZDbFlfMUZKNjdXMzhRckwxRmliNVlhMGtuU1Axa0VFZF9faWNrQVlNNC14eVVjNjFXLVNBSV9pQl91MzdJVUVzWnlLMXJ1czdXc052RE9NdHZETE5xVFdtdVk0WktqTVd1cDFGclQ3TkJVaUVrQlhKdzU0czNOd2lfam5xdERCbk5EZDl1eFpvaFU3NktHdzl3NFlnVERXRC12ZUFZQkNFWURmQTVCNi1lSHlTMnp3b0UtQ3JEdG54VlE3N3ROeGljc2RJRmhMV1dPREFLaHF4YTNCamFfUHNJdVdnb215dk9tMElkWE1WZ3ZJcGwtd0RJbWZUY2FmZGxsQ1V4SmNTUHZnN3lrcVgyX3AwMTk4V1BKM2hkM183MVhMUDBVWldVbHl6TkhlZ2NyazU1QkJldGZMclZvUUxVZThsajdPR1FBS2dVTU1CSy1tVWgtelVuSll6UHZXSGRfYm1kLUtJaWFTc1dsdFFndDRJcTBUQUJ1LS1qZkNiOGIwYVBPNXZiOVp5b3hDcjlOOXRFcjd5R2NLZDhGRDdtcHlGQXN0bmE3Z19YNnNMU0JPVmpQRW5NYmZCaE9hUElOUVQxUEJNRW1HRDJVcklicE5HUVJlSzNOaFdiOFBYMVcwNzZBWDRTVzhQY19xNmE0YmktcGdTNHAzS1VwemxMU2tTYjRhU0FNMTVwUW5BX0otREdNVXBPQnBkNWNnODJaMF9KZVE?oc=5",
-   "t": "2026-12-17T12:34:00.000Z",
-   "sum": "وقال المصدر لـ FilGoal.com : \"سبب غرامة الزمالك أكبر من الأهلي؟ وفقا لتقرير مراقب المباراة، فإن تجاوزات جماهير الزمالك كانت أكثر من جمهور الأهلي\". وتوج الزمالك ببطولة السوبر المصري لكرة السلة للرجال لعام 2026، بعد الفوز على الأهلي في النهائي."
-  },
-  {
    "cat": "أسعار",
    "title": "أسعار الذهب في مصر ترتفع مجدداً والفجوة السعرية تقفز إلى 248 جنيهاً",
    "source": "العربية",
@@ -238,19 +249,11 @@
    "source": "بوابة الأهرام",
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9VdFYzaUVDTjdTbEN1UWl2YUozczFXVE9yeldjWVBIYmVoYnczZmo3NFZ3VEc1ckRPTGN0SWxILWU4ekZpdzdxWmFjMWNKVzVYNlRja293?oc=5",
    "t": "2026-12-17T11:09:00.000Z"
-  },
-  {
-   "cat": "أهم الأخبار",
-   "title": "مدبولى يتابع تنفيذ البنية التحتية لمشروعات الاستدامة الزراعية لمستقبل مصر",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPQ1pvS2tRWXc1N3NxVnB6YUE3WWVST2FMNy13TmktanZRWFFhTWNOM1I2a3JMWUdfUmV1Z0dGNWYzTVhBYUxmMzZWdm9JTFdIV0pDb1RvWFVxUEplVEFrQ3pWSzRzeWRBMDctMVRPdmJfLU1jVlJIdU5oUTB3bTBOQU1oZDhEVXVFUzF4eWZ3bU5DRUcxWXAtYTUzUWVWdVd0UzBrUUYyLUV4V2pLdk50ZlpMQlBhNldWSVBYNEt3OWRIM0ZDX2hVWW5nMy03QjJpMnVBY1FncF94aWg5d21QdUpfa0JZQmp6N3hDLXBFVXVsazEtX3FLMFJ6dm9OWlg5MjhacXJOMjZTMFd6UlBzQXI2b0phZmtpSlM4U2ViWHJaaV9vemJ1Y3lSZzBSaEtKZ083dHhIcEJvVk5mbU10ek04V3Nac2h5NHVCdHR0ZXJHNnlmR3V6eURZYWRGMDhUdzNYYUhZVU9ocDJmUE44QVdXMkpoVFZUWHVVVXNnZ3lMS3E2Q3E4czNaRm1NVDJQcHRUUG1oUXQwdndJQmpBU1Y0QkhSelMzM2tZNkR6aFh1NTlHXy0xenJPblc1UlAxRWdqcEFzNjlfMm5aR2c5bk95dEdzdkx1WVlTT1R5MU5XRXdicEFBRkZwbnlrRlBlZTQ2SVd4ekEwcnRhR3ZaaHpFRG9aeHlxbTU4a1ZSdFRBYWpjN2xGS2pPaHBYVkRKcExkYWJ3bDNlbjZBbGItZFF6RW1USXRrQndxMFI4bmZwQ1J5bVdRYlFnQzdUTmU0QkpCdzdndk9EWktIWXAxTE9pYzE1TnPSAeIEQVVfeXFMTmFsRFZUSW1sbjd4eEItZzVNXzcyQWt1QjA4ZGxIemJCa01lUGJ1Ukl3QkhDTmhXS3ZTTnRIS2xsQmhpaTZsQUpYMzZZRkRpdGpFckRYd1lVVlFmdFEtaDIxbkJ0cjdia2ItNENMNzUtWGxUYTE5cXFmcTAzVE9GazFyMEY4a1JuM2tXbnZSWFZCeXRGSTdEZjRScVFmdmxXdjBncGdzZjRHS3J4M2ZMNml2NVV1ejl5UU5qbU5ZUVVaTVNFVFFKeUZONVk5VVpuX0pEa3ZVeUVsWWJaXzlfTTl0bW5WWkZtWVVFeVRlc2VLOTJ1RGUyWFVQUDBoMHRwM29Jbi1WWFhJZjVVMDJ4WXd4Z0FIOUNzRzRkcjBBNzFyc2pSZ19abjNjNnM1bkM0OXZBQkg0a204QmZnNmRKZDBCbDhBbGJabWsyYkdsdC14YzAtenpoVFlYcl9zLUxTUGhtbGVVNG1OYzBrY3h4a0dZN1FPdFYtSEhFTkxUZWQ3aFRWeUlGWU9Cd2ZvU2FJN1MxWnFUVVZweW1xUFdMRVRkbmVCSXpvRnQxY1Q4Ukw0YmM2RWRuSHM0RGdKY1dnT05UUlBTYkJtN2NwZEk3X3RyZ09mN19lRFNwZGdZSGdlSjN5Y3VmNWg1QzRWSmVfQUdnVWhMV2FmVi1GazhHcWpBTlk2Vk11VFUxLWlhaGxGdFFYaGxaNmVKNkpZeDkzSUZoclU2dlhCRnpxbXNGbnBRTmtOVWdHS3R0OTdRTmxZTVdybGRqX1JHNTZsSXF3Q2J2ZThHVDFPSWszX1RNMy1KUQ?oc=5",
-   "t": "2026-12-17T09:38:00.000Z",
-   "sum": "تابع الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، الموقف التنفيذي لأعمال البنية التحتية الداعمة لمشروعات الاستدامة الزراعية لجهاز مُستقبل مصر للتنمية المُستدامة. جاء ذلك في اجتماع عقده اليوم؛ بحضور الدكتور هاني سويلم، وزير الموارد المائية والري…"
   }
  ],
- "fxAt": "2026-12-17T19:45:42.674Z",
- "goldAt": "2026-12-17T19:45:42.674Z",
- "newsAt": "2026-12-17T19:45:42.674Z",
+ "fxAt": "2026-12-17T21:51:47.656Z",
+ "goldAt": "2026-12-17T21:51:47.656Z",
+ "newsAt": "2026-12-17T21:51:47.656Z",
  "goldPremium": 1.028,
  "goldPremiumNote": "معايرة على سعر الصاغة يوم 17 ديسمبر 2026 (عيار 21 نحو 5810 جنيه)",
  "sections": {
@@ -362,19 +365,10 @@
    },
    {
     "cat": "الذكاء الاصطناعي",
-    "title": "مايكروسوفت: الذكاء الاصطناعي لن ينهي دور الإنسان",
-    "source": "سكاي نيوز عربية",
-    "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxPZ2Y0ZzNXWWRabUxHSzVXU3drLXkyNUViWTV1YkM3QlZmT2VrS3FtUm1PRm03NXhyMUNRUHNYT2Ztem02T3c3bjg1YzhGWlF0SlZ5OE9RcFBkc2ZranhnaWtOZHE2amZ4ZlRlLVM1U2FNLVl1clhQT2V5NzNGVEtNamZQWGNFM3YtUTVvLV9OVk55Z3FwV1FDTUZ4NmNsb1JZeGowMVc0UTFad193eVh1SlVYWGdadTBSdzBHV0FIbE05ZE1wTnFrRzN1S2N5akJvUTB1akRYbThGNTdkZnV1OW5VTEN5cHlqMFJrVUZleWJOakNmNzJTbnZpd2VYOFk2Q05HSjdJRTZ4Z2J4QzZUVTg3VlFkMzdfQTJKdTVxR3BlMTNjQ3Z1OXZDLVozRV94R0l4MWJVREc4ZHVISHJXajkwT2VFTi1Mb3lITk1ubjMzRWlBbW1hVW4ydl9QZGFZRjV3WnRwaVJhcm5UMV9nRDlzRkhjeWxPTl91dk03a0JZdzRCUnNVVzU1UGpIaU5zVmQ5MVMxTjFpZ9IBnwNBVV95cUxPOXg4c0hwd1NqNHRlNml0M2JrbHI4dFZVNmVQcW9aRWw4Zm1lejhtbzFVcllVd2YtVHdOVW1CZDhFTkFUazFoeG14UllXRXdmTFd6ZFU5MVY3NlhldnJkNnRmYUVhemxBRmNJOTR5a3phSUtyNWd6cThwVER5aVAxY09vMUJjTEYybjZPMVJpalR3NUxseGs1YndJODJ3WUFDQkFkcTdaWm5jczgwSUh3YThmdzJtaXVNalhHblctSjlxaHZLS2ZZVTIxbGpOSlN4amhabFFsNmRPdzhBTGZlVHV4TXQ1Y0NsMERhVkJ1V1plMHVpdmNrM1R1aE5jMm9henA3cmUzRnZIRUJ5QkRNM0NUOTFLTEk0MHJBVVFxa0RwUTBrY2k3RHNxZVJtYjdtUFdZZy1vTFNsbkRHbFdQQjEtNWhibVBjYjhsTTBVVmw0NjBJS2paV3Z3WUxHbkgxVnJQUDFoMGpjZ2NqRl9HVktZdnhEMXdYQ1dlclRXemZJWDB1dlQxcDZnQmh6aGlieVU4eG45YjZKWXdzcllV?oc=5",
-    "t": "2026-12-17T14:20:44.000Z",
-    "sum": "ماذا لو بدأت التكنولوجيا التي صنعناها لتفهمنا تتحدث مع بعضها بلغة لا نفهمها؟ ليس هذا مشهداً من الخيال العلمي، بل أحد السيناريوهات التي بدأت تثير القلق في عالم الذكاء الاصطناعي."
-   },
-   {
-    "cat": "مصر الرقمية",
-    "title": "441 ألف خريج منذ إطلاقها.. مدير مبادرات أجيال مصر الرقمية: 1600 خريج من دفعة الرواد الرقميون وإنجاز 3 مشروعات عمل شرط للتخرج.. 5 مسارات تكنولوجية تتصدر برامج تأهيل الشباب للعمل الحر وربط المتدربين بفرص التوظيف",
-    "source": "اليوم السابع",
-    "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxQOWpaeENXbVE2cWg1V09adDVGZFpVcmhyMGZ2aENpMU1GV0NsMjhIMnVZRVlnRkt3YVE1Q3ZULU43OTJJSF93WXNYVEtIX0NpNHF6TlRxTF94MjliNFJHX2NoWTZ5NGx2aDFWNWlYOC1nTzRxNXV4UFBfSmVoamU2STVzSHd2Nl94cVowRnJDXzRMUHVHT285OGdISmlRWElQZHJ2RTJhcF9QaEp6b2gxazQza0M2aWtMcVZoX3NJUnhnd3FmcGZURmI2bG4zWnFWRU1GLWhMWWhCdUF0blJGNzVId1BoMU9XeTFBenBCYVJ6U0I2N3FyMWY5djNIcGEzc0xfOXFrM0xseG1pajR1ZG9hS3ZUUXRoM1NscUo5Um9paEJEOXhDT3haUkdCNWM3RkVUVHNVd28yNWs1d19kT2xESnhMWTFpWlRvYTRKaW4wcVpsQkltRFFXdEdOY1kzeF9aQjNzc2VPTjREczM1dWp2NE4xZmZEaE16UkFmcndaaWU2dnVKdHZKZ0pPSDVTQzRYVHVUNEdiVEpDTkJKUnBER3R5ZjNZRERNc2FqUWZJV2pzNmo0eHNKUFpQaTVLZUVZ0gG-A0FVX3lxTFB5YkMxUkI5TEZBVDNzNEh4eW84YWtKaE9Ma2VyNW9fSnVqOHVQS0pmbk03V2xGTXlRbmFRVlpqcDZ4cThSeGJKUXJ6Z2gyaktvTlp3ZWMtcU9TS280OWkwdmZ1WGZHRTBULUJaTjYtc1JYOTZjV2V0SXVYQnBQdldrNWhaVEF1Wkx3b0xYRnQxRG1iQ3p2SGM2UGl5SDVoWVhRaDhCRGFka1hYT1ZEWmY3dENkaXJmMC1haEpXM1U4NG5wTTczMk8tME5lVmt4NmU0MzZ2bi1GeENUY0gzZzA4MHdtdXltRWtnQjJ1X3Bwa2VYVVg1UWJBaHhKZ0o1VGNSSHpEYUlGdlJKQl9wMEpaTGI0Z1hkVzd6Q3EtWDkwZzV5Zm9hVlhENTVibzBBUDhtNVd2WkNuRkZUOGJwd2lQYnhvcF85MDNvR0VrTUJ6VmRzYl9RLVFCVEpkZ2RySFpHUUNZcnc1VU9EYU1uR05kcjVyeElvUWpncVY5c25rZWlxdWpNd243c09wQkNFM3NJWHEtTHlYMjB0YnhUWXVtX3M2dmJJVXZFR2RjUjd0N3BYLUltREFoS0dJUDN3?oc=5",
-    "t": "2026-12-17T13:00:00.000Z",
-    "sum": "تستهدف وزارة الاتصالات وتكنولوجيا المعلومات إعداد كوادر رقمية مؤهلة لمتطلبات سوق العمل، من خلال مبادرات تدريبية تستهدف مختلف الفئات العمرية، بداية من طلاب المدارس وصولًا إلى الخريجين."
+    "title": "النشرة الرقمية - بين الهجمات السيبرانية والصحة النفسية.. من يُحاسَب عندما يخطئ الذكاء الاصطناعي؟",
+    "source": "مونت كارلو الدولية",
+    "url": "https://news.google.com/rss/articles/CBMi_wVBVV95cUxQU1I0cl9hZVh1bmFxTy1TZndfVE8wRm42U3R2WmFKUEZUZHlpVmZON0VnWERKVURZSHRDNHpPZHJFeWZlWi1LT3F3R2JlSkpkVV9WenpJMTZFeEJlNlhQbDNSNnVOLWpKMlhYYnYwcDBoUUhSMFZwdkthZUZZUHdBdFRXQjJCV1p3UGt2MXNSaTR4c0RtTlYwem1pb0l6ejNJeUx6bFloel9sczJ0eFd5Z09tbVlDUm9sZGFhdVhEalZGZGk1SnRISndmcHBfTFdKMXJZaVBKWlBrTk9vLUs2NlJTV2t0LUxYVzE0cloyN2ZJc2VfVWxsTVJCWGsxc2labnNLS0lyUm5wTWdmQy11MGhaRHZUZTVKS0F2T2szRlR4ODF4YTFoLXRVWVc1TWhGYmYyN085TWJLQnB1Z0VEVnMtbVFSZFpDMWZLYWRrdnNQbTlhWVhrVVpZTTNTbzUwcnZsZ1ZoVHZDU1ZhdkFISkVZTGVHMndldzNqSC16ZUhfZklDSVRjbmIyWkxONGUyb0ZFN0g1bWxGTGFkSFlHNDlxRUl1VThQZGdmT1JrR1JmUmpwdzJDV3VzVFJ0Y0hsZEczb3EzTVdWUVJsMjJuZ2VoZnVyM2FRcnZKUHZJZFZyeDNrRlI5ekxsUzZzSF9mYlIwUTh0VUxIZXZWVDVWdGZHS2ZmSkFhWEc4TG9IWFJKS3RpUnlGS2xZNnc3RENOdm5lbEtfUTFPenJxN1pzdGt5bzlmX1VKbWtwd05FNi1mSzlQLVR6WWh1aV84OVlqWnpjLUZ6c0dtRWtlR2FZdWRkNzZVSjV3NVVyMkoyS2l0X2VRUjJuSXJ5UnF5VXBoZW9jNzc1NWNjcjVHbEVsVFowcVEzM2Y0MTI1S0RzT0NTekhWMV9rLUpHS1JKYU1LZ2wtR3pZVGdVbW1pOGZJXzlmNTI0NGhsd3hjN1ppcER4MGZtcTJJdUFkQnRYZ0JuZlM0dFljdzJxS3phQ19jdmNxaW5odnZSNnVualJNVQ?oc=5",
+    "t": "2026-12-17T13:54:25.000Z"
    },
    {
     "cat": "الذكاء الاصطناعي",
@@ -386,33 +380,41 @@
    },
    {
     "cat": "تقنية",
+    "title": "جوجل تتيح للمدارس تعطيل أدوات الذكاء الاصطناعي في محرك البحث",
+    "source": "صحيفة الوطن",
+    "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxNVnBZR1MzcDY4OE5XcGNXRXdvbDhFVDhaMnJZR3cxaGtidi1VdHh0bXdmdHpHeUg5RFlaS25tR1g4aF9YZkRjWTlCdXpiOXZWeWZGYlpvTDhRejNXSnAwWTNEOEpuVzczWmxwR3VPMVYtTDNfNTItTl9RMDdDbjNZaGpzSjQ1cDhZS2RVT0luOE9NQ3VZVmhaSEZkSUxMRFVLd21sZDNMS2Qzc1RfcE9JMVpCam90M2owUTdLTF80Y0tiNzRZc0hoUzZmZDl1eWtKckdrb3k3S2ozdXFVYUJSRmNnbnlUVDFmZHYyZWx1RFhERDRiNUtqY3B3bzByNTBqbkV4UXQ2S0RQWFg1YkpsNUktNzZVZzhwSVVtUGdKUVBSSzFVSUdoRGJSOFBVbFZsLTZSbjg0UlYyMHAyWDQ0OUtRVDJBYXJERGtXUHdiRWN1Y2ZsblZLRzFiNC1xSDVOZFEtRlctazVJZ1AzaklfdjJzeVpHU2pRelpJa3ZMTTdveThYMk8xMnk4ZjdrRUl5clZZU1RqMEZXTmp5OThzd1I4U3E?oc=5",
+    "t": "2026-12-17T04:25:41.000Z",
+    "sum": "أعلنت شركة «جوجل» اعتزامها إتاحة خيار للمدارس يسمح بتعطيل أدوات الذكاء الاصطناعي في محرك البحث الخاص بها، وذلك ضمن تسوية مع لجنة التجارة الفيدرالية الأمريكية، وفق ما نقلته وكالة الأنباء السعودية."
+   },
+   {
+    "cat": "مصر الرقمية",
+    "title": "استراتيجية التحول الرقمى بعصر الذكاء الاصطناعي.. محاضرة بجامعة القاهرة الأهلية",
+    "source": "اليوم السابع",
+    "url": "https://news.google.com/rss/articles/CBMi_wRBVV95cUxOOHc5SU9jaEdtemYwcU01OF9FR3RoekRWNXlma2h0Wm12VmR3Y2dzd3JyX1VpR0JleC1Va3FiMnVJcURxZVJ0WjN3TGpLcWRGWDU3Nkpyb3ZWRkI4dFlXZnVNVS16bFRRNVVhU0dWc1lQeG9waGI0dkdjLVJXa0tyZkdSd2o0dnVaUmNBRzkwT2xzdmhZTkFZRnh0YnRsZXd3RV9NWkhpek9KLUtFOGxiMDU0MTE0eGNTZEI3UElyWlVZbmpnSHJGQkFwNS1BOFlvRjE2bFRrT2d1Rk15MEZuQzBzSHFhX1NCX3lMWTVKWHhOY2tRRjNMSjc5a1hzMU84aGhMbmNGWnpxd01LemlEeU9GdXNVZENhcGlnVnFGYmNBLTJmTG5zV29WbTJaOHZxenBOMDMwMThaMnJyaVpyZ3NzVFdjMXdSaUltOFcyaGNTekFxc1hsQzhrOFJvREd1UjVRNjM5YWhNNmNzdlh0Rkhpd0MwME1scFp3T0p5WGZacGdEUE1RN3dfcVVaZ050YXlHQXp6Q0hWYnhvbHk5QUozcGo0Zi1TdzB4dTR0amxBVlQyVGxhOTN2Uk5nZGs2SjdvZVlXMC01cmJQVlBEbGJQLXB4T0tPSEx5VnkwLWRkOS1COUFSU2x5UFVybmgyT3dHSUh0SDVSeVdJSlduMGNZazBBOHd5aDg1VERwWmJqblZ2UkVwSGVHTUtiVmpwNGRtSmxScnFtTmxJU0dNYzhzNVNFdmxmbDFmM0t6NW9TTWlzZGg3bFN5MDViZWV0RHpqbjluOVVMVkkzYy1UdjhSRmRTQzFUWXJKVnkxVEhLYmE4WTdJXzdzNF9LM0XSAfoEQVVfeXFMT1dsQWRSZ3RhLXRzYzAzUkM2bHFBaWFidnA4dGlJM0pRdzZ5ZU9pYjBYc2M1N1BxcXAzUVFtbW9ycW52M3ZjYkxTamZSQlY4d2Jua1pvMWtzNDdUOE5fanlWaDhsRXpLSWp5UDZMLTVqendDZFBfWGU0SmhaYzUtNDlUbkN5OVB1MW1SVkJhVlVoajZ5bzdNTnFLLUNBV1VhSjdkdHZnR3MtN3h6dEluMk5IQngtX0RURzU2dHBkcWFDbnpZcUxsZ2pybXhVV0t1YWdnUUg2VTQxWDB5RkJPZVlDM1hIWmlVRW1sMVI4SnpwNl9GQWpWNWpjVWg3enF0WmlBcHFPaFBaQ01YeHVVd3VualM1aTFwQlpWZ2QzUnFBR2RTMW56MUNaTHRlelBzdEFsZlZReGNjbXduSWV0TFRxa3ZXNW5pU1BjazB2MjNIU2NqX2o2MlFfV2JjcldUc01DOVJ0VFVvSjdoMnJ1MFNqTVRxODZoNHlsN1hTVXdzelFnWmhQaU1udUpLVkxqZFBUYlg3NG01N002R0JPQk1GaV9IaHRvSzJXX25iTFRkejQ2TC1KYkwycWF1QUFNY0FCLU9ubWtSNWtPbkFiSDF1OFVPU3V5Q0tFd3Z3bHBLbGpHc2hPcUZITVlMN2M1RVVTNGtWaVJ5QXlhdDdzQ2MyT3MwYzZ4VEFXMFNpQUZJNTJGc3RteHdGdjhXeU1MRWo1ZngzWjN2TldLRVg5LW00bXNKUzN5NEpjRlYtekk3UUFyVFZRZ0lsSzdCVi1ycWN6SWwyMG1PNUF4SENhVEJkS0dnQnhndExTTl9EczVoT0tNN1VOSW5fUQ?oc=5",
+    "t": "2026-12-16T07:49:00.000Z",
+    "sum": "في إطار حرص جامعة القاهرة الأهلية على ربط العملية التعليمية بالتطورات المتسارعة في مجالات التكنولوجيا والتحول الرقمي، وتعزيز وعي طلابها بالتوجهات الوطنية. جاءت المحاضرة تحت رعاية الدكتور محمد سامي عبد الصادق ، رئيس جامعة القاهرة الأهلية…"
+   },
+   {
+    "cat": "تقنية",
     "title": "أطلقت شركة OpenAI تقنية الذكاء الاصطناعي التي تتحكم في أجهزة الكمبيوتر أسرع بخمس مرات.",
     "source": "Vietnam.vn",
     "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjBmV0k0Nm0taEVfUGJqd2hTY3RJLXBiNXlUcGU2UzJ0RDducVpFemVzWW1TV0RNWThxWEFEa1FMNGtYLWdhQVNZYjVEUDA4bC1YdzBQTGlBdzE5a0VUcENST0xCcDljZ2xBUWl4Wm5SazNmcE0taGhtX3dqVTg1dnFRMWY?oc=5",
     "t": "2026-12-16T07:26:31.000Z",
     "sum": "تستطيع أداة Skydive من OpenAI التحكم تلقائيًا في الماوس ولوحة المفاتيح وتبديل التطبيقات للتعامل مع المهام، بسرعة تتجاوز بكثير أنظمة الذكاء الاصطناعي السابقة. بدلاً من مجرد الإجابة على الأسئلة في نافذة الدردشة…"
-   },
-   {
-    "cat": "تقنية",
-    "title": "OpenAI تتعهد بمساعدة أستراليا في مواجهة موجة هجمات سيبرانية",
-    "source": "الشرق",
-    "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOWVJodHdYQXYzbFB0a2djbzRNNmQwTFNPQTYybmxVU1NTUHdRWmZJTk9FZEZ0XzU4cUJ3bDItX1E0WTJXLUdWeXJ2cE9GWW04alc4Z1BkV0wxZWcyZHNEMVBZa2ZNQ2hwZ1VWcjJtVTNyaHhRckN3N20xaU5oS1JxSms4TmQ3WXg5QlJoLWdvNXB5VTZJOWY0LThRT2dtbmFuTklHa1RIajJ2emc1QmRvV0c4b3RtaXFYa3ZvUnFxd3ZZSVAxMmZ4czJOdVBiTVFBdTc0MjlfdFEtRVNsZGFuSUtXUE9IeU5GQTIyNlk1OHZqNkN5R2NBTG9BVTUwVjB2dXBPaHBHZ0Y5R1JDTnZXQUJRU0lzWWpLRUE4XzllYzVnNUwzTTI0R0czMHN4bHljS3FxRmNleUpvM3FaNlZoWnVDeXRjRVFyaHRfOHdENVZneng1R3ozN09nYnpaM3gwcHFNQ3paT3R1YXlFelVGbkJnLU1NdFREam4wMDlOdVRqeEtjLXlDYnZucGNGekx4S0JIYllmdGJHRTlRczJzdV9YZzRHZWx0NWFTN1poMUN2Q0FvZVc2eEx4S2ZkODBoU2lJOUFESlUyZw?oc=5",
-    "t": "2026-12-15T13:07:48.000Z",
-    "sum": "تعهدت شركة OpenAI بمساعدة أستراليا في التصدي لموجة من الهجمات السيبرانية، وأبلغت رئيس الوزراء أنتوني ألبانيز بأنها تراجع الكيفية التي استغل بها قراصنة نماذجها، ونماذج شركات تطوير الذكاء الاصطناعي الأخرى، في شن الهجمات."
    }
   ]
  },
  "weather": {
-  "at": "2026-12-17T19:45:42.674Z",
+  "at": "2026-12-17T21:51:47.656Z",
   "cities": [
    {
     "name": "القاهرة",
     "lat": 30.0444,
     "lon": 31.2357,
-    "temp": 13,
-    "feels": 12,
-    "hum": 62,
-    "wind": 3,
+    "temp": 12,
+    "feels": 11,
+    "hum": 70,
+    "wind": 2,
     "code": 0,
     "max": 19,
     "min": 8,
@@ -426,28 +428,28 @@
      },
      {
       "d": "2026-12-18",
-      "code": 3,
+      "code": 2,
       "max": 20,
       "min": 10,
       "rain": 0
      },
      {
       "d": "2026-12-19",
-      "code": 3,
-      "max": 22,
-      "min": 11,
+      "code": 2,
+      "max": 21,
+      "min": 10,
       "rain": 0
      },
      {
       "d": "2026-12-20",
       "code": 3,
       "max": 21,
-      "min": 8,
+      "min": 9,
       "rain": 0
      },
      {
       "d": "2026-12-21",
-      "code": 2,
+      "code": 3,
       "max": 22,
       "min": 9,
       "rain": 0
@@ -455,8 +457,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 21,
-      "min": 11,
+      "max": 25,
+      "min": 10,
       "rain": 0
      },
      {
@@ -474,7 +476,7 @@
     "lon": 29.9187,
     "temp": 17,
     "feels": 15,
-    "hum": 66,
+    "hum": 63,
     "wind": 12,
     "code": 2,
     "max": 18,
@@ -491,14 +493,14 @@
       "d": "2026-12-18",
       "code": 2,
       "max": 19,
-      "min": 14,
+      "min": 13,
       "rain": 0
      },
      {
       "d": "2026-12-19",
       "code": 3,
       "max": 21,
-      "min": 13,
+      "min": 12,
       "rain": 0
      },
      {
@@ -511,15 +513,15 @@
      {
       "d": "2026-12-21",
       "code": 3,
-      "max": 20,
-      "min": 12,
+      "max": 21,
+      "min": 11,
       "rain": 0
      },
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 23,
-      "min": 12,
+      "max": 22,
+      "min": 11,
       "rain": 0
      },
      {
@@ -535,10 +537,10 @@
     "name": "المنصورة",
     "lat": 31.0409,
     "lon": 31.3785,
-    "temp": 12,
-    "feels": 11,
-    "hum": 78,
-    "wind": 5,
+    "temp": 11,
+    "feels": 10,
+    "hum": 82,
+    "wind": 4,
     "code": 1,
     "max": 19,
     "min": 9,
@@ -552,16 +554,16 @@
      },
      {
       "d": "2026-12-18",
-      "code": 2,
-      "max": 21,
+      "code": 3,
+      "max": 20,
       "min": 10,
       "rain": 0
      },
      {
       "d": "2026-12-19",
       "code": 3,
-      "max": 20,
-      "min": 11,
+      "max": 21,
+      "min": 10,
       "rain": 0
      },
      {
@@ -581,8 +583,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 21,
-      "min": 11,
+      "max": 22,
+      "min": 10,
       "rain": 0
      },
      {
@@ -598,11 +600,11 @@
     "name": "أسيوط",
     "lat": 27.1783,
     "lon": 31.1859,
-    "temp": 12,
-    "feels": 11,
-    "hum": 75,
-    "wind": 3,
-    "code": 1,
+    "temp": 11,
+    "feels": 10,
+    "hum": 79,
+    "wind": 4,
+    "code": 2,
     "max": 19,
     "min": 9,
     "days": [
@@ -624,7 +626,7 @@
       "d": "2026-12-19",
       "code": 0,
       "max": 23,
-      "min": 8,
+      "min": 7,
       "rain": 0
      },
      {
@@ -644,8 +646,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 26,
-      "min": 9,
+      "max": 25,
+      "min": 10,
       "rain": 0
      },
      {
@@ -661,10 +663,10 @@
     "name": "أسوان",
     "lat": 24.0889,
     "lon": 32.8998,
-    "temp": 15,
-    "feels": 12,
-    "hum": 56,
-    "wind": 13,
+    "temp": 14,
+    "feels": 11,
+    "hum": 60,
+    "wind": 16,
     "code": 0,
     "max": 20,
     "min": 10,
@@ -725,9 +727,9 @@
     "lat": 27.2579,
     "lon": 33.8116,
     "temp": 16,
-    "feels": 14,
-    "hum": 62,
-    "wind": 15,
+    "feels": 13,
+    "hum": 54,
+    "wind": 14,
     "code": 0,
     "max": 20,
     "min": 14,
@@ -749,13 +751,13 @@
      {
       "d": "2026-12-19",
       "code": 1,
-      "max": 22,
+      "max": 21,
       "min": 15,
       "rain": 0
      },
      {
       "d": "2026-12-20",
-      "code": 3,
+      "code": 1,
       "max": 21,
       "min": 15,
       "rain": 0
@@ -769,8 +771,8 @@
      },
      {
       "d": "2026-12-22",
-      "code": 2,
-      "max": 24,
+      "code": 3,
+      "max": 23,
       "min": 16,
       "rain": 0
      },
@@ -787,11 +789,11 @@
     "name": "طنطا",
     "lat": 30.7865,
     "lon": 31.0004,
-    "temp": 12,
-    "feels": 11,
-    "hum": 76,
-    "wind": 5,
-    "code": 1,
+    "temp": 11,
+    "feels": 10,
+    "hum": 82,
+    "wind": 6,
+    "code": 2,
     "max": 20,
     "min": 9,
     "days": [
@@ -833,8 +835,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 22,
-      "min": 11,
+      "max": 24,
+      "min": 9,
       "rain": 0
      },
      {
@@ -850,10 +852,10 @@
     "name": "الزقازيق",
     "lat": 30.5877,
     "lon": 31.502,
-    "temp": 12,
-    "feels": 11,
-    "hum": 75,
-    "wind": 6,
+    "temp": 11,
+    "feels": 10,
+    "hum": 82,
+    "wind": 5,
     "code": 1,
     "max": 20,
     "min": 8,
@@ -876,7 +878,7 @@
       "d": "2026-12-19",
       "code": 3,
       "max": 21,
-      "min": 10,
+      "min": 9,
       "rain": 0
      },
      {
@@ -896,8 +898,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 21,
-      "min": 10,
+      "max": 24,
+      "min": 8,
       "rain": 0
      },
      {
@@ -915,8 +917,8 @@
     "lon": 32.3019,
     "temp": 14,
     "feels": 13,
-    "hum": 72,
-    "wind": 9,
+    "hum": 75,
+    "wind": 7,
     "code": 1,
     "max": 18,
     "min": 12,
@@ -931,14 +933,14 @@
      {
       "d": "2026-12-18",
       "code": 3,
-      "max": 19,
-      "min": 11,
+      "max": 18,
+      "min": 13,
       "rain": 0
      },
      {
       "d": "2026-12-19",
       "code": 3,
-      "max": 19,
+      "max": 18,
       "min": 13,
       "rain": 0
      },
@@ -959,8 +961,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 18,
-      "min": 13,
+      "max": 20,
+      "min": 14,
       "rain": 0
      },
      {
@@ -976,11 +978,11 @@
     "name": "السويس",
     "lat": 29.9668,
     "lon": 32.5498,
-    "temp": 16,
-    "feels": 14,
-    "hum": 58,
-    "wind": 6,
-    "code": 2,
+    "temp": 14,
+    "feels": 13,
+    "hum": 67,
+    "wind": 5,
+    "code": 1,
     "max": 20,
     "min": 10,
     "days": [
@@ -995,20 +997,20 @@
       "d": "2026-12-18",
       "code": 2,
       "max": 20,
-      "min": 11,
+      "min": 10,
       "rain": 0
      },
      {
       "d": "2026-12-19",
       "code": 3,
       "max": 21,
-      "min": 11,
+      "min": 10,
       "rain": 0
      },
      {
       "d": "2026-12-20",
       "code": 3,
-      "max": 21,
+      "max": 20,
       "min": 9,
       "rain": 0
      },
@@ -1023,7 +1025,7 @@
       "d": "2026-12-22",
       "code": 3,
       "max": 21,
-      "min": 11,
+      "min": 10,
       "rain": 0
      },
      {
@@ -1039,11 +1041,11 @@
     "name": "المنيا",
     "lat": 28.0871,
     "lon": 30.7618,
-    "temp": 13,
-    "feels": 11,
-    "hum": 74,
-    "wind": 4,
-    "code": 1,
+    "temp": 11,
+    "feels": 9,
+    "hum": 80,
+    "wind": 5,
+    "code": 0,
     "max": 19,
     "min": 9,
     "days": [
@@ -1063,8 +1065,8 @@
      },
      {
       "d": "2026-12-19",
-      "code": 1,
-      "max": 22,
+      "code": 45,
+      "max": 21,
       "min": 8,
       "rain": 0
      },
@@ -1085,8 +1087,8 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 24,
-      "min": 8,
+      "max": 23,
+      "min": 9,
       "rain": 0
      },
      {
@@ -1102,11 +1104,11 @@
     "name": "سوهاج",
     "lat": 26.5591,
     "lon": 31.6957,
-    "temp": 11,
-    "feels": 10,
-    "hum": 76,
+    "temp": 10,
+    "feels": 9,
+    "hum": 80,
     "wind": 4,
-    "code": 0,
+    "code": 1,
     "max": 20,
     "min": 8,
     "days": [
@@ -1121,12 +1123,12 @@
       "d": "2026-12-18",
       "code": 1,
       "max": 21,
-      "min": 7,
+      "min": 8,
       "rain": 0
      },
      {
       "d": "2026-12-19",
-      "code": 1,
+      "code": 2,
       "max": 23,
       "min": 7,
       "rain": 0
@@ -1134,13 +1136,13 @@
      {
       "d": "2026-12-20",
       "code": 3,
-      "max": 24,
+      "max": 25,
       "min": 8,
       "rain": 0
      },
      {
       "d": "2026-12-21",
-      "code": 1,
+      "code": 3,
       "max": 25,
       "min": 9,
       "rain": 0
@@ -1148,7 +1150,7 @@
      {
       "d": "2026-12-22",
       "code": 3,
-      "max": 27,
+      "max": 26,
       "min": 10,
       "rain": 0
      },
@@ -1166,9 +1168,9 @@
     "lat": 25.6872,
     "lon": 32.6396,
     "temp": 14,
-    "feels": 13,
-    "hum": 57,
-    "wind": 3,
+    "feels": 12,
+    "hum": 59,
+    "wind": 4,
     "code": 0,
     "max": 20,
     "min": 10,
@@ -1183,7 +1185,7 @@
      {
       "d": "2026-12-18",
       "code": 0,
-      "max": 21,
+      "max": 22,
       "min": 9,
       "rain": 0
      },
@@ -1196,23 +1198,23 @@
      },
      {
       "d": "2026-12-20",
-      "code": 2,
+      "code": 3,
       "max": 24,
       "min": 9,
       "rain": 0
      },
      {
       "d": "2026-12-21",
-      "code": 2,
+      "code": 3,
       "max": 25,
-      "min": 10,
+      "min": 11,
       "rain": 0
      },
      {
       "d": "2026-12-22",
       "code": 3,
       "max": 27,
-      "min": 10,
+      "min": 11,
       "rain": 0
      },
      {
@@ -1230,7 +1232,7 @@
     "lon": 34.33,
     "temp": 16,
     "feels": 14,
-    "hum": 55,
+    "hum": 54,
     "wind": 7,
     "code": 0,
     "max": 21,
@@ -1246,22 +1248,22 @@
      {
       "d": "2026-12-18",
       "code": 2,
-      "max": 22,
+      "max": 21,
       "min": 13,
       "rain": 0
      },
      {
       "d": "2026-12-19",
-      "code": 1,
+      "code": 2,
       "max": 22,
-      "min": 14,
+      "min": 13,
       "rain": 0
      },
      {
       "d": "2026-12-20",
-      "code": 3,
+      "code": 2,
       "max": 23,
-      "min": 15,
+      "min": 14,
       "rain": 0
      },
      {
@@ -1275,7 +1277,7 @@
       "d": "2026-12-22",
       "code": 3,
       "max": 26,
-      "min": 15,
+      "min": 16,
       "rain": 0
      },
      {
@@ -1310,10 +1312,6 @@
    "s": "عقد الدكتور إبراهيم صابر، محافظ القاهرة، اجتماعًا موسعًا لمتابعة الموقف التنفيذي ومعدلات الإنجاز في ملف التصالح في بعض مخالفات البناء، وذلك بحضور المهندس عصام شعث مساعد وزير التنمية.",
    "u": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD-%D9%81%D9%89-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%88%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2/7659278"
   },
-  "مصر تحصد جائزة GAH للشراكة الأفريقية في بناء قدرات الطيران ا": {
-   "s": "حصدت مصر جائزة الشراكة الإفريقية لبناء القدرات في مجال الطيران المدني (GAH African Aviation Capacity Partnership Award)، تقديرًا لإسهاماتها في إتاحة خبراتها للدول الأفريقية",
-   "u": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-GAH-%D9%84%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/7659254"
-  },
   "البنك المركزي المصري يبقي على معدلات الفائدة الرئيسية دون تغ": {
    "s": "لجنة السياسات النقدية التابعة للبنك المركزي المصري تبقي خلال اجتماعها اليوم الخميس، سعر الإقراض لليلة واحدة دون تغيير عند 21%، كما أبقت سعر الإيداع لليلة واحدة دون تغيير عند 20%.",
    "u": "https://www.cnbcarabia.com/161554/2026/17/12/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D9%82%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%B9%D8%AF%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1"
@@ -1321,10 +1319,6 @@
   "أسباب تجعل رحيل إمام عاشور خسارة لا يحتملها الأهلي!": {
    "s": "يعيش إمام عاشور فترة مهمة في مشواره مع الأهلي المصري، بعدما بدأ يستعيد جزءًا من مستواه المعهود، ونجح في وضع بصمته التهديفية أمام بترول أسيوط، في توقيت يحتاج فيه ورغم البداية المتعثرة هذا الموسم…",
    "u": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%AC%D8%B9%D9%84-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D8%A7-%D9%8A%D8%AD%D8%AA%D9%85%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
-  },
-  "مصدر من اتحاد السلة يكشف لـ في الجول سبب توقيع غرامة على الز": {
-   "s": "وقال المصدر لـ FilGoal.com : \"سبب غرامة الزمالك أكبر من الأهلي؟ وفقا لتقرير مراقب المباراة، فإن تجاوزات جماهير الزمالك كانت أكثر من جمهور الأهلي\". وتوج الزمالك ببطولة السوبر المصري لكرة السلة للرجال لعام 2026، بعد الفوز على الأهلي في النهائي.",
-   "u": "https://www.filgoal.com/articles/544314"
   },
   "محافظ الجيزة: تطوير المرافق بأرض اللواء وميت عقبة يحسن الخدم": {
    "s": "شارك الدكتور أحمد الأنصاري محافظ الجيزة في فعاليات ختام برنامج الارتقاء الحضري وتعزيز فرص العمل بالمناطق غير المخططة، وذلك بحضور الدكتور إبراهيم صابر محافظ القاهرة.",
@@ -1370,14 +1364,6 @@
    "s": "شارك أحمد رزق، رئيس مصلحة الكفاية الإنتاجية والتدريب المهني، في المؤتمر الإقليمي السنوي للدول الشريكة في التحالف الأوروبي للتدريب المهني وتأتي مشاركة رئيس مصلحة الكفاية الإنتاجية والتدريب المهني في إطار توجه المصلحة لتعزيز التعاون الدولي في مجالات التدريب…",
    "u": "https://www.youm7.com/story/2026/12/11/%D9%85%D8%B5%D8%B1-%D8%AA%D9%86%D8%B6%D9%85-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%84%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%84%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%A9/7651217"
   },
-  "مايكروسوفت: الذكاء الاصطناعي لن ينهي دور الإنسان": {
-   "s": "ماذا لو بدأت التكنولوجيا التي صنعناها لتفهمنا تتحدث مع بعضها بلغة لا نفهمها؟ ليس هذا مشهداً من الخيال العلمي، بل أحد السيناريوهات التي بدأت تثير القلق في عالم الذكاء الاصطناعي.",
-   "u": "https://www.skynewsarabia.com/business/1912000-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%86%D9%87%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86"
-  },
-  "441 ألف خريج منذ إطلاقها.. مدير مبادرات أجيال مصر الرقمية: 1": {
-   "s": "تستهدف وزارة الاتصالات وتكنولوجيا المعلومات إعداد كوادر رقمية مؤهلة لمتطلبات سوق العمل، من خلال مبادرات تدريبية تستهدف مختلف الفئات العمرية، بداية من طلاب المدارس وصولًا إلى الخريجين.",
-   "u": "https://www.youm7.com/story/2026/12/17/441-%D8%A3%D9%84%D9%81-%D8%AE%D8%B1%D9%8A%D8%AC-%D9%85%D9%86%D8%B0-%D8%A5%D8%B7%D9%84%D8%A7%D9%82%D9%87%D8%A7-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7658633"
-  },
   "الذكاء الاصطناعي الفائق.. قدرات تتجاوز البشر ولا يزال افتراض": {
    "s": "شكل افتراضي من الذكاء الاصطناعي تتجاوز قدراته المعرفية قدرات أذكى البشر في جميع المجالات تقريبا، من العلوم إلى التخطيط الاستراتيجي. ويصفه معجم كامبريدج بأنه نظام حاسوبي أو آلة تحاكي بعض خصائص الدماغ.",
    "u": "https://www.aljazeera.net/encyclopedia/2026/12/17/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D9%82-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2"
@@ -1386,22 +1372,26 @@
    "s": "تستطيع أداة Skydive من OpenAI التحكم تلقائيًا في الماوس ولوحة المفاتيح وتبديل التطبيقات للتعامل مع المهام، بسرعة تتجاوز بكثير أنظمة الذكاء الاصطناعي السابقة. بدلاً من مجرد الإجابة على الأسئلة في نافذة الدردشة…",
    "u": "https://www.vietnam.vn/ar/openai-ra-mat-ai-dieu-khien-may-tinh-nhanh-gap-5-lan"
   },
-  "OpenAI تتعهد بمساعدة أستراليا في مواجهة موجة هجمات سيبرانية": {
-   "s": "تعهدت شركة OpenAI بمساعدة أستراليا في التصدي لموجة من الهجمات السيبرانية، وأبلغت رئيس الوزراء أنتوني ألبانيز بأنها تراجع الكيفية التي استغل بها قراصنة نماذجها، ونماذج شركات تطوير الذكاء الاصطناعي الأخرى، في شن الهجمات.",
-   "u": "https://asharq.com/technology/206312/openai-%D8%AA%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%88%D8%AC%D8%A9-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9/"
+  "هل يرحل إمام عاشور عن الأهلي للدوري السعودي؟ تقارير سعودية ت": {
+   "s": "بث تليفزيون اليوم السابع تغطية خاصة من إعداد وتقديم نورهان طمان بعد أن كشفت تقارير صحفية عن اقترب إمام عاشور، لاعب وسط الفريق الأول بالنادي وكشف حامد الحارثي، مقدم البرامج بقناة ثمانية السعودية، عن تطورات جديدة بشأن اهتمام التعاون بالتعاقد مع نجم الأهلي…",
+   "u": "https://www.youm7.com/story/2026/12/17/%D9%87%D9%84-%D9%8A%D8%B1%D8%AD%D9%84-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%84%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/7659537"
   },
-  "مدبولى يتابع تنفيذ البنية التحتية لمشروعات الاستدامة الزراعي": {
-   "s": "تابع الدكتور مصطفى مدبولي، رئيس مجلس الوزراء، الموقف التنفيذي لأعمال البنية التحتية الداعمة لمشروعات الاستدامة الزراعية لجهاز مُستقبل مصر للتنمية المُستدامة. جاء ذلك في اجتماع عقده اليوم؛ بحضور الدكتور هاني سويلم، وزير الموارد المائية والري…",
-   "u": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%89-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D8%B5%D8%B1/7658714"
+  "جوجل تتيح للمدارس تعطيل أدوات الذكاء الاصطناعي في محرك البحث": {
+   "s": "أعلنت شركة «جوجل» اعتزامها إتاحة خيار للمدارس يسمح بتعطيل أدوات الذكاء الاصطناعي في محرك البحث الخاص بها، وذلك ضمن تسوية مع لجنة التجارة الفيدرالية الأمريكية، وفق ما نقلته وكالة الأنباء السعودية.",
+   "u": "https://www.alwatan.com.sa/article/%D8%AC%D9%88%D8%AC%D9%84-%D8%AA%D8%AA%D9%8A%D8%AD-%D9%84%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A"
+  },
+  "استراتيجية التحول الرقمى بعصر الذكاء الاصطناعي.. محاضرة بجام": {
+   "s": "في إطار حرص جامعة القاهرة الأهلية على ربط العملية التعليمية بالتطورات المتسارعة في مجالات التكنولوجيا والتحول الرقمي، وتعزيز وعي طلابها بالتوجهات الوطنية. جاءت المحاضرة تحت رعاية الدكتور محمد سامي عبد الصادق ، رئيس جامعة القاهرة الأهلية…",
+   "u": "https://www.youm7.com/story/2026/12/16/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D8%A8%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9/7657224"
   }
  },
  "sumStat": {
-  "todo": 9,
-  "decoded": 9,
-  "fetched": 2,
-  "ok": 2,
+  "todo": 13,
+  "decoded": 13,
+  "fetched": 3,
+  "ok": 3,
   "fail": {
-   "status 403": 7
+   "status 403": 10
   },
   "ai": "off (no key)"
  },
@@ -1412,14 +1402,13 @@
   "تعرف على سعر الذهب فى مصر بعد قرار البنك المركزى الأخير": "https://www.youm7.com/story/2026/12/17/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D8%A8%D8%B9%D8%AF-%D9%82%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%89/7659341",
   "أسعار الذهب في مصر بحلول تعاملات مساء الخميس 17 ديسمبر 2026": "https://egyptbanks.info/13561/article/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D8%AE%D9%85%D9%8A%D8%B3-17-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
   "محافظ القاهرة يتابع ملف التصالح فى مخالفات البناء.. ونسبة ال": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D9%85%D9%84%D9%81-%D8%A7%D9%84%D8%AA%D8%B5%D8%A7%D9%84%D8%AD-%D9%81%D9%89-%D9%85%D8%AE%D8%A7%D9%84%D9%81%D8%A7%D8%AA-%D8%A7%D9%84%D8%A8%D9%86%D8%A7%D8%A1-%D9%88%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AC%D8%A7%D8%B2/7659278",
-  "مصر تحصد جائزة GAH للشراكة الأفريقية في بناء قدرات الطيران ا": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%B5%D8%B1-%D8%AA%D8%AD%D8%B5%D8%AF-%D8%AC%D8%A7%D8%A6%D8%B2%D8%A9-GAH-%D9%84%D9%84%D8%B4%D8%B1%D8%A7%D9%83%D8%A9-%D8%A7%D9%84%D8%A3%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A8%D9%86%D8%A7%D8%A1-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D8%B7%D9%8A%D8%B1%D8%A7%D9%86/7659254",
   "البنك المركزي المصري يبقي على معدلات الفائدة الرئيسية دون تغ": "https://www.cnbcarabia.com/161554/2026/17/12/%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D8%A8%D9%82%D9%8A-%D8%B9%D9%84%D9%89-%D9%85%D8%B9%D8%AF%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D8%A7%D9%84%D8%B1%D8%A6%D9%8A%D8%B3%D9%8A%D8%A9-%D8%AF%D9%88%D9%86-%D8%AA%D8%BA%D9%8A%D9%8A%D8%B1",
   "\"المركزي\" المصري يثبت سعر الفائدة ويتوقع موعد تراجع التضخم": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/17/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D9%8A%D9%82%D8%B1%D8%B1-%D8%AA%D8%AB%D8%A8%D9%8A%D8%AA-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
   "أسباب تجعل رحيل إمام عاشور خسارة لا يحتملها الأهلي!": "https://www.winwin.com/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%B3%D8%A8%D8%A7%D8%A8-%D8%AA%D8%AC%D8%B9%D9%84-%D8%B1%D8%AD%D9%8A%D9%84-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%AE%D8%B3%D8%A7%D8%B1%D8%A9-%D9%84%D8%A7-%D9%8A%D8%AD%D8%AA%D9%85%D9%84%D9%87%D8%A7-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
   "مصطفى الكاشف يصل إلى القائمة القصيرة لجوائز الأوسكار بفيلم B": "https://gate.ahram.org.eg/News/6034900.aspx",
-  "مصدر من اتحاد السلة يكشف لـ في الجول سبب توقيع غرامة على الز": "https://www.filgoal.com/articles/544314",
   "أسعار الذهب في مصر ترتفع مجدداً والفجوة السعرية تقفز إلى 248": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/17/%D8%A7%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%AA%D8%B1%D8%AA%D9%81%D8%B9-%D9%85%D8%AC%D8%AF%D8%AF%D8%A7-%D9%88%D8%A7%D9%84%D9%81%D8%AC%D9%88%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D9%8A%D8%A9-%D8%AA%D9%82%D9%81%D8%B2-%D8%A7%D9%84%D9%89-248-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-",
   "محافظ الجيزة: تطوير المرافق بأرض اللواء وميت عقبة يحسن الخدم": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D8%A7%D9%84%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A8%D8%A3%D8%B1%D8%B6-%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1-%D9%88%D9%85%D9%8A%D8%AA-%D8%B9%D9%82%D8%A8%D8%A9-%D9%8A%D8%AD%D8%B3%D9%86-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA/7658953",
+  "محافظ القاهرة: برنامج الارتقاء الحضري يحسن جودة الحياة للموا": "https://gate.ahram.org.eg/News/6034857.aspx",
   "نقابة لصناع المحتوى.. مشروع قانون يثير الجدل في مصر": "https://www.skynewsarabia.com/middle-east/1911518-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D9%84%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D9%85%D8%AD%D8%AA%D9%88%D9%89-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%8A%D8%AB%D9%8A%D8%B1-%D8%A7%D9%84%D8%AC%D8%AF%D9%84-%D9%85%D8%B5%D8%B1",
   "موعد زيادة المعاشات 2027 في مصر.. هل تصرف الزيادة الجديدة في": "https://www.almasryalyoum.com/news/details/4438747",
   "أصحاب المعاشات.. هل يستحقون هذا الجزاء؟": "https://gate.ahram.org.eg/Daily/News/205803/4/1038797/%D9%82%D8%B6%D8%A7%D9%8A%D8%A7-%D9%88%D8%A7%D8%B1%D8%A7%D8%A1/%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-%D9%87%D9%84-%D9%8A%D8%B3%D8%AA%D8%AD%D9%82%D9%88%D9%86-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A1%D8%9F.aspx",
@@ -1433,12 +1422,13 @@
   "موعد تطبيق زيادة الحد الأدنى للأجور في القطاع الخاص 2027.. ا": "https://www.elbalad.news/7213837",
   "مصر تنضم رسميا للتحالف الأوروبي للتدريب المهني ورئيس الكفاية": "https://www.youm7.com/story/2026/12/11/%D9%85%D8%B5%D8%B1-%D8%AA%D9%86%D8%B6%D9%85-%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D9%84%D9%84%D8%AA%D8%AD%D8%A7%D9%84%D9%81-%D8%A7%D9%84%D8%A3%D9%88%D8%B1%D9%88%D8%A8%D9%8A-%D9%84%D9%84%D8%AA%D8%AF%D8%B1%D9%8A%D8%A8-%D8%A7%D9%84%D9%85%D9%87%D9%86%D9%8A-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%83%D9%81%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A5%D9%86%D8%AA%D8%A7%D8%AC%D9%8A%D8%A9/7651217",
   "نصيحة واحدة لحماية بياناتك الشخصية من الاختراق والاحتيال في ": "https://www.alarabiya.net/technology/cybersecurity-privacy/2026/12/17/%D9%86%D8%B5%D9%8A%D8%AD%D8%A9-%D9%88%D8%A7%D8%AD%D8%AF%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA%D9%83-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D9%88%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-  "مايكروسوفت: الذكاء الاصطناعي لن ينهي دور الإنسان": "https://www.skynewsarabia.com/business/1912000-%D9%85%D8%A7%D9%8A%D9%83%D8%B1%D9%88%D8%B3%D9%88%D9%81%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D9%86%D9%87%D9%8A-%D8%AF%D9%88%D8%B1-%D8%A7%D9%84%D8%A5%D9%86%D8%B3%D8%A7%D9%86",
-  "441 ألف خريج منذ إطلاقها.. مدير مبادرات أجيال مصر الرقمية: 1": "https://www.youm7.com/story/2026/12/17/441-%D8%A3%D9%84%D9%81-%D8%AE%D8%B1%D9%8A%D8%AC-%D9%85%D9%86%D8%B0-%D8%A5%D8%B7%D9%84%D8%A7%D9%82%D9%87%D8%A7-%D9%85%D8%AF%D9%8A%D8%B1-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A3%D8%AC%D9%8A%D8%A7%D9%84-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7658633",
   "الذكاء الاصطناعي الفائق.. قدرات تتجاوز البشر ولا يزال افتراض": "https://www.aljazeera.net/encyclopedia/2026/12/17/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D9%82-%D9%82%D8%AF%D8%B1%D8%A7%D8%AA-%D8%AA%D8%AA%D8%AC%D8%A7%D9%88%D8%B2",
   "أطلقت شركة OpenAI تقنية الذكاء الاصطناعي التي تتحكم في أجهزة": "https://www.vietnam.vn/ar/openai-ra-mat-ai-dieu-khien-may-tinh-nhanh-gap-5-lan",
-  "محافظ القاهرة: برنامج الارتقاء الحضري يحسن جودة الحياة للموا": "https://gate.ahram.org.eg/News/6034857.aspx",
-  "مدبولى يتابع تنفيذ البنية التحتية لمشروعات الاستدامة الزراعي": "https://www.youm7.com/story/2026/12/17/%D9%85%D8%AF%D8%A8%D9%88%D9%84%D9%89-%D9%8A%D8%AA%D8%A7%D8%A8%D8%B9-%D8%AA%D9%86%D9%81%D9%8A%D8%B0-%D8%A7%D9%84%D8%A8%D9%86%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AF%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%8A%D8%A9-%D9%84%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D9%85%D8%B5%D8%B1/7658714",
-  "OpenAI تتعهد بمساعدة أستراليا في مواجهة موجة هجمات سيبرانية": "https://asharq.com/technology/206312/openai-%D8%AA%D8%AA%D8%B9%D9%87%D8%AF-%D8%A8%D9%85%D8%B3%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A3%D8%B3%D8%AA%D8%B1%D8%A7%D9%84%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D9%85%D9%88%D8%AC%D8%A9-%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9/"
+  "سفير مصر ببيروت يستقبل مجموعة من الكوادر المصرية العاملة بمك": "https://gate.ahram.org.eg/News/6035176.aspx",
+  "هل يرحل إمام عاشور عن الأهلي للدوري السعودي؟ تقارير سعودية ت": "https://www.youm7.com/story/2026/12/17/%D9%87%D9%84-%D9%8A%D8%B1%D8%AD%D9%84-%D8%A5%D9%85%D8%A7%D9%85-%D8%B9%D8%A7%D8%B4%D9%88%D8%B1-%D8%B9%D9%86-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%84%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D8%B3%D8%B9%D9%88%D8%AF%D9%8A-%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1-%D8%B3%D8%B9%D9%88%D8%AF%D9%8A%D8%A9/7659537",
+  "كاملة أبو ذكري: الفيلم القصير هو اللي علمني وكنت أتمنى الاست": "https://gate.ahram.org.eg/Videos/179181.aspx",
+  "النشرة الرقمية - بين الهجمات السيبرانية والصحة النفسية.. من ": "https://www.mc-doualiya.com/%D8%A8%D8%B1%D8%A7%D9%85%D8%AC/%D8%A7%D9%84%D9%86%D8%B4%D8%B1%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/20261217-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D8%AC%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B3%D9%8A%D8%A8%D8%B1%D8%A7%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A%D8%A9-%D9%85%D9%86-%D9%8A%D9%8F%D8%AD%D8%A7%D8%B3%D9%8E%D8%A8-%D8%B9%D9%86%D8%AF%D9%85%D8%A7-%D9%8A%D8%AE%D8%B7%D8%A6-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
+  "جوجل تتيح للمدارس تعطيل أدوات الذكاء الاصطناعي في محرك البحث": "https://www.alwatan.com.sa/article/%D8%AC%D9%88%D8%AC%D9%84-%D8%AA%D8%AA%D9%8A%D8%AD-%D9%84%D9%84%D9%85%D8%AF%D8%A7%D8%B1%D8%B3-%D8%AA%D8%B9%D8%B7%D9%8A%D9%84-%D8%A3%D8%AF%D9%88%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%81%D9%8A",
+  "استراتيجية التحول الرقمى بعصر الذكاء الاصطناعي.. محاضرة بجام": "https://www.youm7.com/story/2026/12/16/%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D8%A8%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%85%D8%AD%D8%A7%D8%B6%D8%B1%D8%A9-%D8%A8%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A%D8%A9/7657224"
  }
 }
