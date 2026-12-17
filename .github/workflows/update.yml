@@ -23,7 +23,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
+      - name: Install Claude SDK (للملخصات بـ Haiku لو المفتاح موجود)
+        run: npm i --no-save --no-package-lock --silent @anthropic-ai/sdk || true
       - run: node scripts/update.mjs
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       - name: Commit data
         run: |
           git config user.name "nabd-masr-bot"

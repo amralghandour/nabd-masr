@@ -268,6 +268,34 @@ function summarize(html, title) {
   if (s.length < 70 || !/[\u0600-\u06FF]{3}/.test(s)) return "";
   return twoLines(s);
 }
+// Haiku 5.5 (اختياري): لو فيه ANTHROPIC_API_KEY في أسرار الريبو، يلخّص نص المقال بالذكاء الاصطناعي؛ غير كده الملخص المجاني
+let ai = null;
+if (process.env.ANTHROPIC_API_KEY) {
+  try { const { default: Anthropic } = await import("@anthropic-ai/sdk"); ai = new Anthropic(); }
+  catch (e) { log("sdk missing:", e.message); }
+}
+function articleText(html) {
+  html = html.replace(/<(script|style|noscript|svg|nav|header|footer|aside)[\s\S]*?<\/\1>/gi, " ");
+  const desc = meta(html, "og:description") || meta(html, "description");
+  const paras = [...html.matchAll(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/gi)].map((m) => clean(m[1]))
+    .filter((p) => p.length > 40 && /[\u0600-\u06FF]{3}/.test(p) && proseLike(p) && !/حقوق|©|اشترك|تابعونا|اقرأ أيضا|للمزيد|إقرأ/.test(p));
+  return [desc, ...paras].filter(Boolean).join("\n").slice(0, 6000);
+}
+const aiStat = { used: 0, fail: 0, inTok: 0, outTok: 0 };
+async function aiSummary(title, text) {
+  const r = await ai.messages.create({
+    model: "claude-haiku-5-5",
+    max_tokens: 1500,
+    output_config: { effort: "low" },
+    system: "أنت محرر أخبار مصري. اكتب ملخصًا للخبر في سطرين إلى ثلاثة أسطر بالضبط (بين 25 و45 كلمة)، بالعربية الفصحى البسيطة، يغطي أهم ما في الخبر: من، ماذا، متى، والأرقام المهمة. اعتمد على النص المعطى فقط ولا تضف أي معلومة من عندك. اكتب الملخص فقط بدون عنوان أو مقدمة أو تنسيق.",
+    messages: [{ role: "user", content: `العنوان: ${title}\n\nنص الخبر:\n${text}` }],
+  });
+  aiStat.inTok += r.usage?.input_tokens || 0; aiStat.outTok += r.usage?.output_tokens || 0;
+  if (r.stop_reason === "refusal") throw new Error("refusal");
+  const out = r.content.filter((b) => b.type === "text").map((b) => b.text).join(" ").replace(/\s+/g, " ").trim();
+  if (out.length < 40 || !/[\u0600-\u06FF]{3}/.test(out)) throw new Error("empty");
+  return out;
+}
 const cache = old.sumsV === 2 ? old.sums || {} : {};
 out.sumsV = 2;
 out.sums = {};
@@ -276,7 +304,7 @@ const todo = [];
 for (const n of all) {
   const k = n.title.slice(0, 60);
   if (cache[k]) { out.sums[k] = cache[k]; n.sum = cache[k].s || ""; }
-  else todo.push(n);
+  if (!cache[k] || (ai && !cache[k].ai && !cache[k].aiFail)) todo.push(n);
 }
 const stat = { todo: todo.length, decoded: 0, fetched: 0, ok: 0, fail: {} };
 const fail = (why) => (stat.fail[why] = (stat.fail[why] || 0) + 1);
@@ -300,8 +328,16 @@ await Promise.all(Array.from({ length: 3 }, async () => {
       out.gurl[k] = u;
       const { text } = await getText(u);
       stat.fetched++;
-      const s = summarize(text, n.title);
-      if (s) { n.sum = s; stat.ok++; out.sums[k] = { s, u }; }
+      let s = "", isAi = false, aiFail = false;
+      if (ai) {
+        const body = articleText(text);
+        if (body.length > 150) {
+          try { s = await aiSummary(n.title, body); isAi = true; aiStat.used++; }
+          catch (e) { aiStat.fail++; aiFail = true; log("ai failed:", e.message.slice(0, 80)); }
+        } else aiFail = true;
+      }
+      if (!s) s = summarize(text, n.title);
+      if (s) { n.sum = s; stat.ok++; out.sums[k] = { s, u, ...(isAi && { ai: 1 }), ...(aiFail && { aiFail: 1 }) }; }
       else { fail("extract"); out.sums[k] = { s: "", u }; }
     } catch (e) {
       if (/429/.test(e.message) && !out.gurl[k]) throttled = true;
@@ -309,6 +345,7 @@ await Promise.all(Array.from({ length: 3 }, async () => {
     }
   }
 }));
+stat.ai = ai ? aiStat : "off (no key)";
 out.sumStat = stat;
 log("summaries:", JSON.stringify(stat));
 
