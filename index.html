@@ -143,6 +143,7 @@ dialog::backdrop{background:#060d22b3}
 .li:first-child{border-top:0}
 .li a{color:var(--ink);text-decoration:none;font-weight:600;font-size:16px;line-height:1.5}
 .li a:hover{text-decoration:underline}
+.sum{margin:4px 0 6px!important;color:var(--ink)!important;opacity:.82;font-size:14.5px!important;line-height:1.75!important;font-weight:400;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .li small{color:var(--mute);font-size:13px}
 .li .tag{margin-bottom:2px}
 .secs{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
@@ -303,7 +304,7 @@ function render(){
  const cats=["الكل",...new Set(news.map(n=>n.cat).filter(Boolean))];
  if(!cats.includes(cat))cat="الكل";
  $("chips").innerHTML=cats.map(x=>`<button aria-pressed="${x===cat}" data-c="${esc(x)}">${esc(x)}</button>`).join("");
- $("news").innerHTML=news.filter(n=>cat==="الكل"||n.cat===cat).map(n=>{const l=safe(n.url);return `<article class="n"><span class="tag">${esc(n.cat)}</span><h3>${esc(n.title)}</h3><p>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</p>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">اقرأ الخبر ←</a>`:""}</article>`}).join("");
+ $("news").innerHTML=news.filter(n=>cat==="الكل"||n.cat===cat).map(n=>{const l=safe(n.url);return `<article class="n"><span class="tag">${esc(n.cat)}</span><h3>${esc(n.title)}</h3>${n.sum?`<p class="sum">${esc(n.sum)}</p>`:""}<p>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</p>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">اقرأ الخبر ←</a>`:""}</article>`}).join("");
  $("nwhen").textContent=data.at?"آخر تحديث: "+when(data.at):"";
  const fresh=data.at&&Date.now()-new Date(data.at)<90*60000;
  $("lv").classList.toggle("on",!!fresh);renderWx();renderSecs();$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
@@ -328,7 +329,7 @@ function renderSecs(){
  const S=data.sections||{};
  for(const k of["law","hr","tech"]){
   const l=S[k]||[];
-  $("s-"+k).innerHTML=l.length?l.map(n=>{const u=safe(n.url);return `<div class="li"><span class="tag">${esc(n.cat)}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:`<b>${esc(n.title)}</b>`}<small>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</small></div>`}).join(""):'<p class="note">الأخبار هتظهر هنا مع أول تحديث.</p>';
+  $("s-"+k).innerHTML=l.length?l.map(n=>{const u=safe(n.url);return `<div class="li"><span class="tag">${esc(n.cat)}</span>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n.title)}</a>`:`<b>${esc(n.title)}</b>`}${n.sum?`<p class="sum">${esc(n.sum)}</p>`:""}<small>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</small></div>`}).join(""):'<p class="note">الأخبار هتظهر هنا مع أول تحديث.</p>';
  }
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;render()}});

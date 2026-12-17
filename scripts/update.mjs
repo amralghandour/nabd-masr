@@ -203,6 +203,88 @@ try {
   log("weather failed:", e.message);
 }
 
+// 7) ملخص سطرين لكل خبر — مجاني: من نص المقال نفسه (الوصف الرسمي + أول فقرة)، بدون أي API مدفوع
+const BROWSER = { "user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36", "accept-language": "ar,en;q=0.8" };
+async function getText(url, opt = {}) {
+  const r = await fetch(url, { headers: BROWSER, redirect: "follow", signal: AbortSignal.timeout(12000), ...opt });
+  if (!r.ok) throw new Error("status " + r.status);
+  return { text: await r.text(), url: r.url };
+}
+// فك رابط Google News للوصول لرابط الجريدة الأصلي
+async function realUrl(gn) {
+  const id = (gn.match(/articles\/([^?]+)/) || [])[1];
+  if (!id) return gn;
+  try {
+    const raw = Buffer.from(id.replace(/-/g, "+").replace(/_/g, "/"), "base64").toString("latin1");
+    const m = raw.match(/https?:\/\/[\x21-\x7e]+/);
+    if (m && !raw.startsWith("\x08\x13\x22\x01AU_yqL")) return m[0].replace(/[\x00-\x20].*$/, "");
+  } catch {}
+  const page = (await getText("https://news.google.com/rss/articles/" + id)).text;
+  const sg = (page.match(/data-n-a-sg="([^"]+)"/) || [])[1];
+  const ts = (page.match(/data-n-a-ts="([^"]+)"/) || [])[1];
+  if (!sg || !ts) throw new Error("no sig");
+  const req = [[["Fbv4je", `["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],"${id}",${ts},"${sg}"]`, null, "generic"]]];
+  const r = await fetch("https://news.google.com/_/DotsSplashUi/data/batchexecute", {
+    method: "POST",
+    headers: { ...BROWSER, "content-type": "application/x-www-form-urlencoded;charset=UTF-8" },
+    body: "f.req=" + encodeURIComponent(JSON.stringify(req)),
+    signal: AbortSignal.timeout(12000),
+  });
+  const txt = await r.text();
+  const u = JSON.parse(JSON.parse(txt.split("\n\n")[1])[0][2])[1];
+  if (!/^https?:\/\//.test(u)) throw new Error("bad decode");
+  return u;
+}
+const clean = (s) => decode(String(s || "").replace(/<[^>]+>/g, " ")).replace(/&[a-z#0-9]+;/gi, " ").replace(/\s+/g, " ").trim();
+const meta = (h, name) => clean((h.match(new RegExp(`<meta[^>]+(?:property|name)=["']${name}["'][^>]*content=["']([^"']+)`, "i")) || h.match(new RegExp(`<meta[^>]+content=["']([^"']+)["'][^>]*(?:property|name)=["']${name}["']`, "i")) || [])[1]);
+// قصّ لسطرين/3 سطور (~170–260 حرف) عند نهاية جملة
+function twoLines(s) {
+  s = s.replace(/^(?:[^،:]{0,40}(?:-|–|:)\s*)?(?:كتب|كتبت|كتب\s*-)\s*[^:،\-–]{2,40}[:،\-–]\s*/, "").trim();
+  if (s.length <= 260) return s;
+  const cut = s.slice(0, 260);
+  const end = Math.max(cut.lastIndexOf(". ", 259), cut.lastIndexOf("."), cut.lastIndexOf("،"));
+  return (end > 150 ? cut.slice(0, end) : cut.slice(0, cut.lastIndexOf(" "))).replace(/[،,]$/, "") + (end > 150 && cut[end] === "." ? "." : "…");
+}
+function summarize(html, title) {
+  const desc = meta(html, "og:description") || meta(html, "description") || meta(html, "twitter:description");
+  const paras = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => clean(m[1]))
+    .filter((p) => p.length > 60 && /[\u0600-\u06FF]{3}/.test(p) && !/حقوق|©|اشترك|تابعونا|اقرأ أيضا|للمزيد|إقرأ/.test(p));
+  const t0 = title.slice(0, 40);
+  let s = desc && desc.length > 70 && !desc.startsWith(t0) ? desc : "";
+  for (const p of paras) { if (s.length >= 170) break; if (!s.includes(p.slice(0, 40))) s = (s ? s + " " : "") + p; }
+  if (s.length < 70 || !/[\u0600-\u06FF]{3}/.test(s)) return "";
+  return twoLines(s);
+}
+const cache = old.sums || {};
+out.sums = {};
+const all = [...(out.news || []), ...Object.values(out.sections || {}).flat()];
+const todo = [];
+for (const n of all) {
+  const k = n.title.slice(0, 60);
+  if (cache[k]) { out.sums[k] = cache[k]; n.sum = cache[k].s || ""; }
+  else todo.push(n);
+}
+const stat = { todo: todo.length, decoded: 0, fetched: 0, ok: 0, fail: {} };
+const fail = (why) => (stat.fail[why] = (stat.fail[why] || 0) + 1);
+const queue = todo.slice(0, 40);
+await Promise.all(Array.from({ length: 5 }, async () => {
+  for (let n; (n = queue.shift()); ) {
+    const k = n.title.slice(0, 60);
+    try {
+      const u = n.url ? await realUrl(n.url) : "";
+      if (!u || /news\.google\.com/.test(u)) { fail("decode"); continue; }
+      stat.decoded++;
+      n.src = u;
+      const { text } = await getText(u);
+      stat.fetched++;
+      const s = summarize(text, n.title);
+      if (s) { n.sum = s; stat.ok++; out.sums[k] = { s, u }; } else { fail("extract"); out.sums[k] = { s: "", u, tries: (cache[k]?.tries || 0) + 1 }; }
+    } catch (e) { fail(e.message.slice(0, 30)); }
+  }
+}));
+out.sumStat = stat;
+log("summaries:", JSON.stringify(stat));
+
 out.at = now.toISOString();
 await writeFile(FILE, JSON.stringify(out, null, 1) + "\n");
 log("done:", out.news?.length, "news");
