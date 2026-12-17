@@ -245,17 +245,30 @@ function twoLines(s) {
   const end = Math.max(cut.lastIndexOf(". ", 259), cut.lastIndexOf("."), cut.lastIndexOf("،"));
   return (end > 150 ? cut.slice(0, end) : cut.slice(0, cut.lastIndexOf(" "))).replace(/[،,]$/, "") + (end > 150 && cut[end] === "." ? "." : "…");
 }
+const words = (t) => (t.match(/[\u0600-\u06FF]{4,}/g) || []).map((w) => w.replace(/^(?:وال|بال|فال|كال|لل|ال)/, ""));
+const related = (txt, title) => { const tw = words(title); return tw.some((w) => w.length >= 3 && txt.includes(w)); };
+const proseLike = (p) => /[،.؛]/.test(p.slice(0, -4)) && !/[{};=<>]|var |function|inherits|px/.test(p);
 function summarize(html, title) {
+  html = html.replace(/<(script|style|noscript|svg|nav|header|footer)[\s\S]*?<\/\1>/gi, " ");
   const desc = meta(html, "og:description") || meta(html, "description") || meta(html, "twitter:description");
-  const paras = [...html.matchAll(/<p[^>]*>([\s\S]*?)<\/p>/gi)].map((m) => clean(m[1]))
-    .filter((p) => p.length > 60 && /[\u0600-\u06FF]{3}/.test(p) && !/حقوق|©|اشترك|تابعونا|اقرأ أيضا|للمزيد|إقرأ/.test(p));
-  const t0 = title.slice(0, 40);
-  let s = desc && desc.length > 70 && !desc.startsWith(t0) ? desc : "";
-  for (const p of paras) { if (s.length >= 170) break; if (!s.includes(p.slice(0, 40))) s = (s ? s + " " : "") + p; }
+  const paras = [...html.matchAll(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/gi)].map((m) => clean(m[1]))
+    .filter((p) => p.length > 60 && /[\u0600-\u06FF]{3}/.test(p) && proseLike(p) && !/حقوق|©|اشترك|تابعونا|اقرأ أيضا|للمزيد|إقرأ|اقرأ أيضًا/.test(p));
+  const t0 = title.slice(0, 30);
+  let s = desc && desc.length > 70 && !desc.startsWith(t0) && proseLike(desc) && related(desc, title) ? desc : "";
+  for (const p of paras) {
+    if (s.length >= 170) break;
+    if (!s && !related(p, title)) continue;
+    const N = (x) => x.replace(/[^\u0600-\u06FFa-z0-9]/gi, "");
+    const np = N(p), ns = N(s);
+    if (ns.includes(np.slice(0, 20)) || (ns && np.includes(ns.slice(0, 20)))) continue;
+    s = (s ? s.replace(/\s*(\.\.\.|…)$/, "") + " " : "") + p;
+  }
+  s = s.replace(/([.،])(?=[\u0600-\u06FF])/g, "$1 ").replace(/\u200b/g, "").trim();
   if (s.length < 70 || !/[\u0600-\u06FF]{3}/.test(s)) return "";
   return twoLines(s);
 }
-const cache = old.sums || {};
+const cache = old.sumsV === 2 ? old.sums || {} : {};
+out.sumsV = 2;
 out.sums = {};
 const all = [...(out.news || []), ...Object.values(out.sections || {}).flat()];
 const todo = [];
