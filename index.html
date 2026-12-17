@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>نبض مصر: الأسعار والأخبار</title>
+<meta name="description" content="أسعار الذهب والدولار والبنزين والسولار في مصر لحظة بلحظة، مع أهم الأخبار.">
+<meta name="theme-color" content="#0b1f4b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="نبض مصر">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta property="og:title" content="نبض مصر: الأسعار والأخبار">
+<meta property="og:description" content="الذهب والدولار والبنزين والسولار وأهم أخبار مصر">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Cairo:wght@700;800;900&family=Aref+Ruqaa:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#eef1f7,#060d22);--band:#0b1f4b;--band2:#132a63;--panel:light-dark(#fff,#0e1a3b);--ink:light-dark(#0b1f4b,#e8ecf6);--mute:light-dark(#5a6585,#97a3c2);--line:light-dark(#e1e5ef,#1f2d55);--acc:#e0115f;--up:light-dark(#08794b,#3fd69a);--down:light-dark(#c40f53,#ff5c95);--sh:light-dark(0 1px 2px #0b1f4b0d,0 10px 30px -12px #0b1f4b33,0 0 0 #0000);--gold:#c9a227}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans Arabic",Tahoma,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.big,.kv{font-family:Cairo,"IBM Plex Sans Arabic",sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button,select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:0;padding:0 16px;cursor:pointer}
+button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ff8fb8;outline-offset:2px}
+
+/* app bar */
+.bar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--band) 92%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:#fff;border-bottom:1px solid #ffffff14}
+.bar .wrap{display:flex;align-items:center;gap:12px;min-height:66px;flex-wrap:wrap;padding-block:8px}
+.logo{display:flex;align-items:center;gap:10px;margin-inline-end:auto}
+.logo svg{width:38px;height:38px;flex:none}
+.logo b{font:800 20px/1.1 Cairo,sans-serif;display:block}
+.logo small{color:#aab6d8;font-size:13px}
+.pill{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:14px;background:#ffffff14;padding:0 14px;border-radius:99px;min-height:36px}
+.dot{width:9px;height:9px;border-radius:50%;background:#8a94ad}
+.on .dot{background:#ff3b7f;box-shadow:0 0 0 0 #ff3b7f99;animation:p 1.6s infinite}
+@keyframes p{70%{box-shadow:0 0 0 9px #ff3b7f00}100%{box-shadow:0 0 0 0 #ff3b7f00}}
+.ghost{background:#ffffff14;color:#fff}
+.ghost:hover{background:#ffffff24}
+
+/* hero */
+.hero{background:radial-gradient(900px 380px at 85% -10%,#1d3a85 0%,transparent 60%),var(--band);color:#fff;padding:30px 0 96px}
+.hero h1{font-size:clamp(30px,4.6vw,46px);line-height:1.08;margin:0}
+.hero p.lead{color:#b9c4e3;margin:8px 0 0;max-width:60ch}
+.ctl{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:18px}
+#go{background:var(--acc);color:#fff;font-weight:700;display:inline-flex;align-items:center;gap:8px}
+#go:disabled{opacity:.65;cursor:wait}
+#go svg{width:18px;height:18px}
+.spin svg{animation:r 1s linear infinite}
+@keyframes r{to{transform:rotate(-360deg)}}
+select{background:#ffffff14;color:#fff;border:1px solid #ffffff30}
+select option{color:#000}
+#st{font-size:14px;color:#c9d2ec}
+.kpis{display:grid;gap:12px;margin-top:26px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr))}
+.kpi{background:#ffffff0f;border:1px solid #ffffff1f;border-radius:18px;padding:16px 18px}
+.kpi span{color:#aab6d8;font-size:14px;display:block}
+.kv{font-size:clamp(30px,4vw,40px);font-weight:800;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpi .u{font-size:14px;color:#aab6d8;font-weight:500;font-family:"IBM Plex Sans Arabic",sans-serif}
+.chg{font-weight:700;font-size:14px;display:inline-block;margin-top:2px}
+.hero .chg.up{color:#5ee3a9}.hero .chg.dn{color:#ff7aa8}
+.chg.up{color:var(--up)}.chg.dn{color:var(--down)}
+
+/* panels */
+main{margin-top:-66px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:var(--sh)}
+.card h2{font-size:20px;margin:0;display:flex;align-items:center;gap:10px}
+.ic{width:34px;height:34px;flex:none;border-radius:10px;display:grid;place-items:center}
+.ic svg{width:20px;height:20px}
+.note{color:var(--mute);font-size:13px;margin:4px 0 12px}
+.r{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}
+.r b{font-variant-numeric:tabular-nums;font-size:16px}
+.r.blk{display:block}
+.r.blk>div{display:flex;justify-content:space-between}
+.track{height:8px;background:var(--line);border-radius:9px;margin-top:6px;overflow:hidden}
+.track i{display:block;height:100%;border-radius:9px;background:var(--acc)}
+
+/* news */
+section{margin-top:34px}
+.sh{display:flex;justify-content:space-between;align-items:end;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.sh h2{font-size:clamp(26px,3.4vw,34px);margin:0;line-height:1.1}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:14px;scrollbar-width:none}
+.chips button{flex:none;min-height:40px;border-radius:99px;background:var(--panel);color:var(--ink);border:1px solid var(--line);font-size:15px;font-weight:600}
+.chips button[aria-pressed=true]{background:var(--band);color:#fff;border-color:var(--band)}
+.news{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.n{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--sh);display:flex;flex-direction:column;gap:6px}
+.tag{align-self:flex-start;font-size:13px;font-weight:700;color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,transparent);padding:2px 10px;border-radius:99px}
+.n h3{margin:0;font-size:18px;line-height:1.45}
+.n p{margin:0;color:var(--mute);font-size:15px}
+.n a{color:var(--ink);font-size:14px;font-weight:600;margin-top:auto;padding-top:4px}
+.src{font-size:13px;color:var(--mute);margin-top:12px}
+.src a{color:var(--mute)}
+
+/* install dialog */
+dialog{border:0;border-radius:22px;padding:0;max-width:min(520px,calc(100vw - 32px));background:var(--panel);color:var(--ink);box-shadow:0 30px 80px #0008}
+dialog::backdrop{background:#060d22b3}
+.dl{padding:22px 24px}
+.dl h3{margin:0 0 4px;font-size:22px}
+.os{display:grid;gap:12px;margin-top:14px}
+.os div{border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+.os b{display:block;margin-bottom:2px}
+.os ol{margin:4px 0 0;padding-inline-start:20px;color:var(--mute);font-size:15px}
+.dl .act{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.pri{background:var(--acc);color:#fff;font-weight:700}
+.sec{background:var(--line);color:var(--ink)}
+
+.app{margin-top:40px;background:var(--panel);border:1px solid var(--line);border-radius:24px;box-shadow:var(--sh);padding:24px;display:grid;gap:24px;grid-template-columns:auto minmax(0,1fr);align-items:center}
+.qrw{background:#fff;border-radius:18px;padding:10px;width:210px;border:1px solid var(--line)}
+.qr{display:block;width:100%;height:auto}
+.app h2{font-size:clamp(24px,3vw,30px);margin:0 0 6px;line-height:1.15}
+.steps{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));margin-top:14px}
+.steps div{border:1px solid var(--line);border-radius:14px;padding:10px 14px;font-size:15px;color:var(--mute)}
+.steps b{display:block;color:var(--ink)}
+@media(max-width:600px){.app{grid-template-columns:1fr;justify-items:center;text-align:center}.qrw{width:180px}}
+.dqr{display:flex;gap:14px;align-items:center;margin-top:14px}
+.dqr .qrw{width:130px;flex:none;padding:6px}
+/* footer */
+footer{margin-top:44px;background:var(--band);color:#b9c4e3;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center;padding-block:26px}
+footer p{margin:3px 0;max-width:70ch}
+.sig{text-align:center;color:#fff}
+.sig small{display:block;color:#aab6d8;font-size:13px}
+.sig .nm{font:700 34px/1.3 "Aref Ruqaa",Cairo,serif;color:#fff}
+.sig .ln{height:2px;width:120px;margin:4px auto 0;background:var(--acc);border-radius:2px}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+.bar{padding-top:env(safe-area-inset-top)}footer{padding-bottom:env(safe-area-inset-bottom)}
+</style>
+</head>
+<body>
+<div class="bar">
+ <div class="wrap">
+  <div class="logo">
+   <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="11" fill="#e0115f"/><path d="M7 22h7l3-8 5 14 3-6h8" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <div><b>نبض مصر</b><small>الأسعار والأخبار لحظة بلحظة</small></div>
+  </div>
+  <span class="pill" id="lv"><span class="dot"></span><span id="lvt">جاري التحميل</span></span>
+  <button class="ghost" id="inst">ثبّت التطبيق</button>
+ </div>
+</div>
+
+<header class="hero">
+ <div class="wrap">
+  <h1>أسعار اليوم في مصر</h1>
+  <p class="lead">الذهب والدولار والبنزين والسولار في مكان واحد، مع أهم أخبار اليوم.</p>
+  <div class="ctl">
+   <button id="go"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M20 12a8 8 0 1 1-2.3-5.7M20 4v5h-5"/></svg><span>تحديث</span></button>
+   <span id="st" aria-live="polite"></span>
+  </div>
+  <div class="kpis" id="kpis"></div>
+ </div>
+</header>
+
+<main class="wrap">
+ <div class="grid">
+  <div class="card">
+   <h2><span class="ic" style="background:#c9a22722"><svg viewBox="0 0 24 24"><path d="M2 19h20l-2.5-6h-15z" fill="#c9a227"/><path d="M6 12h12l-2-5H8z" fill="#e2c35a"/></svg></span>الذهب</h2>
+   <p class="note">سعر الجرام بالجنيه محسوب من السعر العالمي، بدون المصنعية</p>
+   <div id="gold"></div>
+  </div>
+  <div class="card">
+   <h2><span class="ic" style="background:#2f8f5b22"><svg viewBox="0 0 24 24"><rect x="2" y="6" width="20" height="12" rx="2.5" fill="#2f8f5b"/><circle cx="12" cy="12" r="3.4" fill="#bfe8cf"/></svg></span>العملات</h2>
+   <p class="note">سعر الصرف المتوسط بالجنيه المصري</p>
+   <div id="fx"></div>
+  </div>
+  <div class="card">
+   <h2><span class="ic" style="background:#e0115f1a"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="11" height="18" rx="2" fill="#0b1f4b"/><rect x="6.5" y="5.5" width="6" height="4.5" fill="#9fb4ea"/><path d="M15 9l4 2.5V18a1.6 1.6 0 0 1-3.2 0v-4H15" stroke="#e0115f" stroke-width="1.8" fill="none"/></svg></span>البنزين والسولار</h2>
+   <p class="note" id="fuelnote">السعر الرسمي للتر بالجنيه</p>
+   <div id="fuel"></div>
+  </div>
+ </div>
+
+ <section>
+  <div class="sh"><h2>أهم الأحداث في مصر</h2><span class="note" id="nwhen"></span></div>
+  <div class="chips" id="chips" role="toolbar" aria-label="تصنيف الأخبار"></div>
+  <div class="news" id="news"></div>
+ </section>
+
+ <section class="app" id="app">
+  <div class="qrw" id="qr" role="img" aria-label="رمز QR لفتح نبض مصر على الموبايل"></div>
+  <div>
+   <h2>حمّل «نبض مصر» على موبايلك</h2>
+   <p class="note" style="margin:0;font-size:15px">وجّه كاميرا الموبايل على الرمز، افتح الرابط، وضيفه للشاشة الرئيسية. بيشتغل كتطبيق مستقل ومن غير أي حساب.</p>
+   <div class="steps">
+    <div><b>آيفون</b>كاميرا ← افتح في Safari ← زر المشاركة ← «إضافة إلى الشاشة الرئيسية»</div>
+    <div><b>أندرويد</b>كاميرا أو Google Lens ← افتح في Chrome ← «تثبيت التطبيق»</div>
+    <div><b>ويندوز</b>افتح الرابط في Edge أو Chrome ← أيقونة «تثبيت» في شريط العنوان</div>
+   </div>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div>
+   <p>الأسعار استرشادية وتتحدث تلقائياً كل 30 دقيقة. الذهب محسوب من سعر الأوقية العالمي وسعر الصرف، وقد يختلف قليلاً عن أسعار الصاغة. تأكد منها قبل أي تعامل.</p>
+   <p>أسعار الوقود يحددها قرار لجنة التسعير التلقائي للمنتجات البترولية، ولا تتغير يومياً. الأخبار من Google News.</p>
+  </div>
+  <div class="sig">
+   <small>تصميم وإعداد</small>
+   <div class="nm">عمرو عادل الغندور</div>
+   <div class="ln"></div>
+  </div>
+ </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="dlt">
+ <div class="dl">
+  <h3 id="dlt">ثبّت «نبض مصر» كتطبيق</h3>
+  <p class="note" style="margin:0">مجاني ومن غير تسجيل، ويفتح بضغطة من الشاشة الرئيسية أو سطح المكتب.</p>
+  <div class="os">
+   <div><b>آيفون وآيباد</b><ol><li>افتح الرابط في Safari.</li><li>اضغط زر المشاركة ثم «إضافة إلى الشاشة الرئيسية».</li></ol></div>
+   <div><b>أندرويد</b><ol><li>افتح الرابط في Chrome.</li><li>اضغط «تثبيت التطبيق» بالأسفل، أو من ⋮ اختر «تثبيت التطبيق».</li></ol></div>
+   <div><b>ويندوز</b><ol><li>افتح الرابط في Edge أو Chrome.</li><li>اضغط «تثبيت التطبيق» بالأسفل، أو أيقونة التثبيت في شريط العنوان.</li></ol></div>
+  </div>
+  <div class="act">
+   <button class="pri" id="dins" hidden>تثبيت التطبيق</button>
+   <button class="sec" id="dcopy">نسخ الرابط</button>
+   <button class="sec" id="dclose">إغلاق</button>
+  </div>
+  <p class="note" id="dmsg" aria-live="polite"></p>
+ </div>
+</dialog>
+
+<script src="qrcode.js"></script>
+<script>
+{
+const $=i=>document.getElementById(i);
+let data=null,cat="الكل",deferred=null;
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ok=v=>v!=null&&v!==""&&!isNaN(v);
+const num=(v,d=0)=>ok(v)?Number(v).toLocaleString("ar-EG",{minimumFractionDigits:d,maximumFractionDigits:d}):"—";
+const safe=u=>typeof u==="string"&&/^https:\/\//.test(u)?u:"";
+const chg=(v,d=0)=>!ok(v)||+v===0?"":`<span class="chg ${v>0?"up":"dn"}">${v>0?"▲":"▼"} ${num(Math.abs(v),d)} خلال 24 ساعة</span>`;
+const when=t=>{const d=new Date(t);return isNaN(d)?"":d.toLocaleString("ar-EG",{weekday:"long",day:"numeric",month:"long",hour:"numeric",minute:"2-digit"})};
+const ago=t=>{const m=Math.round((Date.now()-new Date(t))/60000);if(isNaN(m))return"";if(m<60)return`منذ ${num(Math.max(m,1))} دقيقة`;const h=Math.round(m/60);return h<24?`منذ ${num(h)} ساعة`:when(t)};
+
+function render(){
+ const g=data.gold||{},u=data.usd||{},f=data.fuel||{},c=data.change||{};
+ const k=[["ذهب عيار 21",num(g.k21),"ج / جرام",chg(c.k21)],["الدولار",num(u.rate,2),"ج",chg(c.usd,2)],["بنزين 92",num(f.b92,2),"ج / لتر",""],["السولار",num(f.diesel,2),"ج / لتر",""]];
+ $("kpis").innerHTML=k.map(x=>`<div class="kpi"><span>${x[0]}</span><div class="kv">${x[1]} <small class="u">${x[2]}</small></div>${x[3]}</div>`).join("");
+ $("gold").innerHTML=[["عيار 24",g.k24],["عيار 21",g.k21],["عيار 18",g.k18],["عيار 14",g.k14],["الجنيه الذهب (8 جم)",g.pound],["الأوقية عالمياً (دولار)",g.ounce_usd]]
+  .filter(r=>ok(r[1])).map(r=>`<div class="r"><span>${r[0]}</span><b>${num(r[1])}</b></div>`).join("");
+ $("fx").innerHTML=[["الدولار الأمريكي",u.rate]].concat((data.fx||[]).map(r=>[esc(r[0]),r[1]]))
+  .filter(r=>ok(r[1])).map(r=>`<div class="r"><span>${r[0]}</span><b>${num(r[1],2)}</b></div>`).join("");
+ const fr=[["بنزين 95",f.b95],["بنزين 92",f.b92],["بنزين 80",f.b80],["السولار",f.diesel],["غاز السيارات (م³)",f.gas]].filter(r=>ok(r[1]));
+ const mx=Math.max(...fr.map(r=>+r[1]),1);
+ $("fuel").innerHTML=fr.map(r=>`<div class="r blk"><div><span>${r[0]}</span><b>${num(r[1],2)} ج</b></div><div class="track"><i style="width:${(r[1]/mx*100).toFixed(1)}%"></i></div></div>`).join("");
+ $("fuelnote").textContent="السعر الرسمي للتر بالجنيه"+(f.since?" · سارٍ منذ "+f.since:"")+(f.next?" · المراجعة القادمة "+f.next:"");
+ const news=data.news||[];
+ const cats=["الكل",...new Set(news.map(n=>n.cat).filter(Boolean))];
+ if(!cats.includes(cat))cat="الكل";
+ $("chips").innerHTML=cats.map(x=>`<button aria-pressed="${x===cat}" data-c="${esc(x)}">${esc(x)}</button>`).join("");
+ $("news").innerHTML=news.filter(n=>cat==="الكل"||n.cat===cat).map(n=>{const l=safe(n.url);return `<article class="n"><span class="tag">${esc(n.cat)}</span><h3>${esc(n.title)}</h3><p>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</p>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">اقرأ الخبر ←</a>`:""}</article>`}).join("");
+ $("nwhen").textContent=data.at?"آخر تحديث: "+when(data.at):"";
+ const fresh=data.at&&Date.now()-new Date(data.at)<90*60000;
+ $("lv").classList.toggle("on",!!fresh);$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
+}
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(b){cat=b.dataset.c;render()}});
+
+async function load(manual){
+ $("go").disabled=true;$("go").classList.add("spin");
+ try{
+  const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
+  if(!r.ok)throw 0;
+  data=await r.json();render();
+  $("st").textContent=manual?"تم التحديث":"";
+ }catch(e){$("st").textContent=data?"مفيش اتصال، المعروض آخر بيانات محفوظة.":"تعذّر تحميل البيانات، تأكد من الاتصال بالإنترنت."}
+ finally{$("go").disabled=false;$("go").classList.remove("spin")}
+}
+$("go").addEventListener("click",()=>load(true));
+setInterval(()=>{if(!document.hidden)load(false)},5*60000);
+document.addEventListener("visibilitychange",()=>{if(!document.hidden&&data&&Date.now()-new Date(data.at)>10*60000)load(false)});
+load(false);
+
+/* QR */
+const link=location.href.split(/[?#]/)[0];
+try{const q=qrcode(0,"Q");q.addData(link);q.make();$("qr").innerHTML=q.createSvgTag({cellSize:4,margin:2,scalable:true})}catch(e){$("app").hidden=true}
+
+/* install */
+if("serviceWorker" in navigator&&location.protocol==="https:")navigator.serviceWorker.register("sw.js").catch(()=>{});
+addEventListener("beforeinstallprompt",e=>{e.preventDefault();deferred=e});
+addEventListener("appinstalled",()=>{deferred=null;$("inst").hidden=true});
+if(matchMedia("(display-mode: standalone)").matches||navigator.standalone)$("inst").hidden=true;
+const dlg=$("dlg");
+$("inst").addEventListener("click",()=>{$("dins").hidden=!deferred;$("dmsg").textContent="";try{dlg.showModal()}catch(e){dlg.setAttribute("open","")}});
+$("dins").addEventListener("click",async()=>{if(!deferred)return;deferred.prompt();const r=await deferred.userChoice.catch(()=>({}));$("dmsg").textContent=r.outcome==="accepted"?"تم التثبيت، هتلاقيه مع باقي التطبيقات.":"تم الإلغاء.";deferred=null;$("dins").hidden=true});
+$("dcopy").addEventListener("click",async()=>{try{await navigator.clipboard.writeText(link);$("dmsg").textContent="تم نسخ الرابط."}catch(e){$("dmsg").textContent=link}});
+$("dclose").addEventListener("click",()=>dlg.close?dlg.close():dlg.removeAttribute("open"));
+}
+</script>
+</body>
+</html>

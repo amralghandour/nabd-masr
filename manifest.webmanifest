@@ -1,0 +1,17 @@
+{
+ "name": "نبض مصر: الأسعار والأخبار",
+ "short_name": "نبض مصر",
+ "description": "أسعار الذهب والدولار والبنزين والسولار وأخبار مصر لحظة بلحظة",
+ "lang": "ar",
+ "dir": "rtl",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#0b1f4b",
+ "theme_color": "#0b1f4b",
+ "icons": [
+  {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+  {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+  {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+ ]
+}
