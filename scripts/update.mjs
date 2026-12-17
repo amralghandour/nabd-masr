@@ -311,7 +311,7 @@ const fail = (why) => (stat.fail[why] = (stat.fail[why] || 0) + 1);
 const urlCache = old.gurl || {};
 out.gurl = {};
 for (const n of all) { const k = n.title.slice(0, 60); if (urlCache[k]) out.gurl[k] = urlCache[k]; if (out.sums[k]?.u) out.gurl[k] = out.sums[k].u; }
-const queue = todo.slice(0, 25);
+const queue = todo.slice(0, ai ? 40 : 25);
 let throttled = false;
 await Promise.all(Array.from({ length: 3 }, async () => {
   for (let n; (n = queue.shift()); ) {
