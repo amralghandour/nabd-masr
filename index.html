@@ -128,11 +128,30 @@ dialog::backdrop{background:#060d22b3}
 .wt{font:800 clamp(44px,6vw,60px)/1 Cairo,sans-serif}
 .wd{font-size:18px;font-weight:700}
 .wm{color:var(--mute);font-size:14px;display:flex;gap:14px;flex-wrap:wrap;margin-top:4px}
-.days{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:16px}
+.days{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(104px,1fr);gap:10px;margin-top:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+.sub{font-size:16px;margin:18px 0 0;color:var(--mute);font-weight:700}
+.loc{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:14px}
+.geo{font:700 15px Cairo,sans-serif;border:0;border-radius:99px;padding:10px 18px;min-height:44px;background:var(--accent,#e0115f);color:#fff;cursor:pointer;display:inline-flex;gap:8px;align-items:center}
+.geo:disabled{opacity:.6}
+.loc select{font:600 15px Cairo,sans-serif;border:1px solid var(--line);border-radius:99px;padding:9px 14px;min-height:44px;background:var(--card,#fff);color:var(--ink)}
+.loc .note{margin:0}
+button.city{font:inherit;color:inherit;background:none;text-align:start;cursor:pointer;width:100%}
+button.city:hover{border-color:var(--accent,#e0115f)}
+.ptimes{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr))}
+.pt{border:1px solid var(--line);border-radius:14px;padding:12px;text-align:center}
+.pt b{display:block;font-size:15px;color:var(--mute)}
+.pt span{display:block;font:800 22px/1.4 Cairo,sans-serif}
+.pt.nx{border-color:var(--accent,#e0115f);background:color-mix(in srgb,var(--accent,#e0115f) 8%,transparent)}
+.pt.nx b{color:var(--accent,#e0115f)}
+.pt.sr{opacity:.7}
+.pnext{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.pnext .big{font:800 clamp(22px,3.4vw,30px)/1.3 Cairo,sans-serif}
+.pnext .cd{font:800 clamp(26px,4vw,36px)/1 Cairo,sans-serif;color:var(--accent,#e0115f)}
 .day{border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;font-size:14px}
 .day svg{width:36px;height:36px;display:block;margin:4px auto}
 .day b{display:block}
-.cities{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr))}
+.cities{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));align-content:start}
+@media(max-width:520px){.cities{grid-template-columns:1fr 1fr}.city{padding:8px;gap:6px}.city svg{width:30px;height:30px}.city .tt{font-size:19px}}
 .city{border:1px solid var(--line);border-radius:14px;padding:10px 12px;display:flex;align-items:center;gap:10px}
 .city svg{width:40px;height:40px;flex:none}
 .city b{display:block;font-size:15px}
@@ -171,7 +190,7 @@ footer p{margin:3px 0;max-width:70ch}
   <span class="pill" id="lv"><span class="dot"></span><span id="lvt">جاري التحميل</span></span>
   <button class="ghost" id="inst">ثبّت التطبيق</button>
  </div>
- <nav class="nav" aria-label="أقسام الصفحة"><a href="#prices">الأسعار</a><a href="#weather">الطقس</a><a href="#news-sec">الأخبار</a><a href="#law">القوانين والتأمينات</a><a href="#hr">الموارد البشرية</a><a href="#tech">التكنولوجيا والذكاء الاصطناعي</a></nav>
+ <nav class="nav" aria-label="أقسام الصفحة"><a href="#prices">الأسعار</a><a href="#weather">الطقس</a><a href="#prayer">مواقيت الصلاة</a><a href="#news-sec">الأخبار</a><a href="#law">القوانين والتأمينات</a><a href="#hr">الموارد البشرية</a><a href="#tech">التكنولوجيا والذكاء الاصطناعي</a></nav>
 </div>
 
 <header class="hero">
@@ -206,12 +225,22 @@ footer p{margin:3px 0;max-width:70ch}
  </div>
  <section id="weather">
   <div class="sh"><h2>الطقس</h2><span class="note" id="wwhen"></span></div>
+  <div class="loc"><button class="geo" id="geo" type="button">📍 حسب موقعي</button><select id="citysel" aria-label="اختار المدينة"></select><span class="note" id="geomsg" role="status"></span></div>
   <div class="card wx">
    <div>
     <div class="wnow" id="wnow"></div>
+    <h3 class="sub">توقعات الأيام الجاية</h3>
     <div class="days" id="wdays"></div>
    </div>
    <div class="cities" id="wcities"></div>
+  </div>
+ </section>
+ <section id="prayer">
+  <div class="sh"><h2>مواقيت الصلاة</h2><span class="note" id="pwhere"></span></div>
+  <div class="card">
+   <div class="pnext" id="pnext"></div>
+   <div class="ptimes" id="ptimes"></div>
+   <p class="note" style="margin-top:12px">بطريقة الهيئة المصرية العامة للمساحة، ومحسوبة حسب المكان اللي اخترته. ممكن تفرق دقيقة أو اتنين عن تقويم المسجد.</p>
   </div>
  </section>
 
@@ -307,7 +336,7 @@ function render(){
  $("news").innerHTML=news.filter(n=>cat==="الكل"||n.cat===cat).map(n=>{const l=safe(n.url);return `<article class="n"><span class="tag">${esc(n.cat)}</span><h3>${esc(n.title)}</h3>${n.sum?`<p class="sum">${esc(n.sum)}</p>`:""}<p>${esc(n.source||"")}${n.t?" · "+esc(ago(n.t)):""}</p>${l?`<a href="${esc(l)}" target="_blank" rel="noopener">اقرأ الخبر ←</a>`:""}</article>`}).join("");
  $("nwhen").textContent=data.at?"آخر تحديث: "+when(data.at):"";
  const fresh=data.at&&Date.now()-new Date(data.at)<90*60000;
- $("lv").classList.toggle("on",!!fresh);renderWx();renderSecs();$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
+ $("lv").classList.toggle("on",!!fresh);renderWx();renderPrayer();renderSecs();$("lvt").textContent=fresh?"مباشر":"آخر تحديث "+ago(data.at);
 }
 
 const WX={0:["صحو","sun"],1:["صحو غالباً","sun"],2:["غائم جزئياً","part"],3:["غائم","cloud"],45:["شبورة","fog"],48:["شبورة","fog"],51:["رذاذ خفيف","rain"],53:["رذاذ","rain"],55:["رذاذ كثيف","rain"],56:["رذاذ متجمد","rain"],57:["رذاذ متجمد","rain"],61:["أمطار خفيفة","rain"],63:["أمطار","rain"],65:["أمطار غزيرة","rain"],66:["أمطار متجمدة","rain"],67:["أمطار متجمدة","rain"],71:["ثلوج","cloud"],73:["ثلوج","cloud"],75:["ثلوج","cloud"],77:["ثلوج","cloud"],80:["زخات أمطار","rain"],81:["زخات أمطار","rain"],82:["زخات غزيرة","rain"],95:["عواصف رعدية","storm"],96:["عواصف رعدية","storm"],99:["عواصف رعدية","storm"]};
@@ -316,15 +345,96 @@ const CL=(x=0,y=0,c="#9aa9c9")=>`<path transform="translate(${x} ${y})" d="M14 3
 const ICON={sun:SUN,part:'<g transform="translate(-6 -6) scale(.8)">'+SUN+'</g>'+CL(2,4),cloud:CL(0,2),fog:CL(0,-4)+'<g stroke="#9aa9c9" stroke-width="3" stroke-linecap="round"><path d="M8 40h30M12 45h24"/></g>',rain:CL(0,-4,"#7f90b8")+'<g stroke="#3d8bfd" stroke-width="3" stroke-linecap="round"><path d="M16 38l-2 6M24 38l-2 6M32 38l-2 6"/></g>',storm:CL(0,-4,"#6b7aa0")+'<path d="M25 33l-6 9h5l-3 7 8-10h-5l3-6z" fill="#f5b301"/>'};
 const ic=c=>`<svg viewBox="0 0 48 48" aria-hidden="true">${ICON[(WX[c]||["","cloud"])[1]]}</svg>`;
 const wl=c=>(WX[c]||["—"])[0];
+// ===== الموقع: مدينة من القائمة أو موقع المستخدم (GPS) =====
+let loc=null;try{loc=JSON.parse(localStorage.getItem("nabd-loc")||"null")}catch{}
+let gpsWx=null,gpsAt=0;
+const dayName=d=>new Date(d+"T12:00:00").toLocaleDateString("ar-EG",{weekday:"long"});
+const dayDate=d=>new Date(d+"T12:00:00").toLocaleDateString("ar-EG",{day:"numeric",month:"short"});
+function saveLoc(l){loc=l;try{localStorage.setItem("nabd-loc",JSON.stringify(l))}catch{}}
+function curCity(){
+ const cs=data.weather?.cities||[];
+ if(loc?.gps&&gpsWx)return gpsWx;
+ if(loc&&!loc.gps)return cs.find(c=>c.name===loc.name)||cs[0];
+ return cs[0];
+}
+function curPlace(){
+ const c=curCity();
+ if(loc?.gps)return{name:gpsWx?.name||"موقعك",lat:loc.lat,lon:loc.lon,tz:gpsWx?.tz||Intl.DateTimeFormat().resolvedOptions().timeZone};
+ return{name:c?.name||"القاهرة",lat:c?.lat??30.0444,lon:c?.lon??31.2357,tz:"Africa/Cairo"};
+}
+async function loadGps(force){
+ if(!loc?.gps)return;
+ if(!force&&gpsWx&&Date.now()-gpsAt<30*60e3)return;
+ const u="https://api.open-meteo.com/v1/forecast?latitude="+loc.lat+"&longitude="+loc.lon+"&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,apparent_temperature&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=auto&forecast_days=7";
+ const x=await(await fetch(u)).json();
+ let name=loc.place||"";
+ if(!name){try{const g=await(await fetch("https://api.bigdatacloud.net/data/reverse-geocode-client?latitude="+loc.lat+"&longitude="+loc.lon+"&localityLanguage=ar")).json();name=g.city||g.locality||g.principalSubdivision||"";if(name)saveLoc({...loc,place:name})}catch{}}
+ const r=v=>Math.round(v);
+ gpsWx={name:name||"موقعك",lat:loc.lat,lon:loc.lon,tz:x.timezone,temp:r(x.current.temperature_2m),feels:r(x.current.apparent_temperature),hum:x.current.relative_humidity_2m,wind:r(x.current.wind_speed_10m),code:x.current.weather_code,max:r(x.daily.temperature_2m_max[0]),min:r(x.daily.temperature_2m_min[0]),days:x.daily.time.map((d,j)=>({d,code:x.daily.weather_code[j],max:r(x.daily.temperature_2m_max[j]),min:r(x.daily.temperature_2m_min[j]),rain:x.daily.precipitation_probability_max[j]}))};
+ gpsAt=Date.now();
+}
+function useCity(name){saveLoc({name});gpsWx=null;renderWx();renderPrayer();}
 function renderWx(){
  const w=data.weather;if(!w||!w.cities?.length){$("weather").hidden=true;return}
  $("weather").hidden=false;
- const c=w.cities[0];
- $("wnow").innerHTML=`${ic(c.code)}<div><div class="wd">${esc(c.name)} الآن</div><div class="wt"><bdi>${num(c.temp)}°</bdi></div><div class="wd">${wl(c.code)}</div><div class="wm"><span>الإحساس ${num(c.feels)}°</span><span>الرطوبة ${num(c.hum)}%</span><span>الرياح ${num(c.wind)} كم/س</span><span>العظمى <bdi>${num(c.max)}°</bdi></span><span>الصغرى <bdi>${num(c.min)}°</bdi></span></div></div>`;
- $("wdays").innerHTML=(c.days||[]).slice(1,4).map(d=>`<div class="day"><b>${new Date(d.d+"T12:00:00").toLocaleDateString("ar-EG",{weekday:"long"})}</b>${ic(d.code)}${wl(d.code)}<br><bdi>${num(d.max)}°</bdi> / <bdi>${num(d.min)}°</bdi>${ok(d.rain)&&d.rain>=20?`<br><small>أمطار ${num(d.rain)}%</small>`:""}</div>`).join("");
- $("wcities").innerHTML=w.cities.slice(1).map(x=>`<div class="city">${ic(x.code)}<div><b>${esc(x.name)}</b><span>${wl(x.code)}<br><bdi>${num(x.max)}°</bdi> / <bdi>${num(x.min)}°</bdi></span></div><span class="tt"><bdi>${num(x.temp)}°</bdi></span></div>`).join("");
- $("wwhen").textContent=w.at?"آخر تحديث: "+ago(w.at):"";
+ const c=curCity(),gps=!!(loc?.gps&&gpsWx);
+ $("wnow").innerHTML=`${ic(c.code)}<div><div class="wd">${gps?"📍 ":""}${esc(c.name)} الآن</div><div class="wt"><bdi>${num(c.temp)}°</bdi></div><div class="wd">${wl(c.code)}</div><div class="wm"><span>الإحساس ${num(c.feels)}°</span><span>الرطوبة ${num(c.hum)}%</span><span>الرياح ${num(c.wind)} كم/س</span><span>العظمى <bdi>${num(c.max)}°</bdi></span><span>الصغرى <bdi>${num(c.min)}°</bdi></span></div></div>`;
+ $("wdays").innerHTML=(c.days||[]).slice(1,7).map(d=>`<div class="day"><b>${dayName(d.d)}</b><small>${dayDate(d.d)}</small>${ic(d.code)}${wl(d.code)}<br><bdi>${num(d.max)}°</bdi> / <bdi>${num(d.min)}°</bdi>${ok(d.rain)&&d.rain>=20?`<br><small>أمطار ${num(d.rain)}%</small>`:""}</div>`).join("");
+ $("wcities").innerHTML=w.cities.filter(x=>gps||x.name!==c.name).slice(0,8).map(x=>`<button type="button" class="city" data-city="${esc(x.name)}" aria-label="عرض طقس ${esc(x.name)}">${ic(x.code)}<div><b>${esc(x.name)}</b><span>${wl(x.code)}<br><bdi>${num(x.max)}°</bdi> / <bdi>${num(x.min)}°</bdi></span></div><span class="tt"><bdi>${num(x.temp)}°</bdi></span></button>`).join("");
+ const sel=$("citysel");
+ sel.innerHTML=(loc?.gps?`<option value="__gps">📍 ${esc(gpsWx?.name||"موقعي")}</option>`:"")+w.cities.map(x=>`<option value="${esc(x.name)}"${!gps&&x.name===c.name?" selected":""}>${esc(x.name)}</option>`).join("");
+ if(loc?.gps)sel.value="__gps";
+ $("wwhen").textContent=gps?"توقعات موقعك":(w.at?"آخر تحديث: "+ago(w.at):"");
 }
+$("wcities").addEventListener("click",e=>{const b=e.target.closest("[data-city]");if(b){useCity(b.dataset.city);$("weather").scrollIntoView({behavior:"smooth"})}});
+$("citysel").addEventListener("change",e=>{if(e.target.value!=="__gps")useCity(e.target.value)});
+$("geo").addEventListener("click",()=>{
+ const m=$("geomsg");
+ if(!navigator.geolocation){m.textContent="جهازك مش بيدعم تحديد الموقع.";return}
+ $("geo").disabled=true;m.textContent="بنحدد موقعك…";
+ navigator.geolocation.getCurrentPosition(async p=>{
+  saveLoc({gps:1,lat:+p.coords.latitude.toFixed(3),lon:+p.coords.longitude.toFixed(3)});
+  try{await loadGps(true);m.textContent=""}catch{m.textContent="تعذر تحميل طقس موقعك، جرب تاني."}
+  $("geo").disabled=false;renderWx();renderPrayer();
+ },err=>{$("geo").disabled=false;m.textContent=err.code===1?"لازم تسمح للموقع بالوصول لمكانك من إعدادات المتصفح.":"تعذر تحديد موقعك، جرب تاني."},{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
+});
+
+// ===== مواقيت الصلاة (حساب فلكي محلي، طريقة الهيئة المصرية: فجر 19.5° وعشاء 17.5°، عصر شافعي) =====
+const RAD=Math.PI/180;
+function sunPos(jd){
+ const D=jd-2451545,g=(357.529+.98560028*D)*RAD,q=357.529,qq=280.459+.98564736*D;
+ const L=(qq+1.915*Math.sin(g)+.02*Math.sin(2*g))*RAD,e=(23.439-.00000036*D)*RAD;
+ const RA=Math.atan2(Math.cos(e)*Math.sin(L),Math.cos(L))/RAD/15;
+ const eqt=qq/15-((RA%24)+24)%24;
+ return{decl:Math.asin(Math.sin(e)*Math.sin(L)),eqt:((eqt+12)%24+24)%24-12};
+}
+function prayerTimes(y,m,d,lat,lon){
+ const jd=Date.UTC(y,m-1,d,12)/864e5+2440587.5,{decl,eqt}=sunPos(jd),la=lat*RAD;
+ const noon=12-eqt-lon/15;
+ const T=a=>Math.acos((-Math.sin(a*RAD)-Math.sin(decl)*Math.sin(la))/(Math.cos(decl)*Math.cos(la)))/RAD/15;
+ const asrA=-Math.atan(1/(1+Math.tan(Math.abs(la-decl))))/RAD;
+ const h={fajr:noon-T(19.5),sunrise:noon-T(.833),dhuhr:noon,asr:noon+T(asrA),maghrib:noon+T(.833),isha:noon+T(17.5)};
+ const base=Date.UTC(y,m-1,d),o={};
+ for(const k in h){const ms=base+h[k]*36e5;o[k]=new Date(k==="sunrise"?Math.floor(ms/6e4)*6e4:Math.ceil(ms/6e4)*6e4+(k==="dhuhr"?6e4:0))}
+ return o;
+}
+const PN={fajr:"الفجر",sunrise:"الشروق",dhuhr:"الظهر",asr:"العصر",maghrib:"المغرب",isha:"العشاء"};
+function ymdIn(tz,date=new Date()){const p=new Intl.DateTimeFormat("en-CA",{timeZone:tz,year:"numeric",month:"2-digit",day:"2-digit"}).format(date).split("-");return p.map(Number)}
+function renderPrayer(){
+ const pl=curPlace();let tz=pl.tz;try{new Intl.DateTimeFormat("en",{timeZone:tz})}catch{tz="Africa/Cairo"}
+ const now=new Date(),[y,m,d]=ymdIn(tz,now),t=prayerTimes(y,m,d,pl.lat,pl.lon);
+ if(Object.values(t).some(x=>isNaN(x))){$("prayer").hidden=true;return}
+ $("prayer").hidden=false;
+ const fmt=x=>x.toLocaleTimeString("ar-EG",{hour:"numeric",minute:"2-digit",timeZone:tz});
+ let nk=["fajr","dhuhr","asr","maghrib","isha"].find(k=>t[k]>now),nt=nk&&t[nk];
+ if(!nk){const tm=new Date(now.getTime()+864e5),[y2,m2,d2]=ymdIn(tz,tm);nk="fajr";nt=prayerTimes(y2,m2,d2,pl.lat,pl.lon).fajr}
+ const left=Math.max(0,Math.round((nt-now)/6e4)),hh=Math.floor(left/60),mm=left%60;
+ $("pnext").innerHTML=`<div><div class="note" style="margin:0">الصلاة الجاية</div><div class="big">${PN[nk]} · <bdi>${fmt(nt)}</bdi></div></div><div style="text-align:end"><div class="note" style="margin:0">فاضل</div><div class="cd"><bdi>${hh?num(hh)+" س ":""}${num(mm)} د</bdi></div></div>`;
+ $("ptimes").innerHTML=Object.keys(PN).map(k=>`<div class="pt${k===nk&&t[k]===nt?" nx":""}${k==="sunrise"?" sr":""}"><b>${PN[k]}</b><span><bdi>${fmt(t[k])}</bdi></span></div>`).join("");
+ $("pwhere").textContent=(loc?.gps?"📍 ":"")+pl.name+" · "+new Date().toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long",timeZone:tz})+" · "+new Intl.DateTimeFormat("ar-SA-u-ca-islamic-umalqura",{day:"numeric",month:"long",year:"numeric",timeZone:tz}).format(now);
+}
+setInterval(()=>{if(data.weather)renderPrayer()},30e3);
+setInterval(async()=>{if(loc?.gps){try{await loadGps();renderWx();renderPrayer()}catch{}}},10*60e3);
 function renderSecs(){
  const S=data.sections||{};
  for(const k of["law","hr","tech"]){
@@ -340,6 +450,7 @@ async function load(manual){
   const r=await fetch("data.json?t="+Date.now(),{cache:"no-store"});
   if(!r.ok)throw 0;
   data=await r.json();render();
+  if(loc?.gps&&!gpsWx)loadGps().then(()=>{renderWx();renderPrayer()}).catch(()=>{});
   $("st").textContent=manual?"تم التحديث":"";
  }catch(e){$("st").textContent=data?"مفيش اتصال، المعروض آخر بيانات محفوظة.":"تعذّر تحميل البيانات، تأكد من الاتصال بالإنترنت."}
  finally{$("go").disabled=false;$("go").classList.remove("spin")}

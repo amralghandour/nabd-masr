@@ -176,18 +176,28 @@ const CITIES = [
   ["أسيوط", 27.1783, 31.1859],
   ["أسوان", 24.0889, 32.8998],
   ["الغردقة", 27.2579, 33.8116],
+  ["طنطا", 30.7865, 31.0004],
+  ["الزقازيق", 30.5877, 31.502],
+  ["بورسعيد", 31.2653, 32.3019],
+  ["السويس", 29.9668, 32.5498],
+  ["المنيا", 28.0871, 30.7618],
+  ["سوهاج", 26.5591, 31.6957],
+  ["الأقصر", 25.6872, 32.6396],
+  ["شرم الشيخ", 27.9158, 34.33],
 ];
 try {
   const u = "https://api.open-meteo.com/v1/forecast?latitude=" + CITIES.map((c) => c[1]).join(",") +
     "&longitude=" + CITIES.map((c) => c[2]).join(",") +
     "&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,apparent_temperature" +
-    "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Africa%2FCairo&forecast_days=4";
+    "&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&timezone=Africa%2FCairo&forecast_days=7";
   let w = await get(u);
   if (!Array.isArray(w)) w = [w];
   out.weather = {
     at: now.toISOString(),
     cities: w.map((x, i) => ({
       name: CITIES[i][0],
+      lat: CITIES[i][1],
+      lon: CITIES[i][2],
       temp: round(x.current.temperature_2m),
       feels: round(x.current.apparent_temperature),
       hum: x.current.relative_humidity_2m,
