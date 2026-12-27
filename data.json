@@ -1,5 +1,5 @@
 {
- "at": "2026-12-27T16:49:17.469Z",
+ "at": "2026-12-27T21:15:54.214Z",
  "usd": {
   "rate": 53.88
  },
@@ -37,14 +37,9 @@
  "change": {
   "k21": 0,
   "usd": 0,
-  "since": "2026-12-26T19:57:33.635Z"
+  "since": "2026-12-26T23:30:07.017Z"
  },
  "history": [
-  {
-   "t": "2026-12-25T17:09:14.352Z",
-   "k21": 5668,
-   "usd": 53.88
-  },
   {
    "t": "2026-12-25T22:04:47.811Z",
    "k21": 5668,
@@ -89,6 +84,11 @@
    "t": "2026-12-27T16:49:17.469Z",
    "k21": 5667,
    "usd": 53.88
+  },
+  {
+   "t": "2026-12-27T21:15:54.214Z",
+   "k21": 5667,
+   "usd": 53.88
   }
  ],
  "fuel": {
@@ -102,20 +102,40 @@
  },
  "news": [
   {
-   "cat": "رياضة",
-   "title": "31 هدفا و16 انتصارا.. ماذا قدم الزمالك قبل مواجهة بيراميدز فى الدوري؟",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQc01adk4zbEJRUElreHJSOFhHdkNlbmdVdDF5dDVzMmZ2d3hPNm85QkZlb3lBN1I5RmEzdXkyUVVHUnEwOXk2d3UtZFNmOFY1bldZM3ZyYS1UTUxoZVlsWURPaG12TGNCMDlUZGNpSTVUV2kzQjZVTktOMWFWMXZadXBKTHhlel9QY3lvVHlmUkpYR2pRVlJpX3BsWk1xSlJmYnRZU0JLc3Y2SWZHTF9VY2JGd2V3dnJkWVJKRkt0b0pfMXN5WjV3UnZzeFB1dE9obmJnSXpVYW94T2o0bDBLUWJYYnlZTGk2cS1rSlBieEJjME1LVG9rNm4teTRmVnhfMGRHdndvZ1RvNlNScy1wZk41bWZ2NFMwZzZqdTJTM2sxa1FZTG1HbkFPdXZlYW5GOXhQR1ZHbHFzaFlBZkFfaVoxR2ZXRFN6LWliTVZ6S1NkNWZFZUJOTU5LblNJeldNNXc4cXNrMFMtTVVzb09mNHM3SHplRVUyaWx6Z1ozWDN5anpRRUlIaVRPdEFLOUtwMk5BSmVsSF9SLXhiTlYtNm1ncXJma0NITjc4YXg3X1FHajBTLUQwZEE0bEJpZ3ZIQUdzSdIBvwNBVV95cUxOQk01Tlc1Ty1fekQxS2hzaThJVzFhV1NtQlVLT3BfX1ZTVWhiLWFfZ0xUX3ROQnJkdmE0bHFVd0FEMTB3Tmw0YmNaRGdiQ28tekdLbm9QbFJ3MllYYjNyZDJOLU9iblZnTmcxYkdKRE8tX1otMkJOS2Q0QURhVmtRczcteENyN3BKWlkyMGM5TnpuYUxMU2tFeDllci14RzVkUjZ5QkJTVEVWcWwwcDNFN0lCX0wySmZ2d2ZRMUQ3dExpcjJZNG43RHBnQnlmNWFUNFVqekU2a0FVYXA2cGRXTWRXU3o2b0JnRml5aTQ2OGtRSWZDeXRVLXZKTmNpWEpKQjJBZWlHSllxNW05Ml9GUnhDNmxlX1pvSkZUQURYdEt0RktVeDd0bnhFTElVZlpnbnhyNmhiUHhoTHBFREtaOHlxM2VjdUFXTVhXbTQ2TV9UOTJHODdpSF8yb01kSzRHTnRnMWRheXlsMFVXWEYycVI4TVprNW5pLWVZQW1UQ1hOSGFBdlpLU1ZmYURXVXRjUmd5VTVLT2szeE00ZHJTSlNEYzZIZGxvdERNbm0tekVralRzT243dlhKVzJNMHc?oc=5",
-   "t": "2026-12-27T16:20:00.000Z",
-   "sum": "يخوض الزمالك اختبارا قويا عندما يحل ضيفا على بيراميدز في الثامنة مساء اليوم الأحد، على استاد الدفاع الجوي، ضمن منافسات الجولة الثالثة عشرة من مسابقة الدوري المصري الممتاز"
+   "cat": "أسعار",
+   "title": "أسعار الذهب تحت ضغط الدولار والفائدة الأمريكية.. ماذا ينتظر السوق خلال يناير؟",
+   "source": "بوابة الأهرام",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mcXVRUVFydHBxeHEydjdZVDdBaFI3c0hfdWZ3QWN3QVNWNE5ONkthTXBPYVNNMHRFVjdTLVNUcFBfVVJCTkdieG14ckdJLXBfTmliZWtn?oc=5",
+   "t": "2026-12-27T19:05:00.000Z"
   },
   {
-   "cat": "رياضة",
-   "title": "صدمة للزمالك.. حكم قضائي لصالح الأهلي في ملف \"نادي القرن\"",
-   "source": "Kooora",
-   "url": "https://news.google.com/rss/articles/CBMirwRBVV95cUxOUVo4OUM1RDAyM1gwV2pDV20wQS1Ud2ZQVTQ5MXVxVlNxR3JzRGl0Qjh6NEZSeXJwajI1dnlpa18xOFkzOGdPRU5OdUpCYTBUN1dVbjJ6cnR4UUhDX0NxVVEwbW13UlVEMHRFWDJ5V2pGUTAzZ19KNWRZdDJLYndXVWoydWgyOTBwZmhtU3dhWkRIRlFHa0RJbFd6RG9xdFVpREdjNTY2YllSUXpIckYzTncydy1MdEpmWjBFa21zWnlfcUJMQmJ2YS0tUUl2NDFrRXBtYzBVZ2FOaG1YT3I2U0ZSVGJlOVY5MkpDZHh0SVdXbkFyU214WEVnU2ZUVXFUZUtHcEw1SmlScVRzQlRJb1RuUENiaHZvblhBeDVVM3JzMk1LTkFBanBCcFc0U1JkNDhmaFNUaFFnc0JEWnNvN0lFcGc5QXY4Wkw4Y3VCdnRZMk1SMWc1Z1ZtYjVKdllvaW1fZWNvQzlFMlk0Wjh6U0dZR0c0MGoyOWVBd1c2OElfYWRMNXNQT29RcFZvd1U1TnA5Z0JNVTV2WEl3cmdqRVl1NlVwOXZUeFdnWnZhVkdZal9sbExXN1U5NDI2U2FkSVRrcFZMSko3RHVqbldFMk9iYUVjbzFxRGRWZWgzN2pBWWJsX0RjWklKQXI5cmhQMXRDU3c1dEhHazU0UVdqZG90bWlCd0NxcWZXTFFCbkdJSlVDbXNPRW5lREhjMFpaSHRjY0dzWWpRbGpjdWxz?oc=5",
-   "t": "2026-12-27T16:19:40.000Z",
-   "sum": "كشف الأهلي المصري، عن حكم قضائي لصالحه في ملف \"نادي القرن\"، الأمر الذي يعد صدمة لغريمه الزمالك. وقال الأهلي في بيان رسمي : \"قضت الدائرة الخامسة بالمحكمة الإدارية العليا برفض الطعن رقم 22716/72 المرفوع من رئيس نادي الزمالك بصفته…"
+   "cat": "محافظات",
+   "title": "محافظ الإسكندرية يشارك في عزاء الفنان محمد منير بالقائد إبراهيم| صور",
+   "source": "بوابة الأهرام",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHTzFtOTNFYVppZzA0dFZJMzN2UHkxZzRLaS1PUndlVHQ3X3dDWFl1dE8wc0tUOXNXSDlLcU8tWVFWTFVYRnpfb0JCaHNFMTNfR2dKWld3?oc=5",
+   "t": "2026-12-27T18:58:00.000Z"
+  },
+  {
+   "cat": "محافظات",
+   "title": "محافظ الإسكندرية: ندرس إطلاق اسم الكينج على إحدى محطات المترو.. فيديو",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMi_wNBVV95cUxPRG5zcmVJcEVWdTRoOW9MT0VrSG5mQ3NhYV9xX055X0NNTmtabTVlZ0k0U3lYVFZ3TTRqV3hFRnY4UUlaeDJDa2FzRWt1UUxZTUFwaEEzUkplMWZ3a25fcGVwaEdQU1czZHVkTVBxMlQ5VTRDYjJUUjAtWWF0ZFhRU0F1SDNPOGxJU3l2cXZLcVFOMVVEOU9VZC04SFVUU0RzZm1pWjI5VVpkUWQ5WmlsaFpudWRQcFNKcHVjOGtROWpYbEVER1ltdlh0b3VvbEJkMlJIMWZKWUtmbG1zalBOYWtESF9SdmxiSGhSenhjUXY3UE42TGZZbjZhaGotSjkxVkh6Y2hROU9FQWVoLVBDc1Z5RUtfWGxnSDRQX0Q3N0ViZzZobFdoM0tEd1ZDSTlJZEhiYkZIY0h6YWx2cVlFbWRiWG9sZHF3ZU1DQlBvQzZfMTVua1gxVGR0X0pzeDYwWjVMaG9ucnZuZnBjWUdfbVZHTjhWemU1Vko0Si1EZXhPQVVNQWV2azYtZVhzRGswZ1l3WWE5a1NJR0Nra092QzhoM2p1bzhGLXYyQTdqWU1uUlZFYU5ua09rLXNkWDhwWE8wOGZxX0hPUW5RVHpBeUk5M1ZjNDJBNExMSDgwaDJTZlVMR283LTlLM2pWM2dpbk5XRV9FelBUTFkyUVRV0gH6A0FVX3lxTE1QWnFrY1prdzdJYW11SVdPSXMzQS1ZVmxoMkRLV090U1A5Q1VrX1RXcjRBWWQ5TDJseHZwSGp3OUFCYTdJSE9kU1hPVVlMeHFKRUIyZ1c3U2hINEsyaVhVRHpTR2RjOVlBYUY3S1gxMEJydFUxbFVEY3Nzd0xnbkQyM2ZnekRibUNFUG1vdElfa1h3cmtzbUhLMzJSLTQyR3hBLUUzaTZaRm9BYXZhd0ttQlVMeS1UY2tYN3FOcWJVZXUwRE94SFlUanBsdDM2VXBjaUM5bWRYcl9lV1FSV2h1b2hpT2dYRTh0bURHVkNnQ1RTckpvdHd0TmVsVzdVYzQ2eE42QUIxOFBnUDZUc2dVLThlNVJ3XzM1LUd3UkVZYzF1SHNsUVlvNnhYd3RLU2Y4SnFPYkNIdW80QkRCOVQ0N1FyWkp3Nm92QTdZOEhuNGVwRW5zWTFaVlNjWnlCM2xJeFJJRW41czQwREE2MUNFYXJvZkluMXpYYWVlZ2doNUJ5WkNyZjRQRlZwbWp5djlGNlJOSTFzYTZiZDZsSEs2U2dNUG5oak9aQXMySkJiZ051QVJQbUx0Y0FzTHJYeVFmdTBNNGVhYUd0NV9zVEJqZzBFNUV1bFRJaUp1TWp2eDZ6eDBjTnduajdYSWY0UTFzR1ZVcHJKM2R3?oc=5",
+   "t": "2026-12-27T18:29:00.000Z",
+   "sum": "كشف المهندس أيمن عطية، محافظ الإسكندرية، عن دراسة إطلاق اسم الفنان الراحل محمد منير، الشهير بـ الكينج ، على إحدى محطات مترو الإسكندرية الجديد أو أحد شوارع المحافظة جاء ذلك خلال تقديم المهندس أيمن عطية، محافظ الإسكندرية…"
+  },
+  {
+   "cat": "محافظات",
+   "title": "محافظ الإسكندرية يصل إلى مسجد القائد إبراهيم للمشاركة في عزاء الفنان محمد منير",
+   "source": "Masrawy",
+   "url": "https://news.google.com/rss/articles/CBMi8wRBVV95cUxPR0JhT2pIaUhMdFQ2RWVyeU5VSWZ1TEduSHJfUFRhWVlEWXdiZWFMd05mWXN3X05xdW0zUmZRZU5ZazZmOWZ0c3JsZFpTdXhDOUpQLWhfc1FGQ2ZNeDFacE1UcktnLTdBWGtIVHJDVFMzajF3X1RXYTkwaGpaRFBGX0RUaEVCOThrWUJXRG5zeTEtSTRXSEFLc0tSVHlOUGRfcmtLTGtIV3Q1RTZNZlB4ZFNraVpQVlZtNkVMM2JSLVQ4QjdGbnhfQzRaYVFGLXYtQmhUQS0wTVBOalBURF9iS1d3eC1sR3hwZzlXUU5seUY0U3RHaE44UlJxRmRUdFA2cm5sYWFGZmxpblo4NnpGbWY4anZfWTZvU3BSazgzNm9DYUdycXFJb1RXMUU3TG5yY3JRTEpkOU96OFZ0UGFvVTFwc1loYkxYQ1VEcVdzbkViYS1USXVObWE4c0xPaHZuYTVxQk03eG9WV0dqcDRPZDZCa1h5RGFfMVc2eS1WSG4tdTJFV2hidjJmMFhnSXgyMTNtWUh1d21kLS1JVEYxMjgyeENrSzd5d3BwckRicGdrVlpTSnpRUG1TTm9TR1JiMUNjQVUwbm5zdk4zSVR5d2dsMmI5Y0pWaXA1NmNlVDJaUWRzMHRsb2d0aGpVZFd6STEtd0FTNlJjYUhEN1ZuQnBlNzZ2V2lTQ0NSb1BYN25GWGJjX2hMdnFDY1NRREtQS3B1Mmx4TV9SOE1oV2hRSnRNZjZCaWFVNTM1Z3F4QkQ0MzdWcHRrTllueDlMOFRLOG13aHNLZDRUYkE1cGRiT3htT1RHb25vTE05ZGV2NGs2YkU?oc=5",
+   "t": "2026-12-27T17:17:51.000Z"
+  },
+  {
+   "cat": "أهم الأخبار",
+   "title": "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بالتعاملات المسائية",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOMlRDRFl0SmpKbWViWFlkazIzZzRnQW9aTnpEcURQem1qRDFobmo4QmVXNW5FVy1qeVNOTVR4OEdiWlFUOGQ5WVpVdlFyLWNyT0lmN0lEZW5Zekt5ek9Vc0lwTVhObF9DRnVDOFNzVFEzU2taOVpVcU55aDlRU1dZV19NWG9ScjUtd01JekdfRUwyUHlzZXRUZXE4ZG9GYlZZNmI4SnlfQkJXSHM1cmxqVko1Vk9JWXprZHlmNEJkODNWY2R3ekZ2cG9feE5zRW94UVNzaDhQQWwxWkdaUG9KRXpNenBJenBtSVctVmZDT2tRR3BWMEF6MmVLTVJBdTBMS1hkc3FSbGJ0NGxaa3ZweHBfZTdLRUVCYVFaOTVudkg4OURMTmJNUmc2TnFJZ1FJbGszSzZiM1BXYUhCSHYtV1hhNTNGXzM0ZTVkTWF6U1JrTlk2enEzay1lc1dLNDVhU1QybUlEb9IB4gJBVV95cUxOQWRGbk1TdHhjeUUteUxJMVMtZWJGQXE5ajR0WDh5NUZNejhKX3pZbnE3Y3lKVnVoakhBZDZLTU5vMWJMSVNYYmFHNDcxT3ZLWERuV1hhNUdRVTRlajU2enZtemktYUtsZnhiTGxpWmdYTnZ5TUtUMFhXcnZZQUVpazVWVm1QaTJHdG1jYi1fZjN4ZTVRWllPWlpjZG5NY3FwMTBZbTFFRmtOZkdwWXZ2ejRCYWdxUkxNa2dtQ2xYTXViWFkzVUNPWE9nWXVwcEtiY0ZKUDhpVGt6eFlsTnlIUXZkRU10QnQ2ZlB5U2lURks1Rm9zdk5BYkVkRmVENnVWU1hfUnJYeTVVZkZGenI1TVVDT2VTRmpTUGNBRF84UVM4WXo0YXNnUEpuRC1Fc016VDJfQ2lvUml2czg0RDhVSW9GYXh6MFI5LXUtN2U0MWMtdWd0UzZKVHFRTjlMeEhsNlE?oc=5",
+   "t": "2026-12-27T17:00:00.000Z"
   },
   {
    "cat": "أسعار",
@@ -123,14 +143,6 @@
    "source": "العربية",
    "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNbGc5QzBBV0pDZmNOSTJsdWJvNkgwb2RUMTU0bGdaal9jRUZXWmZLcVVEcmJNU2tvRVFCeGJ3eTdZeWxFemFQUjB1alVvQzhUUV9vMG9JalVRNERtMGRENXFWVnFEYTROajhMY2R6TEU2ZXoyVmJ4QU9VRHdFRnQwM0FnRGhDQ1RvYUU3NndsVmlvYU54X201WmpwZERLT0hUZmxyUFVYbmNUWTl3NkZVdmc1N3JtRFkyQm5RNDNKb1F3UEdvTmkxdDdNbTJZWmNrVW0wa0RISnltZkxXR0NPRU41V212R201eHZmZzlNUGRIcjB4dTRLVXlPb2RqWDJXM0NXM1JDV3Ytd0h1XzlIaFRyWEhzU1RTaWhzYUhvV0FoSXNtRTlNMEVvM2E3VFp5bWpoWmdvZGg3cWpxWVlrdE5Da0hmNlQzTTZ4X2p6MkdtMV96ZXcwYVYtNXZ0RjY1M0s1TmJwWHVGLW9BUjFMSzk3Q2RyajdYWDUwYTYxdVc4RzRRUlVrZGtJLVQzZ1JzakRrWjZrVdIBnANBVV95cUxOZEV1U0NzVzJlTWxVNG96MGdIeEF2U2hqcV9iZGMzb1BSSGdPWTI3QXFTMHdoMFdLd0RMQ01rVFVmYVlLVG1MOHdnb2R2TnF4LU5rVDgzeFFfT2wyYWpfMXR0Sm9OSWJ3TzVBTWptalVlZTNEYnFueXJvb1ctcll1bnowcGF0a0czbXNsUkVvTV8xVkxSZzBvNG92ZDNaNGtsdm5yQlhOTDVyblhZZU5GVjhuZVBFV3ViUlBoLXl1bTFQRE1Idk9ITENaVE43aGdjSWdzS0JwZ1lNYTZpSGpIdmpQemNDUTJjSkd0V0FtV3ZKN3BfNjlZUGlPZTg0TWRWZmZQV1pydGhkNXotcVhzblROU0N2MHk2RzNTN1ZVNmRiWmpuU3lETU1samM0RkxXR016c002V1duVzR3Sk9vQzhBN2otZlJpRUlnSVRpSklFQWF2OW45M2RGM3RsbV9qY0VfcWVubl81Vm9sYWFHUG1pdHZyY2dtdlhEQVFLd3dRMTg4TWQxLTVLRDVxenlOUktZV0szLThTN0tV?oc=5",
    "t": "2026-12-27T16:11:00.000Z"
-  },
-  {
-   "cat": "اقتصاد",
-   "title": "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأحد",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMi1wNBVV95cUxNdTdDcjlzT054S2JJOGstM29kU0FWZXpIRHlCell0bDFnYU9hOXFEODZ5V1BHdXg2bUVpaW5hN0ZQcEpyaHdjNW5IOGR5QlhOaHE2Rm01dUFFRXM3QVRuYll1TS01ZGNQN3VjXzFpNVFjZm5HZGlzcTF3SEI4Q245c1RNYndacHc2dlBkVWhvQ3hyX1RaUmswa2FkcVBrSUlQNVhYUm4zN1Q5VkhQdHhlVXFWVHdnT1BsajZaVHZxRy12UjFBMURBWFFoT2dtVVZNb1dLSVQtQ0poSFlwaUk2SGs3QUdWbGphRW1vRGJCN2pCOWVUcGhNaXNwSFVKbklSYy1BX1I2TW81bVVZMkQyR20zSUNIMjJGZGRDbWtzbk1NLUhUQTB2dzN4cTlWWUJmeUNWX3FZY2NDT0JOTVRpdGFzS05iY1Y3VW40SlM2TkRMTGhrU01LSjlBLWx6cDRKXzA4NGZnbmk2SGh0U3ZWUThLNDNDdnRhbHJVZ0pHTDBlbUh6MkFCbUJUdUhoa2xaa1dXX1VaTW1ZOTBIZmtPYUlNZ3ZpNXJSTVZtTEMyalc1QURkeVRzR1FhT09ycG16cU5TRG1xbnJwSFdhUEVndXBkd0VzZ0XSAdIDQVVfeXFMTS14TXgtMHBnMHJ0U2NsSXhzYWNJV1p1OUZETE04ZlBUTTJJOXJYYmtqWElwQUhxOVJiQUpncXZJM2E0QXk2N0QtdTVXZExVYlVrdGNpWlU0aXRscFBRS1FkdmdtZ19haEpUc0tPVU1ERjlCNVhKdUtXSE1KMlFKeWhOQkhDUkRpaUpVNU14X2laWUR2WVhRamtOeTJlLVo2WGxWUy0tLTZHbnhDYklKT0hXNzk3TzhqLW8xUlBRTEQ1NEh1ZXZ5MVZwSHJEXy14RVNWTW5Makt6NmxRQVppRzg0SjlIbzNaRV9mbXFEd1JoNGRremdTdEhYNHRQM2J3Zmp4Rm5nU0ZoeWkzZWJXT1Q3b2NCZWF3MEdscmQyblNsTXlUYWRGWkJZMjN2T3hTbVE4WklOQ1RsSzMxMXNBbjFPMXo1NW01VnEtZHRNdHdrTHp5TC1tbDMxRkpHQWhEemlrRFNTY2h3VE4zbzdQdHBYbDlhR2xwLUhrM1EwYmZ4SlYxQktEY2lJMDVDTk5kY0dZTXpvT1p6ellLdkhCVmFUX0VSd3MzMFNtVEw0UEFzeFJXNmpGdHp1T09qRU1FU3FLRzJLR0VtWllSbTBYMHNhZw?oc=5",
-   "t": "2026-12-27T16:09:00.000Z",
-   "sum": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأحد 27 ديسمبر 2026، فى البنك المصرى الخليجى عند 53.83 جنيه للشراء، و53.93 جنيه للبيع. وثبت سعر الدولار في البنك التجارى الدولى عند 53.83 جنيه للشراء، و53.93 جنيه للبيع، وفى البنك المركزى المصرى 53."
   },
   {
    "cat": "أسعار",
@@ -149,42 +161,12 @@
    "sum": "استقر سعر الذهب اليوم في مصر بمستهل التعاملات المسائية، ليسجل جرام الذهب عيار 21 نحو 5630 جنيها، وسط استمرار الضغوط على المعدن الأصفر في الأسواق العالمية وكشفت شعبة الذهب و المعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، في تقريرها الأسبوعي…"
   },
   {
-   "cat": "رياضة",
-   "title": "الدوري المصري.. الشرقية إنبي 0-0 البنك الأهلي.. التشكيل",
-   "source": "يلاكورة",
-   "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxQYmN6REdCb2FhejhyNktnSGgtS1R0RTNzTnRyc1dVSkVJUzhoRXdPbWk3bmtCU3hCQUxGdmdUSzI5SkpLSFVRVDF0Qy1KSnA0dzFRN1gyRG9OVnZsdHRoSTNuVUlXdVgzX181dGVreTBBRGFjOE5iel8yZlhCdHotYmRITE1fdTRxLUFjejlNcnRrLXdGQUg2VjZ5Zzg5YlExQnhmR01wbVJFWnVBZ1FNb0JyT2FMZ0swQldPV0JyeVppNHNGeTlaZXJPaUJxTTRZTkVDaTlpblJYTXVIOHgxOTQ2TXNPeUNBVGt6LVBPYkNoM0h4MHU1UHJydVprS05NLXdLRHNldXBPRmhieHN1bUxlMFJjZzZPbFNQVzBfX1AxZDNHSkNyX1ZCTS0zSmVFTFdqSmN3VzNBRF9HdnlPTmtGc1gtRXBkMzB0NEMyazZjTnk2bnNWbXdxSFJEUUdlZW1ocUI5SFE4LTVfanpRMWIwSXFCaGJGQ0gzNVZ1TXAwOWpWcG14NmJGZWFfeUoxTzk3amI2UGExeU9uRUttcFZhUi02OW1QanJnRC1QQXVLbU5MRGQ1bVBZNWJUdEgw0gHGA0FVX3lxTE16VGU4NHc0MEFmVUgtay15S3hraXI4ZGdBWTBGZVBld0FyeV9JUTh1c2F4Z2FLclkxZk0xR2RsWWdYNkJ5djdEamlRbU1iR1p1ZFo5MGlCWVRtNTlqdGpiMHVHaFJMQ1JlWi1fMVVIalRDUHQyRWJROGp5S0FyVzE4WTJCQmlCSWpScmRZVmRmLU1kblNvWUw1RW5ndGNXN2w2S0hkWmx4aWhPOUw3QW4tYzN1TTNBbUxKSVJ3Zkg4VXhYREJxYnRWRWRmbDljcEFjRG1VLUpYZVJEQTZ3d1BhLXJ2eEVIVDlvZ1k0NG1HUFAwOWxkcDRpZWZYZUc5Zk9yRHJzTVR1NDEtYjE1SWdxUnBJSUVEeFlBNVpaa1lhakd2T2thc1lOd3FjdWMxRHNjbEJtc0VYOC0xQm9UVXk3YjlIN3NZdUo3TEQzVHhNTmFKeFAzR3FVUWNmZW9aUFpmN3c0V2pMTUprWWhtVEZVT2JCM3JNSW5aTjd1V25oX1RnOFlqZ3hjQm0zNE5ROGFXQjg3RER2SGhpdW41M0pmQnhXYUJGSHZUZm03LTZvU0hYbHJmeUpJRUVYV0NFcW42bHI0SEE?oc=5",
-   "t": "2026-12-27T14:11:00.000Z",
-   "sum": "زوار يلا كورة الكرام، تابعوا البث المباشر لمباراة الشرقية إنبي والبنك الأهلي، في الجولة 13 من الدوري المصري الممتاز للموسم الحالي 2026-2027. وتنطلق مباراة الشرقية إنبي والبنك الأهلي، في تمام الساعة الخامسة مساءً بتوقيت القاهرة، وذلك على أرضية ستاد السلام."
-  },
-  {
    "cat": "أهم الأخبار",
    "title": "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بعد خسارة 180 جنيها خلال أسبوع",
    "source": "اليوم السابع",
    "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQU3ZsU0NKbGx2TElvQ3puRHdwbnpkemVacjM1aXNZd2FUNE1SQ2NvdDFkMzd1Z2pBWjFXa2EwYjd0NlFySTFHR19MSkJRYmZxeEtERV9tUXlJZWVRUUQwTEZKRldfZUNBY05uOXN5Ym5Tc0s2NDFpZl9TZlRLZWNnbnJ0emxUaXdzSG05MC1CVElWM3JoMHpqamE4ZlBFdkpYWUpRT2R4QWk2OFlNdXhnUlV5anVRaXlfS3p4WlI5WGV5c1MyMG0xVmFMM2ZWTUVEYnRZXzJDVTR4OUdITFBQSzQ5MWlqUkItUHNMVlhkMURyQUdqbXk1clR3Z2ZuZlAwWFdZSDQ1eDZiekNaWUlhNzVGOFYzUE5JaEl3cWFBSFdrSVQwTHdIdldiVTFyVm95R05fbzJOZHZxdjY0X2tEaURGT18wMEVnNW1UT1Bwc2k4b2RMY05aeUZCM2hQdlNaeDA3U01pb9IB4gJBVV95cUxQeEFYcXNYQld0LTJacmFSRDZQbm9HZkN6WWFwdWJpQ1IyRXh4RlNLNUtJbXhmTWxaRzRyS3VJWkdNSkRsNXc0R2Q5WEJ0VWI0N2RwOV9VMGlxcW9NMlh4RUk3UGRmM3dGX0xITUtZSWZpTkZxRjZwOWpDSmdXajB4NzJnUDNRcGJidWg1dmNZaHJxbDliUkE0ZTdZemJNbVpLNkdOUC1NYk1mVFc4WXJKNHVkMHF5eDE1VUpQRl9kcXM2UVNBaHpkbUxfZUktWEY4Y01ZSllydi1WWW5sMGt3WW1vWkJWckZXTjlHTkZoOXRoVG11d1g3YXh1cjBsbnZlb3pSX3RHd0xYLVRlLXg3NWtjaTFGajBLQXJ0M3NmU3hMRU9NWC1GNUVlNWZ5Mk9QSU9pNFNuMjF6Rm9qNGFBTzBQQTJQMndvUHF2eHpKNXdHcEJwTjkzWTIzcFBkS0ducmc?oc=5",
    "t": "2026-12-27T13:00:00.000Z",
    "sum": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار تراجع سعر الذهب اليوم في مصر، متأثرا بانخفاض الأونصة. وأوضحت الشعبة، في تقريرها الأسبوعي، أن الذهب في مصر تراجع للأسبوع الثاني على التوالي، بنسبة 3.1% لعيار 21…"
-  },
-  {
-   "cat": "محافظات",
-   "title": "محافظ القاهرة يفتتح ملحق مدرسة الشهيد محمد أسامة عبدالحليم لتأهيل الشباب للعمل",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxQLWszejdmQVp1V2hJT3NBX1FWWVFpX0N4c2Q0SWZDRE51clViRGFBNzN2MnVsMWFwNWZRbmdqNUJDbl9zenQzUnpQOVVFdXRmUlp1bFNWS0xiRkNmVEx6TEFvMVYxSmlvekk4ZVFzbkV5eHZkY1BnUGZnQnBIcVl5d1BXc19JQVk3MmRaTjNKWlF5V3d0WVhxUmdmU05WMjB5LVE4T3BuRkN0QU9uMldNb016eEdqczVST2JFc1NYemVpeGRORy1sTTJrdEVXbi1pOHlzbEVJT3RaRGg4TUx6cUJKQmJQRTU0dlJDV004N2ZzaUNhUG96WW1JaHNiUzIzUjhoZF9lNzlQY1J0cXZoTXJQZ21qMHRNa19Ldk5yWU51QXcxNmlrNHJ6TjlJUGNDN3FLcVo1QlpHYmtmcGg0WFVCWmZBQ2hUWVk2MldOYkdUQ1pocVFSWkhnMFRSYXRsVmZPUmJYRzdGUHpfUG1KYm9teWdLS1lyeFZiNU16aU41LVF4OEJSRE9XLWkwcGx0bTJtOGludW5rWnU3Z0Z2elBHdDdBbkk0Zk9VbXd4Wm5MM2RWSzBuYlVZLWoxWGhNVDlnZW8tNXRQb0k4WjRDc3RhVU1xdS0yMjA5YklSaG9uT3NQaWhTMlFYajI3TlluRjl5OVhobnRqUUl3OHBNcmlxNUY3aFFjb0swMVc2QTRHMDN4QVQ2QXhZNjVJRzdTa1ZwYmxQY9IBogRBVV95cUxPRHRzaWRpX20zelB1Q2VYSHdKZ2dnSkxIcmptQjR4dk9wSkJOLV9WTnY4aEVPNnZFVk51OWsxQlFLWFNCRTg2R1VJTWtWQkRqNm5pRXBPYzZvS1MtYnFubkIyZHppMnJkbzY3N3NMMEtDaVJyT0wwM0RCMzc4MGdzakNBVzFXcVRnYkJxOEY0dzdndUJWUGxUdXBNU2dONjh2OXExM3FhZEE1czRQX0E2VE9nTk9jZEQ0ZjRzaHJDenhfZ0dPa2l5aEljZU96eDhUY0pvQ1NLUkR4UVlzLW5pbFZuYnllNEh1UEMzSnh6dkEwM0lXV1JkVWdsaGpTYWJWdWE2dWFUUmFwYTNPQ1ZDVk92MDZRV0xvZFFfUFhUNkdJVnQ3YzlmX3JNV2UxVGxweTB5TUlwMC1zTG8wb2lpLUVzaE4tSHZlaVRBSmp1Ty1laWdJcHp3TUdRZHNtLWwwZXNFZXVIYVZqdm9NU1lvTGlOZ2YtVG5Nb21WN0ZtOV9NRG5sd0ZnZjA3bTdWcmViSWR2Q0l6X1BPSVZDQWJocHNweVNoNTVKVEZVUlZURnhIWGQ0N1NyMkExajFpU0ppSmx2ajFvc1ZYZC1WejhfVnphYk1fWUVaRHN4Y3g2dGNoaVNMWHZzNWVQT2FQWVBLV28xekdWUG1vdlhfdEJrd3Y4dExNZFhZSTB2MDdxRHhjeDQyVGhTbFhKXzVHaTdBTlE?oc=5",
-   "t": "2026-12-27T12:21:00.000Z",
-   "sum": "افتتح الدكتور إبراهيم صابر محافظ القاهرة، المبنى الملحق بمدرسة الشهيد محمد أسامة عبدالحليم الثانوية التجارية بنات بحي السلام أول، والمخصص لتأهيل وتدريب الشباب لسوق العمل.."
-  },
-  {
-   "cat": "أسعار",
-   "title": "أسعار الذهب اليوم في مصر الأحد 27 ديسمبر 2026..عيار 21 عند 5640 جنيهاً",
-   "source": "صحيفة الخليج",
-   "url": "https://news.google.com/rss/articles/CBMiggVBVV95cUxNbTg0MEh2VU1yRDRfdFd6Y0FjTXhRMXdaV3hiU0RNSEJnOXoyZ3FwUWx0YWRGa1ZfbGdQNlB0Vjk5bVcwSTdkTEZpOWdVNXNlSXZtOHNqaTBlZzRMUWhwZlcxSWEzRHRQendOQW9kbVBoTENYd1ltSTZ6OXVTbFVFR1pwblRuQ014WE1iZFM3ZFlZTDZKOXJDb3MyZjJ1UzE5VzYtenpHQUJiVzJoZDRaSW0zNnZMd3ZEZXVlb0REZ2l3ck1hNzgtRnh0MV9JSnR1azl1WFZjN0Z2d3hPM2FVYWlHb1AwSTBZX3RGT3ZCM3dka0ZOS2xhcFVBa3hMV19pMkZDeGI2X0s4Y25yYVdnMFpySi1ILUlCODFuMVlmV2tGZ3EzSnoyeWwwQlczeENlamZsTlFSa1BDTU9ZUG00NmNoVlBHZFYtZ19HZHJOd2VhOGRjay1nTnFqb1VGMkxCdHV0b29PNXBlWXZkekFVTFYxUXVyNHRKeHdYRTk4VUdIVnFOa0Q0eVZvbmMyNTlEaS1kbm1KeHc1bDRJdGNYSk1zNXBnTDZOcjR4UURMLTRJUTBxOGhhRHkxTlVzLW9xem9wWXFzU3N6OXdTSENvdmVlWTVhY185bXdkNTI2ajBNTVp4VWpxekp6WXZhWmcwU0VUX0FIT0Y2dUd1emk5LUZoSnhIQ01ac2pTNDM0NVBNTmgwZkptVndkWWs5R3pUSlROWTlYaGNGSXVRbDRyOU0yVUg2ekFjdUVyQW42NDhhaGxCS2xMYWJIN3hOcDJiVzBmOWpaNGQ4N3dTc29OaTVlTXZtSTQ3QTVBMUd5OVdOeG52V1dZYXFxbHJnNmo4YXc?oc=5",
-   "t": "2026-12-27T10:51:05.000Z"
-  },
-  {
-   "cat": "اقتصاد",
-   "title": "سعر الدولار في مصر يواصل التراجع",
-   "source": "العربية",
-   "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPbVlOSDkyZXpVcWgzMTRwNW9zNjAydzBFV1JlZHU4MURBbGhWVlowNWppVnRCbWotYTZ3N1BkWGlLX0hvWGNraEYtZ2xzLTNTS1dETnZDWllidVA0eHQxcmxvb05OeTZhb2RpaDZFcERpdUJoVUo2ZEh6bWxlaEJ2a09NZnY1Z1d1R2pXNFAwU09DcUFWRVl1V3ZyOHVqUFlSRzdkcHVSYTFDREhPVmtPc1c5V3ZBRVg5cUF1OGJRbmJYcF9Mam9YQm1qN2FIdklQVXQwLTJXMnJ1Y1hqU3E1UGctR1RZcGJZbVZEaEtyXzRMcFYweGIzYllHajk3ZDFZN1RwZ3NXRE1ZWm5JM0lhU1ktd2hydVEyMzdQSGUwelhxc01vMWJPZHFiVVE3UklBSEY3V0YtcWhMT3I0cGJhVVBQRDZwcknSAcwCQVVfeXFMUHlyY0FhcjhsSUxGLWs2Z3kzaVFXVkZVRGxoTUszZVlWRFJqdnkyTnJ3RzNHUUN3UjJMV0NncjZsU2cyQUhoSWxzNkliMElXeTVYaFFDc21pRi1JWnMyZWw1OVJYQWxFWmJXRWZnSUJOMlViai1uQjFXdS1jT01BODRHeHFpZE9yMzlFanRFZUN5VEQ4aWhxV1VGODU3aHlReUdJNnUyN1RsZ0NCRlY0MGQteHRfeXlkLW1CQm1SZmJRQzRzZW9Hdms4Yk1kd1E1Sm5ENHk4RVpsclRUQ1VITmJBdi1SVzhHMDlONFE3dG8zdE5KblY4S0w2cUVaUEc0MS1nN1ROdkxkMkNYend3ajI5TlYtVXpZZUFEYTFIaEpUUFNZaXV3VVQxRC1nZWNBeWVBVHBFTUVENm1RYVhWWE9Zd2dObTJGNzM3ZXo?oc=5",
-   "t": "2026-12-27T09:45:00.000Z"
   },
   {
    "cat": "أهم الأخبار",
@@ -195,19 +177,11 @@
    "sum": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار الضغوط على أسواق الذهب في مصر والعالم خلال الأسبوع الماضي. وأوضحت الشعبة، في تقريرها الأسبوعي، أن أونصة الذهب العالمية انخفضت بنسبة 0.6% خلال الأسبوع الماضي…"
   },
   {
-   "cat": "اقتصاد",
-   "title": "بين فرص الانتعاش وشبح الركود التضخمي.. كيف يرى رجال أعمال ومحللون اقتصاد مصر في 2027؟",
-   "source": "الشرق بلومبرغ",
-   "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxQU3NSb2o1aHNHSWY5QkRtUmRub2hLUHk5RndaV09TSWdDSzh2dzgzamJTT2xpN3YyZFZFVlBSZGpEWG8xbkw5M21WcC1Gc2ROOVJDVm51UEFjMEtDdXNLVVVGVm1oN1dVVlZIeEhKWXJfRVlPbFBqTFZzTDRLdXB0RHMxWFVZQW9pdVdrcnBydlFITmRkdHdBYVdFNzFueVFSbkY1MEx4bEEtV055RkhpN1pJeVctUXpxWGNteWJfWlNwVVNLZ3JJTWI0ZG5uM1NzNDFXTU80eEFUMDRhMl9nemE5UGdtM2VLZ0Fkb0Y1YVBiMUZPcFhza3dERnktTXNScUpUTGJRUnFzWGQ3R01BMVdhRVg5eTlranJWbm9sSTZBR3J0eUw5TUZyRjRZVkd6ZzRHR3JoQnRkQm90Y3g3b2VzMkpXcmp4RzZzUUJJSnBrZkI5T0Y5X1U1ajgzU21zZTdmMkE5WkhrTUdoSlRFdkQ0LXJuS2JQblYyODVhc1NEY3U2d2dOQms4NkNKT3dr?oc=5",
-   "t": "2026-12-27T05:45:20.000Z",
-   "sum": "يدخل الاقتصاد المصري عام 2027 أمام مسارين متباينين؛ أحدهما يقود إلى انتعاش اقتصادي مدفوع بتراجع أسعار الطاقة وتعافي مصادر النقد الأجنبي، والآخر يهدد بالوقوع في فخ الركود التضخمي إذا طال أمد الحرب وتجددت الضغوط على الأسعار والجنيه."
-  },
-  {
    "cat": "أهم الأخبار",
-   "title": "لا تنظروا للسماء.. موعد أطول كسوف كلي للشمس تشهده مصر و8 دول عربية (النهار هيقلب ليل)",
-   "source": "المصري اليوم",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12aXJic1ZRLUJSQlpZallROW9wTjJ4dmpSV21udng0ZDViZDFSaVN1X0FocVRsa1Qxd0oxdHFXUENrQUp6TjJqSXRwTnJseXZpVjRjLXdvQkY0VWZJekRz?oc=5",
-   "t": "2026-12-26T23:23:00.000Z"
+   "title": "سعر الجنيه الذهب اليوم الأحد في مصر عند 45040 جنيهًا",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNcmZFWXdnektKc0I3NlhOXzR0Z2U2czdtYUFQOWFERE8tSk5TeVJRUGJNamFlY29uYndmVTI1RzhCbTdvZFo4cnB0Q3ZuWjZmVk9Tdkt1c1pFWHB2YkVQQmgwQmNFMkhxM0ZtSS1xaUtOR0l6WmhidUZmVXZiUjM3RmRqc2RKcjhUOV9iRlRTUzltNjlRQXJIMlVRcjlsMFRNZVM1TkJhM0l0SUg5ZFV1NkNKWEViWHFEc3V6N2ZpY0tjdHVJTHhrS0xHQmVuYjFiWERUUV9VbU8zTDJuMm5jOWJ0TGd6NGM0bkplRlN6WUVxbzh2OUtTbHZkc0k5Y0dOOHlNaVJfenRUZlY5YjlvbWQxaGNRVHMzUTJoWXRMN09wTlZ1YkpHbTBnY1FmX21LX201SDBKbGFBbW9BSnFfUXhEMm9xdC02dERmS0xwRVBHb3pqWmhweTZDOUU5QUxmTFJtUkxHYWtkWEdySnA4WF9IeGQ5Njk3UUNhcWZmdk9NYmt3bkZacjZaXy1BaTMxVDRVTHpPc1VqVHhuYXfSAZgDQVVfeXFMTVc3VmF1bkRpWHB3b01nVi1TWEdPdWRwa0JmdHFROTBhVmt3RzRUbDliQzBySFZxQXF5T25UeVRkVEJIYnlUQTNsdV9WbjJhdmFWODFyWVZjZTBGSk5YUlpyajFYY0wzdC1uZHlOc3V0WXl4aV9LLUxweElRU0VpbVNnNXJNM3pXYkpFSVJiQmJ5RUxBVWJtSVNsb1JnVlo2cmluMG9OQkh2VkRsVUI2MlZOaWpEWU5ISXdoTVlZLTQtcjR6MS00VlpoOHB6WE9oTXoyb3R1Z2xKRUdwaUxWd29ONlNKcDF4Tm1HNWdKeHEwY2wxWWp5R0dqUDQzTS1WZmR5VjV3MzU0WmlnXzhkdVNfb3I2VVBneG9MRVNPZ3Fmb1ROaE8xOG0tX3V3UlVmQnVYT00tYlVxUloyVHhxQ2tUazVoZTNTX090cWNGT3VpeUNUZnRqY09KN0hRd1Ywa2U5UTN2eDU5SVJ2MWdmQ1RlWE9VTU8tRWlfTlJwUThyd3gxWGh5QkNhQkVzVGdxc3c0ZkF4TlMt?oc=5",
+   "t": "2026-12-27T00:00:00.000Z"
   },
   {
    "cat": "أهم الأخبار",
@@ -218,9 +192,9 @@
    "sum": "وحرصت مؤخرا المطربة السورية أصالة نصرى على توضيح حقيقة الجدل المثار حول تصريحات قديمة لها، والتي فسرت على أنها تحمل إساءة للفنان الكبير محمد منير، مؤكدة أن ما قالته منذ أكثر من 13 عامًا لم يكن يحمل أي إساءة للكينج…"
   }
  ],
- "fxAt": "2026-12-27T16:49:17.469Z",
- "goldAt": "2026-12-27T16:49:17.469Z",
- "newsAt": "2026-12-27T16:49:17.469Z",
+ "fxAt": "2026-12-27T21:15:54.214Z",
+ "goldAt": "2026-12-27T21:15:54.214Z",
+ "newsAt": "2026-12-27T21:15:54.214Z",
  "goldPremium": 1.028,
  "goldPremiumNote": "معايرة على سعر الصاغة يوم 17 ديسمبر 2026 (عيار 21 نحو 5810 جنيه)",
  "sections": {
@@ -259,19 +233,18 @@
    },
    {
     "cat": "تشريعات",
+    "title": "مجلس الشيوخ يستكمل مناقشه مشروع قانون تبادل المعلومات الضريبية",
+    "source": "اليوم السابع",
+    "url": "https://news.google.com/rss/articles/CBMilgRBVV95cUxOVUs3WG1lZmxXREFPMnhoSS0zcm9SOUxVbFNIRlBPTzF3UGQ2clVpQ1UtZzVnN1ZfYk50cTNSdGd0LWMtakZWMUQxTUlGbjhPQVdRQ1hMQmNGSDRzaFowc3F1eURuWmlhZ1laOENKUm9rLVdnZmxZalFsUFJIdk1ZZFlnQ3FVaHcxOW45bGV3ajVkSUUtLVp4U21nU0txb2VCSEdzTktLNEtyRzdrMk5pdFBZbWlUNTg4ZWFLNGRhVDZ2bU0yQmxBOGU3eVV5b0tzYUUtM0F6YUcxZG5JMnZ5Q1BsaThweWZJSUMwYUJXenU2b2wzZF9LYjQ3SXVxX0QtaDh1Z0ctUllCZnBlcXlLVVFvWC1OZEU1a29FZm03T1hvbnZkcnZmbkFyZ3E4eUZnTk5zU0pzb2VYSmNnS1UyVWU2VmdZNXh0UXRNTW1qN0hIamFNeGtYOFVXU2w5REhEZ0hBMjVnVzhhTl9qWEFaRzRyUVlNWXB4am9sV3ExME5hMFlmcERmQkVsUVJhaXREOUxJd2l0Sl9BVThBTWpiS2c4UzJVWTZsZzQ1ZGM4QUt2LW9LZHVTQzlGNEFzYzg1eEJVQnNHM2R4TGJEeGF3Vms0QjZVQkk1Q1FTLUo2X3FnMzNkY01tVzVvcTlvWTRWSGhsVW9VMlBvMXVxWkw5VE51M25LM3dBLU01MEdJMTVyWDgtSUHSAZAEQVVfeXFMUEtjaHNGUUVCZm1QbnN1ZTRJWjRDRXF1M2ppcnFOUjFYQ1RtRWZHOGNkNjZoRlB4TUJsQUxueTJsWFhqMUJkejE3ck9mbzBzWWQtbDByNDBpcEJIbkZlN0ltdURvLU84X0hRVllfdHM0WUV2ampzWWxnVnRlZEJZaVg4Wm52N3hyWmY1cURFNVpzYzZfLXpUOFdXNHptR0dDdUs1Ymh3MjJQWjdIT3g2RTdzZXY3VGNKcDF3eWJSUG1yNllBelV3bHlYcnJmck5NZDR5TjB6SFdZYTB5ZVdJUDhfTVJ5RkJUdzQzektmUFAtNUxvWTM2dkoxb2ZteVJzdWtIZGJpOGx5OUhGQmhEaHlUZjdnTmcza3dYZmpqM1A4YXExZ1RyUm9lLVpjZDhZNzB3akVmcl9QcERjd1pvLU9tWTdrbVVodVNPN180dmN5bGJOWlZseERXOE50UklSSVFldC1zZW1pSENmSFoxTE41QXMza2tqc2owZWY3TGpsYzFOS2dnZm1SSE0xUEJyV2VxcXlNYVZGNVNISS0xbGl4eXdrMUxtWWhGUUxYQ3l4TkN1eXpGakdHT3VSSl9jdmQtUzdtSm9QQXV3SUtaVE8zcU8tQjd3dC1QMlNEYVVhYkRKdDIxdDg1a281ZnA3VmRDeEpXbTJ6OVlYZXNsNXYxMExJemFkTV9nU1lMOGpq?oc=5",
+    "t": "2026-12-22T09:25:00.000Z"
+   },
+   {
+    "cat": "تشريعات",
     "title": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا»",
     "source": "الشرق الأوسط",
     "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNQ1g4d2M3aHdzY1FPTXh5cVdkOVJCd2Y5eXl3OVhKN2FyOEFoQUhacENTRHVBUkd1dGNGU0JUS3lGZzZBNjVsQ2VtMEY4ZmVybE1SVWx6OHo5YWowUDhsY0pibmlnX0I1YTdBQ3NDdXczYThvSVNzNUdldWFVZVhXZkthRDcxVG82U2ZkODZhR3dVWGwyUmhfX2lJU0tvQWRlMTdZMkNWejdLZzYzczJUWnBCRlVjNmYtN1FzSHhEbnc5SGF1YlQ5bkR2X2pvcjhKTnRNQmMtSERfMXR1ZVBDcV93M25YU2owRDNNUjV0cGo1V2pOWGZvVWFjc2ROZFl2YldpZkxqV0JibElySVdpYUhLMVBzNzF3dEpIalZvTHhna2FhQTd3ckh6dnFJQ0d0Qlc3Z1h5Q2RvcnpVRkc5X01zWHlNMUg5aDF1amYxQ1JRZ0ZSREJEY3lCT2NJaFhCNGhtZmtORHZqaVRvRmdyMUlVeERBVkZHRUZEaVdZejBYeWpERVhQUHBCWElNR3ZuXzZHWUVDcGxDaTFsb1IxMVJpRmtvSW5DMmR5dUZPQVF0RC1tdGJFOU5LYy1LV1VjMGVpeGlVal9LQXd1WE5VTWFmU0M5ck9WcENwdHhpUmtiUnBtUWJWa2trY2ZxUnVTVzJJUFFlNUhYaFJBNHI0bjlOaFF4R1NLWDBNYk9kaWEzSk11RmJaWFQtUUI2XzAyTWRxX01kemF4dlBJd3F0UXFRTDRHSkVkN1g1WTRJZXF6MllsZS1MT1JmRzdmRnQzX2JLNDVZWWNsblVTNVBtNTM5UXBTdWJTYWlaYkJWNzRtTmV1ZkpmYllJRnJPT0g1dFJTQ25SNy0?oc=5",
     "t": "2026-12-21T18:00:00.000Z",
     "sum": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا» تابع صانع المحتوى السياسي والصحافي المصري جرجس فكري الأنباء المتداولة عن مناقشة مجلس النواب قريباً لمشروع قانون تقدمت به برلمانية لتدشين نقابة لصُناع المحتوى ستكون الأولى من نوعها في مصر…"
-   },
-   {
-    "cat": "تشريعات",
-    "title": "مصر: مشروع قانون لتنظيم التمويل الاستهلاكي وإعادة هيكلة ديون الغارمين",
-    "source": "CNN Arabic",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPbmd0U0pyb19aMlpiNGtRWVU4X1ctVml0SXd3ZWxQdWtGUDRRYUphUFpBUElWdU1HOVJ0MVZReE9xdnFJMUFKbGpFSU83bnAySmtSUXhfandnaHYtOHBXaEotMUFuZDctSkdLbHBLdEJpY3N4OWR6X0Vkcm5TYVpiUUdvaUpFWWkxa2Y0RFVEVDR3SERVb2YxSUJVeHJZQVk?oc=5",
-    "t": "2026-12-20T20:43:13.000Z",
-    "sum": "أحال مجلس النواب المصري مشروع قانون لتعديل بعض أحكام قانون تنظيم نشاط التمويل الاستهلاكي، إلى لجنة مشتركة من لجنتي الشؤون الاقتصادية والشؤون الدستورية والتشريعية، لدراسة مقترحات تستهدف تنظيم تطبيقات “الشراء الآن والدفع لاحقاً”."
    }
   ],
   "hr": [
@@ -323,26 +296,24 @@
   "tech": [
    {
     "cat": "الذكاء الاصطناعي",
+    "title": "الذكاء الاصطناعي يرفع صفقات الاندماج والاستحواذ العالمية إلى 5.61 تريليونات دولار",
+    "source": "الجزيرة نت",
+    "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxOUUZRLTVZY09qek9uVDB6RXdkX291a1lyb21jLURBVVZhQ2M3RHpMckkweU9UWV93SGF4SkRzR0s5RGFxOGY0U254LUVqN2hXNmRocjVOSDlPMWluY1p2N3A5WVlFOGRyOGM0UnZvcEZYc09BZ2tXN1NJMTlFZHpnWm13RFhMckJaSkFjTl84ZWM4dkx3X0ZrSUJZNkNFcW9CN09YYUlJWS1MblNPQk44QURmRzR3Y0prdl9JVmljREwzUmt0M1c3d3lLcm15SU4wWnc3OHg4YTZWMDljN2REQk82azYxU1U0S0lXTk1VeUU5cUF0QTFMcVpUSUViVnJmTGozLW1kNjVwendjYmo5bFhOdHVJdS10X2h0Y3ZMbVJ1NnpmWldWRnZDQ2JOZDVlQm1oUi01MGM1VVowWU9aWkNxOXZQTkFzM2N5UTZrYkhmYVJMMjcyajYzc1JLdHZM?oc=5",
+    "t": "2026-12-27T20:57:26.000Z"
+   },
+   {
+    "cat": "الذكاء الاصطناعي",
     "title": "حاسوبك الذي يعمل بنظام ويندوز 11 يستخدم برامج طورتها تقنيات الذكاء الاصطناعي",
     "source": "العربية",
-    "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPaTNMVktwajkyMzMtRXJ6dmxvZjNtQnd6RFNFY1dMRTl4OXhhNEU5ajF6ZTgwUE41MlBmZW9mSDlCRG5pdU44X3psX1FNRkNWc3JkWWJUSkNxSU10aUNDNkFVbDF1aVZSZEp4QklEUVdiMUY2YUVrWU45bHJtVG1vOThGY0xoUEVESXptRnFIamlCcC1jck1XUG9wS1Vxd2hyS2ZfWm42Qzl0dU5fdU5wOEhhWjVsNVliZGRKdlJCWDNHbDBZbWplUVlKc0VxVEpoU01aRnk2bURBWXNQd1JoZlZXLUR4R2N1SmR6TGp5d2p4ODgxU0gteUtscndxbjlmWWhGZlNuWFJ2MklDcG5BSVVBeXd3UVVOOW9jQmc3WFNVZHd0NDJyc09DcU5VaU5KNHhOV29GTGc1TkcyMmdLdjYzM291NlNNSHhScWJmc281cUJ3VGpwelNFYlVXUHRhVjVLcW4yQl9yVnVMOXJBcjlEWkFVanQ2MDZZWm52aUpLU3NLWjlTS3NrbDJBMVUtc0cyWVQ3QkVwaFZ2ZGtzWTBDMnpuMEd6bmcwcF9TSkYzbDRNYmdmMTNyQWI0aGtCbTltUXhIbWIyOVNlaVlFaE93ZVRsX2NGb2x2QVNRUFFkT0d4VEdDVWZBRkR0NEpLNTZZTGF0V1l2U3FYUE9HRHBLVzRfYUpMU09QOGdwYnBhbmhydEV1dmtkTG1pOTl3X0hsZjFQZ3N4ekZMZ3doUHhJU2czSDZvT1pTbHVTTEpOZ0gwYlRRakxkQlVqUHJibU5tQ25yN2hfRWIzMXhaU1FTMVVRVFpBU3BNNlZZSnZWNUZyTUk0?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMi9wRBVV95cUxPaTNMVktwajkyMzMtRXJ6dmxvZjNtQnd6RFNFY1dMRTl4OXhhNEU5ajF6ZTgwUE41MlBmZW9mSDlCRG5pdU44X3psX1FNRkNWc3JkWWJUSkNxSU10aUNDNkFVbDF1aVZSZEp4QklEUVdiMUY2YUVrWU45bHJtVG1vOThGY0xoUEVESXptRnFIamlCcC1jck1XUG9wS1Vxd2hyS2ZfWm42Qzl0dU5fdU5wOEhhWjVsNVliZGRKdlJCWDNHbDBZbWplUVlKc0VxVEpoU01aRnk2bURBWXNQd1JoZlZXLUR4R2N1SmR6TGp5d2p4ODgxU0gteUtscndxbjlmWWhGZlNuWFJ2MklDcG5BSVVBeXd3UVVOOW9jQmc3WFNVZHd0NDJyc09DcU5VaU5KNHhOV29GTGc1TkcyMmdLdjYzM291NlNNSHhScWJmc281cUJ3VGpwelNFYlVXUHRhVjVLcW4yQl9yVnVMOXJBcjlEWkFVanQ2MDZZWm52aUpLU3NLWjlTS3NrbDJBMVUtc0cyWVQ3QkVwaFZ2ZGtzWTBDMnpuMEd6bmcwcF9TSkYzbDRNYmdmMTNyQWI0aGtCbTltUXhIbWIyOVNlaVlFaE93ZVRsX2NGb2x2QVNRUFFkT0d4VEdDVWZBRkR0NEpLNTZZTGF0V1l2U3FYUE9HRHBLVzRfYUpMU09QOGdwYnBhbmhydEV1dmtkTG1pOTl3X0hsZjFQZ3N4ekZMZ3doUHhJU2czSDZvT1pTbHVTTEpOZ0gwYlRRakxkQlVqUHJibU5tQ25yN2hfRWIzMXhaU1FTMVVRVFpBU3BNNlZZSnZWNUZyTUk00gH8BEFVX3lxTE5PVllfeXRhRXlLdVl3NkJvdGtSZWhzcEM2eXhzY1owcGZUVmxoSWJPdmxORDB4SG9PN3BNY05SaElKTk44dkFhLURJQ1JrcFBJVWNhMW9rR1lucG1TQURZTnBYdDZNNkpUN2JxZHV6M0UxWHBKTG1uMEZFamxDUkNyejlDSGNjbElSN04xRUxpWUNsa01Xa0JDMWNEOU9wYzdOQko1a0FPelhUOVBLWkZrajc3bW9heXlOeWdBVTRic0Vua0hvMExHUGszRHBFRkk0dnlYX2F0YTdWdVdiV2pwSllzdTlib1FHQTlVWXdwYkFxOHB4LWRoMXV6X2NFZGlqSzlnU3ZQcjZLWDRIM3J4bmJtdWE2cFVZR2hhMjYyaFpyWUZEZm5xTDRLWUFPNWNzSmpkRkN0VnlnNlpOVnVkU2RaQW1nV3V6Ni1hNXctLWFlTzRacGxyOERMT2I1VlZReEl2X1Z2RDBPa0VrdzE0TDlYekwwcTJoV2tjN3VmUkp1VEFaa0VIVHVIR3VUYjE5N3pFaWlpWFF2clhmQmEwaWFZTmlzVlZPR2VETEtpWlM5bV9TVjc3d3BIeUlpUEctMmVQVWpVb1JnMUJQdEx6MkRpS1k2eC1CQUJiT2FZMlhwUVhyS3pYT1IzRzQ1N2hHQmZySjMzWmk3SE1ndmstb3dkYndoYmMtdVdMN2EwVTMyZy11VklWOVhXR3Faa2tQbzNSTDNjZUI2bkNFeDA5d0M1b1E5SEdhRHlnMjRBTmFCUG1xVENZYzA0emdxRUpCSVhJODJYUjBmeVQzRWpyNWdWVjY2alE2cl81Wlh6QkFoc0Ztajg1ZVdfWg?oc=5",
     "t": "2026-12-27T15:18:00.000Z"
    },
    {
     "cat": "الذكاء الاصطناعي",
-    "title": "عرّاب الذكاء الاصطناعي: البشرية أمام مفترق طرق خطير",
-    "source": "سكاي نيوز عربية",
-    "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNVmxUdzRteTJXUDFNdVJxakFIdEk5M1NJZHZhLWQ3MGF5c01WS1c1WE16bmxRSlFaQ3FOWHRlblRRbmtUcDJJeWQ0NzdmVzRpU09HLW5GLVJRb0hoWllVMU9jOE8wYmVjTEQ5VGZmdnlwdjJmVVVHX0xmNkRVbHVQZGtZbk9pM3ZZSTBPZ3lXQVNZSWNnX0xIUk1xa2RrWE1CcnUyVG95WnBFSW9MU1Azb1JQYVBxY3V0WE9UOW1rSFVKempyMXEtOVRhYTlZd1o0SlJpS0tWTEJ1UzZwenVyeVg1NWxYSjNrOU80Qkc5dE1kQWtfXzZLLWkwWVh2RnVZQ0RJazlWRF91ZVdHbVJyMGw4V3pRLVV6OEo3WTJxQTYtTTV3dGh2QUdCTDJORlZLZGlPZjVGV2RxSnlucXlySFJfd0steTZJNDdsdzI2aDlWd0hHb2hwUkYyNE5LM1B1MmVCcENVZ0ZZaFQyQlZleTBVWG5INHc4YU9TMmRJSVRURm9WUUgzVWQwamx6d0hJejNmY21pX0xHYmkyREdsT2RETWd3YXBjdjJnZnRIWkpxY2FsUHVv0gG8A0FVX3lxTE0zNWktNnZTc1RlZXZERlJVZW9MNFBZWjY2M3JMUm1vNnRHUDgzdUlpaTVfN2tsX0NEbk1RY1pXdWY0eTBRZW5jQTlVbzFoNHZudk0tMjBNRkUyem1fejhhNDBBVk9OQ01kSnE5R0tLWVJyNXRhMk9OSUd2b09RcjBrS1dKbHRXaE83RkVBMWhtVTJ0VEgwN0RmYzk1bUpVSjA4SXRqZV9CNTZ0QlNzT0x1d3Y4Ym40TWxKa3BnaXVFaWFJY2dBcEx0ZEFuYjVrcEd6NGJ6dmlSd1JTYl9ySGdTSjZ4V0p4dWFkeEdUTmp2RUtQRzU5TnRRNDdfU3NjUE9qekdzNk5vcFIzN2NNQUdlSVhSUGFNQks0S0k4ODBfMVNqVWNmQ1NuTnRJbzZqeEp0VG1aT0NnYXJQSlo3U2wya1lieGVscEJ6M256ejVfRFdtVHpOZVIwWVdyaUdTRmVZd0lTUy1JMi1uYTlfVDlGVEREVDdFRUFXbi1OeTByY0lmc05mcThPOUJKREFzUmFyWktIdjlLOVZsZC12b1VtQVRnQnV1MWdTbTRjV2k3eTNYTU9BdFRHWHBJdg?oc=5",
-    "t": "2026-12-27T13:31:02.000Z",
-    "sum": "وجه العالم جيفري هينتون، الحائز على جائزة نوبل والمعروف بـ عرّاب الذكاء الاصطناعي ، تحذيرا شديد اللهجة إلى العالم، داعيا إلى السيطرة على الذكاء الاصطناعي، وإلا فإن البشرية قد تسير نحو مستقبل قاتم للغاية ."
-   },
-   {
-    "cat": "الذكاء الاصطناعي",
-    "title": "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم بشر؟",
-    "source": "الجزيرة نت",
-    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPY2dOamd2WHVhdElCQzhiVl85TEJCaVY0Rk5COG5aRmd0aXh0ZUFIMXEtY1hOWE1IWDhFcVJoNnJlbGJwMDZYUUo5Wm11ZU1LMHpmR2ozc1A0dFUxelZiR202SjBFT2NCWE5DWS0wbURnTlUyUllzU3hjSjRtMWhDNXJRdzY2ZHZqTEdndHdiNUlUTjc4c1pnVTF5LVdoRTFaX0VSdnhHRWZ0d1hndXp3LURXX3BsLTJoNXM2cmU3MXJFSjd4QzBSRVIwMFJwU3pEVERIMkIxbDdJQ1dtQktpWTVwVm1faW51QjcxemI3Rmt6emVSV2JKU3RoenVTSXpzaEhRVlNJYnBKdHl2Y2ptem8wSnE4S29VZi1Rd2d2UWh0N20zemYxNzY5eWdBWE1RVVRB?oc=5",
-    "t": "2026-12-27T13:11:15.000Z",
-    "sum": "تثير أداة بانغرام لكشف النصوص المولدة بالذكاء الاصطناعي جدلا حول دقتها وحدودها، وسط مخاوف من اتهام كتّاب ومؤلفين بشريين خطأ، وما قد يترتب على ذلك من مساس بسمعتهم وحقوقهم."
+    "title": "\"إس كيه هاينكس\" تشعل سباق رقائق ذاكرة الذكاء الاصطناعي",
+    "source": "الشرق بلومبرغ",
+    "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxPNXczdkZDTVFWT1JkUkVCRXJEN3Q3S2FEX3RHUVA2SHdtUUFqU0FSd2V1X1lSYmhiSzlVaTZuNE5lZUp2THZENmdWWmxOZ0VLTDlXX2xyWUVjV1FWeWtLWENadThuNzNwTEJYaUo3X0hOTktldHV0REpWS21iM0E3dEFYZ3E0MjlQaWY0YXdrb3dDVE10b3pEN241QWttUGdFVC1rcnhOUWRMT3JsSVVFTVFGcGoxSUUxOS1aOTdHZVctandSUENxT0daaU92dzNHRTJsSG4wbll6RmhLd09HQlY4QnZyUmIwMWMtaWxWSHphOVE3ckxTcUxsV01UUkZRNVBHSjFjMWgtbTA4a3c3bklBVldYcENxWkFQR2RmbEEzMHBlbXZycDlkNGFGVmtrcEp2M2NBNHBaNWMxVHpQVHBtR3lOeDM4VkRLN1ZMOXZwQlRHRzFZSGo5YWNPX3d0UUlnVi1lZzFBMlFHalNad2psZTVOcmFWWkJJVXcwdkNEcHViN0lINGFDcnRwQ0dGRHJISlRRdWhKY2hhVXRreUY3QU0zMFRfOFROYWR0ZnhBVHhfMEVYVmRGcjVIMTMtQllBLQ?oc=5",
+    "t": "2026-12-27T15:05:20.000Z"
    },
    {
     "cat": "تقنية",
@@ -359,28 +330,20 @@
     "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxOYXEtSlYtU2dYQ2FwM19DWHloRGlnZVZEWV9lcFpyRkxCLXU3NU5LWFNHTHlYdjFwVXo5WTdYcEpuMmtRSjYwNW9QOUNzb2Y2bnJtUkFLdFluNkpKM011VGd1dk5IT1F0TWxLZmdxeFU1WkpJTlVjQXl5d09oemV5dGhDMk1ZSkh6QVV3ZmR1ZTBIX3lFdmMya01fZHV4RzVMZjJ4Q2hKdHFIQ3JyTmZBU1FMbHUxajVHX21mZnpEeThhN0pSUzdueE51Z2RBUmhsR3RMV3JvVC1UYmQ4ank3akEwczRfaU1QenlHNW9CZlJXUk1BWVFUNnlPOEVva0dndEs1RTlLQ1djUDRZaDhEX2YxRWN5S2t3dWdMckVsZng5MXBtMWk4YVpGQ01KNktJQ2lmYVVjcGIyeWQ5S09Ea0dyMWxRUFE1Z1piZjRpcU0wUU1LWE9aT3hUd0R4eG5vQ0NSQl9kY2ZTYnZRUzk5Zk52cmxnNGY5QkpuSVluZnJseFluOHVyY2RsNmVDNlFrckFlUnlzdV9fdXpzUWZHOEVCV0N4bjlIeHExb19JcTZzUk9GZ3U5TVVMRUFsMG5nV3BFbElwU0FzUW5KLS04YzJDYmhXRGxHdlZrNWsyTHloc0xGNlVlczAyNV81TEZuWjBvWmxmR01DRm55eXlGRUlLYU9YRjA?oc=5",
     "t": "2026-12-27T10:03:13.000Z",
     "sum": "دخل الملياردير الأمريكي إيلون ماسك في سجال جديد بشأن المنافسة العالمية في مجال الذكاء الاصطناعي، بعدما دافع عن قدرة شركته xAI على منافسة كبرى شركات التكنولوجيا. واستعاد ماسك خلافه السابق مع لاري بيج، الرئيس التنفيذي السابق لشركة Alphabet…"
-   },
-   {
-    "cat": "مصر الرقمية",
-    "title": "وزير الاتصالات: نستهدف زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030",
-    "source": "جريدة البورصة",
-    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1IRE03d0E1bS1KQ0N6VGlDN0FiMlI4TXRfc2JxZmZIeEdxUnVYU09ndklOMFlYYjlsV053Z0FQRjJ2Um00N0JjMXNKZ3lEQ0xweF82aFV3?oc=5",
-    "t": "2026-12-24T14:26:56.000Z",
-    "sum": "أكد المهندس رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات، أن الوزارة تستهدف رفع مساهمة قطاع الاتصالات وتكنولوجيا المعلومات في الناتج المحلي الإجمالي من نحو 6% حاليًا إلى 8% بحلول عام 2030 ، وزيادة الصادرات الرقمية من 7.4 مليار دولار إلى 12 مليار دولار…"
    }
   ]
  },
  "weather": {
-  "at": "2026-12-27T16:49:17.469Z",
+  "at": "2026-12-27T21:15:54.214Z",
   "cities": [
    {
     "name": "القاهرة",
     "lat": 30.0444,
     "lon": 31.2357,
-    "temp": 17,
-    "feels": 13,
-    "hum": 42,
-    "wind": 11,
+    "temp": 14,
+    "feels": 11,
+    "hum": 49,
+    "wind": 12,
     "code": 2,
     "max": 20,
     "min": 9,
@@ -394,9 +357,9 @@
      },
      {
       "d": "2026-12-28",
-      "code": 3,
+      "code": 2,
       "max": 19,
-      "min": 10,
+      "min": 9,
       "rain": 0
      },
      {
@@ -430,8 +393,8 @@
      {
       "d": "2027-01-02",
       "code": 3,
-      "max": 20,
-      "min": 8,
+      "max": 21,
+      "min": 7,
       "rain": 0
      }
     ]
@@ -440,11 +403,11 @@
     "name": "الإسكندرية",
     "lat": 31.2001,
     "lon": 29.9187,
-    "temp": 17,
-    "feels": 12,
-    "hum": 49,
-    "wind": 22,
-    "code": 2,
+    "temp": 15,
+    "feels": 11,
+    "hum": 74,
+    "wind": 29,
+    "code": 3,
     "max": 19,
     "min": 10,
     "days": [
@@ -458,7 +421,7 @@
      {
       "d": "2026-12-28",
       "code": 80,
-      "max": 16,
+      "max": 17,
       "min": 15,
       "rain": 75
      },
@@ -503,10 +466,10 @@
     "name": "المنصورة",
     "lat": 31.0409,
     "lon": 31.3785,
-    "temp": 15,
-    "feels": 12,
-    "hum": 48,
-    "wind": 11,
+    "temp": 13,
+    "feels": 9,
+    "hum": 54,
+    "wind": 17,
     "code": 2,
     "max": 20,
     "min": 7,
@@ -520,7 +483,7 @@
      },
      {
       "d": "2026-12-28",
-      "code": 2,
+      "code": 3,
       "max": 19,
       "min": 11,
       "rain": 3
@@ -556,8 +519,8 @@
      {
       "d": "2027-01-02",
       "code": 3,
-      "max": 20,
-      "min": 8,
+      "max": 21,
+      "min": 9,
       "rain": 0
      }
     ]
@@ -566,11 +529,11 @@
     "name": "أسيوط",
     "lat": 27.1783,
     "lon": 31.1859,
-    "temp": 16,
-    "feels": 15,
-    "hum": 52,
-    "wind": 3,
-    "code": 3,
+    "temp": 12,
+    "feels": 10,
+    "hum": 57,
+    "wind": 4,
+    "code": 0,
     "max": 20,
     "min": 9,
     "days": [
@@ -618,9 +581,9 @@
      },
      {
       "d": "2027-01-02",
-      "code": 0,
+      "code": 45,
       "max": 22,
-      "min": 5,
+      "min": 4,
       "rain": 0
      }
     ]
@@ -629,10 +592,10 @@
     "name": "أسوان",
     "lat": 24.0889,
     "lon": 32.8998,
-    "temp": 22,
-    "feels": 17,
-    "hum": 25,
-    "wind": 18,
+    "temp": 18,
+    "feels": 14,
+    "hum": 38,
+    "wind": 16,
     "code": 3,
     "max": 25,
     "min": 14,
@@ -654,7 +617,7 @@
      {
       "d": "2026-12-29",
       "code": 3,
-      "max": 21,
+      "max": 20,
       "min": 9,
       "rain": 0
      },
@@ -668,21 +631,21 @@
      {
       "d": "2026-12-31",
       "code": 3,
-      "max": 24,
-      "min": 11,
+      "max": 23,
+      "min": 12,
       "rain": 4
      },
      {
       "d": "2027-01-01",
-      "code": 3,
-      "max": 26,
-      "min": 14,
+      "code": 0,
+      "max": 25,
+      "min": 12,
       "rain": 2
      },
      {
       "d": "2027-01-02",
       "code": 0,
-      "max": 25,
+      "max": 26,
       "min": 12,
       "rain": 0
      }
@@ -692,11 +655,11 @@
     "name": "الغردقة",
     "lat": 27.2579,
     "lon": 33.8116,
-    "temp": 20,
-    "feels": 20,
-    "hum": 66,
-    "wind": 5,
-    "code": 3,
+    "temp": 18,
+    "feels": 14,
+    "hum": 46,
+    "wind": 19,
+    "code": 0,
     "max": 21,
     "min": 17,
     "days": [
@@ -755,11 +718,11 @@
     "name": "طنطا",
     "lat": 30.7865,
     "lon": 31.0004,
-    "temp": 15,
-    "feels": 12,
-    "hum": 49,
-    "wind": 11,
-    "code": 1,
+    "temp": 13,
+    "feels": 10,
+    "hum": 54,
+    "wind": 15,
+    "code": 2,
     "max": 20,
     "min": 7,
     "days": [
@@ -772,7 +735,7 @@
      },
      {
       "d": "2026-12-28",
-      "code": 3,
+      "code": 2,
       "max": 19,
       "min": 10,
       "rain": 0
@@ -808,8 +771,8 @@
      {
       "d": "2027-01-02",
       "code": 3,
-      "max": 19,
-      "min": 7,
+      "max": 21,
+      "min": 8,
       "rain": 0
      }
     ]
@@ -818,11 +781,11 @@
     "name": "الزقازيق",
     "lat": 30.5877,
     "lon": 31.502,
-    "temp": 15,
-    "feels": 12,
-    "hum": 57,
-    "wind": 10,
-    "code": 2,
+    "temp": 13,
+    "feels": 9,
+    "hum": 56,
+    "wind": 16,
+    "code": 1,
     "max": 20,
     "min": 7,
     "days": [
@@ -871,8 +834,8 @@
      {
       "d": "2027-01-02",
       "code": 3,
-      "max": 20,
-      "min": 7,
+      "max": 21,
+      "min": 8,
       "rain": 0
      }
     ]
@@ -881,11 +844,11 @@
     "name": "بورسعيد",
     "lat": 31.2653,
     "lon": 32.3019,
-    "temp": 16,
-    "feels": 13,
-    "hum": 56,
-    "wind": 14,
-    "code": 1,
+    "temp": 13,
+    "feels": 10,
+    "hum": 62,
+    "wind": 20,
+    "code": 2,
     "max": 19,
     "min": 11,
     "days": [
@@ -898,7 +861,7 @@
      },
      {
       "d": "2026-12-28",
-      "code": 3,
+      "code": 2,
       "max": 19,
       "min": 12,
       "rain": 18
@@ -935,7 +898,7 @@
       "d": "2027-01-02",
       "code": 3,
       "max": 18,
-      "min": 14,
+      "min": 13,
       "rain": 0
      }
     ]
@@ -944,9 +907,9 @@
     "name": "السويس",
     "lat": 29.9668,
     "lon": 32.5498,
-    "temp": 18,
-    "feels": 16,
-    "hum": 45,
+    "temp": 17,
+    "feels": 15,
+    "hum": 44,
     "wind": 10,
     "code": 0,
     "max": 21,
@@ -997,7 +960,7 @@
      {
       "d": "2027-01-02",
       "code": 3,
-      "max": 19,
+      "max": 20,
       "min": 7,
       "rain": 0
      }
@@ -1007,10 +970,10 @@
     "name": "المنيا",
     "lat": 28.0871,
     "lon": 30.7618,
-    "temp": 15,
-    "feels": 12,
-    "hum": 50,
-    "wind": 6,
+    "temp": 11,
+    "feels": 9,
+    "hum": 62,
+    "wind": 5,
     "code": 0,
     "max": 20,
     "min": 7,
@@ -1060,8 +1023,8 @@
      {
       "d": "2027-01-02",
       "code": 45,
-      "max": 20,
-      "min": 5,
+      "max": 21,
+      "min": 4,
       "rain": 0
      }
     ]
@@ -1070,11 +1033,11 @@
     "name": "سوهاج",
     "lat": 26.5591,
     "lon": 31.6957,
-    "temp": 16,
-    "feels": 14,
-    "hum": 47,
-    "wind": 3,
-    "code": 3,
+    "temp": 13,
+    "feels": 11,
+    "hum": 59,
+    "wind": 4,
+    "code": 0,
     "max": 21,
     "min": 8,
     "days": [
@@ -1133,11 +1096,11 @@
     "name": "الأقصر",
     "lat": 25.6872,
     "lon": 32.6396,
-    "temp": 18,
-    "feels": 16,
-    "hum": 43,
-    "wind": 5,
-    "code": 3,
+    "temp": 15,
+    "feels": 13,
+    "hum": 54,
+    "wind": 4,
+    "code": 1,
     "max": 22,
     "min": 12,
     "days": [
@@ -1152,7 +1115,7 @@
       "d": "2026-12-28",
       "code": 3,
       "max": 21,
-      "min": 11,
+      "min": 12,
       "rain": 0
      },
      {
@@ -1185,9 +1148,9 @@
      },
      {
       "d": "2027-01-02",
-      "code": 0,
-      "max": 24,
-      "min": 9,
+      "code": 1,
+      "max": 23,
+      "min": 10,
       "rain": 0
      }
     ]
@@ -1196,11 +1159,11 @@
     "name": "شرم الشيخ",
     "lat": 27.9158,
     "lon": 34.33,
-    "temp": 22,
-    "feels": 18,
-    "hum": 21,
-    "wind": 12,
-    "code": 3,
+    "temp": 19,
+    "feels": 16,
+    "hum": 26,
+    "wind": 9,
+    "code": 0,
     "max": 27,
     "min": 17,
     "days": [
@@ -1215,7 +1178,7 @@
       "d": "2026-12-28",
       "code": 0,
       "max": 22,
-      "min": 16,
+      "min": 15,
       "rain": 0
      },
      {
@@ -1242,7 +1205,7 @@
      {
       "d": "2027-01-01",
       "code": 0,
-      "max": 23,
+      "max": 22,
       "min": 15,
       "rain": 0
      },
@@ -1258,13 +1221,29 @@
   ]
  },
  "sums": {
-  "بين فرص الانتعاش وشبح الركود التضخمي.. كيف يرى رجال أعمال وم": {
-   "s": "يدخل الاقتصاد المصري عام 2027 أمام مسارين متباينين؛ أحدهما يقود إلى انتعاش اقتصادي مدفوع بتراجع أسعار الطاقة وتعافي مصادر النقد الأجنبي، والآخر يهدد بالوقوع في فخ الركود التضخمي إذا طال أمد الحرب وتجددت الضغوط على الأسعار والجنيه.",
-   "u": "https://asharqbusiness.com/economics/161717/%D9%83%D9%8A%D9%81-%D9%8A%D8%B1%D9%89-%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-2027/"
+  "أسعار الذهب في مصر بحلول تعاملات مساء اليوم الأحد 27 ديسمبر ": {
+   "s": "تراجعت أسعار الذهب في السوق المصرية بشكل طفيف بحلول تعاملات مساء اليوم الأحد 27 ديسمبر 2026، وهبط سعر جرام الذهب عيار 21 -الأكثر تداولاً- بنحو 5 جنيهات، مقارنةً بمستوياتها بتعاملات بداية التعاملات.",
+   "u": "https://egyptbanks.info/13665/article/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026"
+  },
+  "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 ي": {
+   "s": "استقر سعر الذهب اليوم في مصر بمستهل التعاملات المسائية، ليسجل جرام الذهب عيار 21 نحو 5630 جنيها، وسط استمرار الضغوط على المعدن الأصفر في الأسواق العالمية وكشفت شعبة الذهب و المعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، في تقريرها الأسبوعي…",
+   "u": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653"
+  },
+  "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بعد خسارة 1": {
+   "s": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار تراجع سعر الذهب اليوم في مصر، متأثرا بانخفاض الأونصة. وأوضحت الشعبة، في تقريرها الأسبوعي، أن الذهب في مصر تراجع للأسبوع الثاني على التوالي، بنسبة 3.1% لعيار 21…",
+   "u": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5630-%D8%AC%D9%86%D9%8A%D9%87%D8%A7/7670446"
+  },
+  "شعبة الذهب: الذهب فى مصر والعالم يواصل التراجع وعيار 21 يخسر": {
+   "s": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار الضغوط على أسواق الذهب في مصر والعالم خلال الأسبوع الماضي. وأوضحت الشعبة، في تقريرها الأسبوعي، أن أونصة الذهب العالمية انخفضت بنسبة 0.6% خلال الأسبوع الماضي…",
+   "u": "https://www.youm7.com/story/2026/12/27/%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7670062"
   },
   "نقابة الموسيقيين تمنع أصالة وجنات من الغناء فى مصر.. فيديو": {
    "s": "وحرصت مؤخرا المطربة السورية أصالة نصرى على توضيح حقيقة الجدل المثار حول تصريحات قديمة لها، والتي فسرت على أنها تحمل إساءة للفنان الكبير محمد منير، مؤكدة أن ما قالته منذ أكثر من 13 عامًا لم يكن يحمل أي إساءة للكينج…",
    "u": "https://www.youm7.com/story/2026/12/26/%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D9%8A%D9%86-%D8%AA%D9%85%D9%86%D8%B9-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%88%D8%AC%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7669691"
+  },
+  "مصر.. وزارة العمل تطلق منظومة إلكترونية لرصد احتياجات المنشآ": {
+   "s": "أعلن وزير العمل المصري حسن رداد عن إطلاق \"منظومة معلومات سوق العمل\" إلكترونيًا لرصد احتياجات المنشآت من العمالة والمهارات وبناء قاعدة بيانات دقيقة تربط مخرجات التعليم بمتطلبات سوق العمل.",
+   "u": "https://www.mubasher.info/news/21595150/%D9%85%D8%B5%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%B1%D8%B5%D8%AF-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9"
   },
   "وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عم": {
    "s": "تتحرك وزارة العمل وفق خطة متكاملة لتنظيم أنماط العمل المستحدثة التي فرضتها التحولات التكنولوجية المتسارعة، وفي مقدمتها العمل عن بعد والعمل عبر المنصات الرقمية. ويستهدف المسار الثاني بناء قاعدة بيانات رسمية عبر قيد العاملين في المنصات الرقمية ضمن سجل رقمي موحد…",
@@ -1278,127 +1257,65 @@
    "s": "قررت الهيئة القومية للتأمين الاجتماعي رفع الحدين الأدنى والأقصى لأجر الاشتراك التأميني اعتبارًا من 1 يناير 2027؛ وذلك تنفيذًا لأحكام قانون وأوضح جمال عوض، رئيس مجلس إدارة الهيئة، أن الحد الأدنى لأجر الاشتراك التأميني سيرتفع من 2700 جنيهٍ إلى 3200 جنيهٍ…",
    "u": "https://alborsaanews.com/2026/12/22/2015399"
   },
-  "مصر: مشروع قانون لتنظيم التمويل الاستهلاكي وإعادة هيكلة ديون": {
-   "s": "أحال مجلس النواب المصري مشروع قانون لتعديل بعض أحكام قانون تنظيم نشاط التمويل الاستهلاكي، إلى لجنة مشتركة من لجنتي الشؤون الاقتصادية والشؤون الدستورية والتشريعية، لدراسة مقترحات تستهدف تنظيم تطبيقات “الشراء الآن والدفع لاحقاً”.",
-   "u": "https://arabic.cnn.com/middle-east/article/2026/12/21/egypt-draft-law-to-regulate-consumer-finance"
-  },
-  "الوظائف بمصر حتى 2030.. 45 مهنة تتجه للانكماش و66 تنمو أسرع.": {
-   "s": "لم تعد خريطة العمل في مصر ثابتة خلال السنوات المقبلة؛ فبينما ينتظر أن تتسع فرص التشغيل في مهن بعينها، تتجه مهن أخرى إلى فقدان جزء من وظائفها، وتكشف توقعات منصة \"آفاق المهن والتوظيف\"",
-   "u": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A8%D9%85%D8%B5%D8%B1-%D8%AD%D8%AA%D9%89-2030-45-%D9%85%D9%87%D9%86%D8%A9-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%83%D9%85%D8%A7%D8%B4-%D9%8866-%D8%AA%D9%86%D9%85%D9%88/7669379"
-  },
-  "وزير الاتصالات: نستهدف زيادة الصادرات الرقمية إلى 12 مليار د": {
-   "s": "أكد المهندس رأفت هندي، وزير الاتصالات وتكنولوجيا المعلومات، أن الوزارة تستهدف رفع مساهمة قطاع الاتصالات وتكنولوجيا المعلومات في الناتج المحلي الإجمالي من نحو 6% حاليًا إلى 8% بحلول عام 2030 ، وزيادة الصادرات الرقمية من 7.4 مليار دولار إلى 12 مليار دولار…",
-   "u": "https://alborsaanews.com/2026/12/24/2016018"
-  },
-  "صدمة للزمالك.. حكم قضائي لصالح الأهلي في ملف \"نادي القرن\"": {
-   "s": "كشف الأهلي المصري، عن حكم قضائي لصالحه في ملف \"نادي القرن\"، الأمر الذي يعد صدمة لغريمه الزمالك. وقال الأهلي في بيان رسمي : \"قضت الدائرة الخامسة بالمحكمة الإدارية العليا برفض الطعن رقم 22716/72 المرفوع من رئيس نادي الزمالك بصفته…",
-   "u": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D8%AF%D9%85%D8%A9-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83--%D8%AD%D9%83%D9%85-%D9%82%D8%B6%D8%A7%D9%8A%D9%94%D9%8A-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D9%84%D9%81-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%B1%D9%86/blta55b6368cf7f7e65"
-  },
-  "31 هدفا و16 انتصارا.. ماذا قدم الزمالك قبل مواجهة بيراميدز ف": {
-   "s": "يخوض الزمالك اختبارا قويا عندما يحل ضيفا على بيراميدز في الثامنة مساء اليوم الأحد، على استاد الدفاع الجوي، ضمن منافسات الجولة الثالثة عشرة من مسابقة الدوري المصري الممتاز",
-   "u": "https://www.youm7.com/story/2026/12/27/31-%D9%87%D8%AF%D9%81%D8%A7-%D9%8816-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2/7668994"
-  },
-  "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأحد": {
-   "s": "استقر سعر الدولار الأمريكي مقابل الجنيه المصرى، اليوم الأحد 27 ديسمبر 2026، فى البنك المصرى الخليجى عند 53.83 جنيه للشراء، و53.93 جنيه للبيع. وثبت سعر الدولار في البنك التجارى الدولى عند 53.83 جنيه للشراء، و53.93 جنيه للبيع، وفى البنك المركزى المصرى 53.",
-   "u": "https://www.youm7.com/story/2026/12/27/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF/7670747"
-  },
-  "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 ي": {
-   "s": "استقر سعر الذهب اليوم في مصر بمستهل التعاملات المسائية، ليسجل جرام الذهب عيار 21 نحو 5630 جنيها، وسط استمرار الضغوط على المعدن الأصفر في الأسواق العالمية وكشفت شعبة الذهب و المعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، في تقريرها الأسبوعي…",
-   "u": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653"
-  },
-  "أسعار الذهب في مصر بحلول تعاملات مساء اليوم الأحد 27 ديسمبر ": {
-   "s": "تراجعت أسعار الذهب في السوق المصرية بشكل طفيف بحلول تعاملات مساء اليوم الأحد 27 ديسمبر 2026، وهبط سعر جرام الذهب عيار 21 -الأكثر تداولاً- بنحو 5 جنيهات، مقارنةً بمستوياتها بتعاملات بداية التعاملات.",
-   "u": "https://egyptbanks.info/13665/article/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026"
-  },
-  "الدوري المصري.. الشرقية إنبي 0-0 البنك الأهلي.. التشكيل": {
-   "s": "زوار يلا كورة الكرام، تابعوا البث المباشر لمباراة الشرقية إنبي والبنك الأهلي، في الجولة 13 من الدوري المصري الممتاز للموسم الحالي 2026-2027. وتنطلق مباراة الشرقية إنبي والبنك الأهلي، في تمام الساعة الخامسة مساءً بتوقيت القاهرة، وذلك على أرضية ستاد السلام.",
-   "u": "https://www.yallakora.com/egyptian-league/3031/news/579800/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-0-0-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84"
-  },
-  "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بعد خسارة 1": {
-   "s": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار تراجع سعر الذهب اليوم في مصر، متأثرا بانخفاض الأونصة. وأوضحت الشعبة، في تقريرها الأسبوعي، أن الذهب في مصر تراجع للأسبوع الثاني على التوالي، بنسبة 3.1% لعيار 21…",
-   "u": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5630-%D8%AC%D9%86%D9%8A%D9%87%D8%A7/7670446"
-  },
-  "محافظ القاهرة يفتتح ملحق مدرسة الشهيد محمد أسامة عبدالحليم ل": {
-   "s": "افتتح الدكتور إبراهيم صابر محافظ القاهرة، المبنى الملحق بمدرسة الشهيد محمد أسامة عبدالحليم الثانوية التجارية بنات بحي السلام أول، والمخصص لتأهيل وتدريب الشباب لسوق العمل..",
-   "u": "https://www.youm7.com/story/2026/12/27/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D9%84%D8%AD%D9%82-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%85-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84/7670454"
-  },
-  "شعبة الذهب: الذهب فى مصر والعالم يواصل التراجع وعيار 21 يخسر": {
-   "s": "كشفت شعبة الذهب والمعادن الثمينة باتحاد الصناعات المصرية، برئاسة إيهاب واصف، عن استمرار الضغوط على أسواق الذهب في مصر والعالم خلال الأسبوع الماضي. وأوضحت الشعبة، في تقريرها الأسبوعي، أن أونصة الذهب العالمية انخفضت بنسبة 0.6% خلال الأسبوع الماضي…",
-   "u": "https://www.youm7.com/story/2026/12/27/%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7670062"
-  },
-  "مصر.. وزارة العمل تطلق منظومة إلكترونية لرصد احتياجات المنشآ": {
-   "s": "أعلن وزير العمل المصري حسن رداد عن إطلاق \"منظومة معلومات سوق العمل\" إلكترونيًا لرصد احتياجات المنشآت من العمالة والمهارات وبناء قاعدة بيانات دقيقة تربط مخرجات التعليم بمتطلبات سوق العمل.",
-   "u": "https://www.mubasher.info/news/21595150/%D9%85%D8%B5%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%B1%D8%B5%D8%AF-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9"
+  "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميد": {
+   "s": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا» تابع صانع المحتوى السياسي والصحافي المصري جرجس فكري الأنباء المتداولة عن مناقشة مجلس النواب قريباً لمشروع قانون تقدمت به برلمانية لتدشين نقابة لصُناع المحتوى ستكون الأولى من نوعها في مصر…",
+   "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355368-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D9%8A%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%B6%D8%A8%D8%B7-%D9%81%D9%88%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7"
   },
   "من عيد الميلاد إلى 6 أكتوبر.. تعرف على الإجازات الرسمية في م": {
    "s": "مع اقتراب انطلاق عام 2027، تتجه أنظار ملايين المواطنين في مصر إلى خريطة الإجازات الرسمية، بحثا عن مواعيد الأعياد والمناسبات .. المزيد .. وتحظى الإجازات الرسمية باهتمام واسع من العاملين بالجهاز الإداري للدولة والقطاع الخاص، وكذلك الطلاب وأولياء الأمور…",
    "u": "https://www.elbalad.news/7233630"
   },
-  "عرّاب الذكاء الاصطناعي: البشرية أمام مفترق طرق خطير": {
-   "s": "وجه العالم جيفري هينتون، الحائز على جائزة نوبل والمعروف بـ عرّاب الذكاء الاصطناعي ، تحذيرا شديد اللهجة إلى العالم، داعيا إلى السيطرة على الذكاء الاصطناعي، وإلا فإن البشرية قد تسير نحو مستقبل قاتم للغاية .",
-   "u": "https://www.skynewsarabia.com/technology/1913942-%D8%B9%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D9%81%D8%AA%D8%B1%D9%82-%D8%B7%D8%B1%D9%82-%D8%AE%D8%B7%D9%8A%D8%B1"
-  },
-  "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميد": {
-   "s": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا» تابع صانع المحتوى السياسي والصحافي المصري جرجس فكري الأنباء المتداولة عن مناقشة مجلس النواب قريباً لمشروع قانون تقدمت به برلمانية لتدشين نقابة لصُناع المحتوى ستكون الأولى من نوعها في مصر…",
-   "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355368-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D9%8A%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%B6%D8%A8%D8%B7-%D9%81%D9%88%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7"
+  "الوظائف بمصر حتى 2030.. 45 مهنة تتجه للانكماش و66 تنمو أسرع.": {
+   "s": "لم تعد خريطة العمل في مصر ثابتة خلال السنوات المقبلة؛ فبينما ينتظر أن تتسع فرص التشغيل في مهن بعينها، تتجه مهن أخرى إلى فقدان جزء من وظائفها، وتكشف توقعات منصة \"آفاق المهن والتوظيف\"",
+   "u": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A8%D9%85%D8%B5%D8%B1-%D8%AD%D8%AA%D9%89-2030-45-%D9%85%D9%87%D9%86%D8%A9-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%83%D9%85%D8%A7%D8%B4-%D9%8866-%D8%AA%D9%86%D9%85%D9%88/7669379"
   },
   "هواتف تتمدد وأجهزة بلا شاشات.. مفاجآت تقنية تنتظرنا في 2027": {
    "s": "يأتي عام 2027 حاملا في طياته الكثير من الوعود لمنتجات تقنية جديدة وفريدة، بدءا من أجهزة ذكية بدون شاشات، وأول جهاز لشركة أوبن إيه آي، إلى هاتف جديد من آبل بمناسبة مرور 20 عاما على طرح أول آيفون.",
    "u": "https://www.aljazeera.net/tech/2026/12/27/%D9%85%D9%86-%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA"
   },
-  "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم ب": {
-   "s": "تثير أداة بانغرام لكشف النصوص المولدة بالذكاء الاصطناعي جدلا حول دقتها وحدودها، وسط مخاوف من اتهام كتّاب ومؤلفين بشريين خطأ، وما قد يترتب على ذلك من مساس بسمعتهم وحقوقهم.",
-   "u": "https://www.aljazeera.net/tech/2026/12/27/%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%87%D9%84-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC"
-  },
   "إيلون ماسك يتحدى شركات الذكاء الاصطناعى: أنشأت OpenAI كهواية": {
    "s": "دخل الملياردير الأمريكي إيلون ماسك في سجال جديد بشأن المنافسة العالمية في مجال الذكاء الاصطناعي، بعدما دافع عن قدرة شركته xAI على منافسة كبرى شركات التكنولوجيا. واستعاد ماسك خلافه السابق مع لاري بيج، الرئيس التنفيذي السابق لشركة Alphabet…",
    "u": "https://www.youm7.com/story/2026/12/27/%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%89-%D8%A3%D9%86%D8%B4%D8%A3%D8%AA-OpenAI-%D9%83%D9%87%D9%88%D8%A7%D9%8A%D8%A9-%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9/7670028"
+  },
+  "محافظ الإسكندرية: ندرس إطلاق اسم الكينج على إحدى محطات المتر": {
+   "s": "كشف المهندس أيمن عطية، محافظ الإسكندرية، عن دراسة إطلاق اسم الفنان الراحل محمد منير، الشهير بـ الكينج ، على إحدى محطات مترو الإسكندرية الجديد أو أحد شوارع المحافظة جاء ذلك خلال تقديم المهندس أيمن عطية، محافظ الإسكندرية…",
+   "u": "https://www.youm7.com/story/2026/12/27/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%86%D8%AF%D8%B1%D8%B3-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC-%D8%B9%D9%84%D9%89-%D8%A5%D8%AD%D8%AF%D9%89-%D9%85%D8%AD%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D9%88/7670880"
   }
  },
  "sumStat": {
-  "todo": 25,
-  "decoded": 25,
-  "fetched": 16,
-  "ok": 16,
+  "todo": 15,
+  "decoded": 7,
+  "fetched": 1,
+  "ok": 1,
   "fail": {
-   "status 403": 9
+   "status 429": 2,
+   "skipped": 6,
+   "status 403": 6
   },
   "ai": "off (no key)"
  },
  "sumsV": 2,
  "gurl": {
-  "سعر الدولار في مصر يواصل التراجع": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9",
-  "بين فرص الانتعاش وشبح الركود التضخمي.. كيف يرى رجال أعمال وم": "https://asharqbusiness.com/economics/161717/%D9%83%D9%8A%D9%81-%D9%8A%D8%B1%D9%89-%D8%B1%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%AD%D9%84%D9%84%D9%88%D9%86-%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A-2027/",
-  "لا تنظروا للسماء.. موعد أطول كسوف كلي للشمس تشهده مصر و8 دول": "https://www.almasryalyoum.com/news/details/4449432",
+  "تراجع سعر الذهب في مصر والفجوة السعرية تسجل 2.05%": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/27/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%81%D8%AC%D9%88%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-205",
+  "أسعار الذهب في مصر بحلول تعاملات مساء اليوم الأحد 27 ديسمبر ": "https://egyptbanks.info/13665/article/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
+  "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 ي": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653",
+  "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بعد خسارة 1": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5630-%D8%AC%D9%86%D9%8A%D9%87%D8%A7/7670446",
+  "شعبة الذهب: الذهب فى مصر والعالم يواصل التراجع وعيار 21 يخسر": "https://www.youm7.com/story/2026/12/27/%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7670062",
   "نقابة الموسيقيين تمنع أصالة وجنات من الغناء فى مصر.. فيديو": "https://www.youm7.com/story/2026/12/26/%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D9%88%D8%B3%D9%8A%D9%82%D9%8A%D9%8A%D9%86-%D8%AA%D9%85%D9%86%D8%B9-%D8%A3%D8%B5%D8%A7%D9%84%D8%A9-%D9%88%D8%AC%D9%86%D8%A7%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%BA%D9%86%D8%A7%D8%A1-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%81%D9%8A%D8%AF%D9%8A%D9%88/7669691",
+  "مصر.. وزارة العمل تطلق منظومة إلكترونية لرصد احتياجات المنشآ": "https://www.mubasher.info/news/21595150/%D9%85%D8%B5%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%B1%D8%B5%D8%AF-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9",
   "وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عم": "https://www.youm7.com/story/2026/12/23/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%AD%D8%AF%D8%AF-5-%D9%85%D8%B3%D8%A7%D8%B1%D8%A7%D8%AA-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%AF%D9%85%D8%AC/7663591",
   "تفاصيل رفع الحد الأدنى للمعاش إلى 2080 جنيها اعتبارا من يناي": "https://www.youm7.com/story/2026/12/23/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D9%84%D9%85%D8%B9%D8%A7%D8%B4-%D8%A5%D9%84%D9%89-2080-%D8%AC%D9%86%D9%8A%D9%87%D8%A7-%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D8%A7-%D9%85%D9%86/7665980",
   "مصر ترفع الحدين الأدنى والأقصى لأجر الاشتراك التأميني مطلع 2": "https://alborsaanews.com/2026/12/22/2015399",
-  "مصر: مشروع قانون لتنظيم التمويل الاستهلاكي وإعادة هيكلة ديون": "https://arabic.cnn.com/middle-east/article/2026/12/21/egypt-draft-law-to-regulate-consumer-finance",
-  "الوظائف بمصر حتى 2030.. 45 مهنة تتجه للانكماش و66 تنمو أسرع.": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A8%D9%85%D8%B5%D8%B1-%D8%AD%D8%AA%D9%89-2030-45-%D9%85%D9%87%D9%86%D8%A9-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%83%D9%85%D8%A7%D8%B4-%D9%8866-%D8%AA%D9%86%D9%85%D9%88/7669379",
-  "جدول الإجازات الرسمية 2027 في مصر.. المواعيد الكاملة للأعياد": "https://www.almasryalyoum.com/news/details/4448986",
-  "رابط التقديم على وظائف وزارة العمل 2026.. خطوات التسجيل والا": "https://www.almasryalyoum.com/news/details/4447434",
-  "مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزياد": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/24/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A7%D8%AF%D9%86%D9%89-%D9%84%D9%84%D8%A7%D8%AC%D9%88%D8%B1",
-  "وزير الاتصالات: نستهدف زيادة الصادرات الرقمية إلى 12 مليار د": "https://alborsaanews.com/2026/12/24/2016018",
-  "صدمة للزمالك.. حكم قضائي لصالح الأهلي في ملف \"نادي القرن\"": "https://www.kooora.com/%D9%83%D8%B1%D8%A9-%D9%82%D8%AF%D9%85/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%B5%D8%AF%D9%85%D8%A9-%D9%84%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83--%D8%AD%D9%83%D9%85-%D9%82%D8%B6%D8%A7%D9%8A%D9%94%D9%8A-%D9%84%D8%B5%D8%A7%D9%84%D8%AD-%D8%A7%D9%84%D8%A7%D9%94%D9%87%D9%84%D9%8A-%D9%81%D9%8A-%D9%85%D9%84%D9%81-%D9%86%D8%A7%D8%AF%D9%8A-%D8%A7%D9%84%D9%82%D8%B1%D9%86/blta55b6368cf7f7e65",
-  "تراجع سعر الذهب في مصر والفجوة السعرية تسجل 2.05%": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/27/%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%81%D8%AC%D9%88%D8%A9-%D8%A7%D9%84%D8%B3%D8%B9%D8%B1%D9%8A%D8%A9-%D8%AA%D8%B3%D8%AC%D9%84-205",
-  "31 هدفا و16 انتصارا.. ماذا قدم الزمالك قبل مواجهة بيراميدز ف": "https://www.youm7.com/story/2026/12/27/31-%D9%87%D8%AF%D9%81%D8%A7-%D9%8816-%D8%A7%D9%86%D8%AA%D8%B5%D8%A7%D8%B1%D8%A7-%D9%85%D8%A7%D8%B0%D8%A7-%D9%82%D8%AF%D9%85-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%82%D8%A8%D9%84-%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A8%D9%8A%D8%B1%D8%A7%D9%85%D9%8A%D8%AF%D8%B2/7668994",
-  "تعرف على سعر الدولار مقابل الجنيه فى البنوك اليوم الأحد": "https://www.youm7.com/story/2026/12/27/%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%82%D8%A7%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D9%81%D9%89-%D8%A7%D9%84%D8%A8%D9%86%D9%88%D9%83-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF/7670747",
-  "أسعار الذهب في مصر بحلول تعاملات مساء اليوم الأحد 27 ديسمبر ": "https://egyptbanks.info/13665/article/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D8%AD%D9%84%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D9%85%D8%B3%D8%A7%D8%A1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026",
-  "سعر الذهب اليوم في مصر بمستهل التعاملات المسائية.. عيار 21 ي": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A8%D9%85%D8%B3%D8%AA%D9%87%D9%84-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B3%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%8A%D8%A7%D8%B1-21/7670653",
-  "الدوري المصري.. الشرقية إنبي 0-0 البنك الأهلي.. التشكيل": "https://www.yallakora.com/egyptian-league/3031/news/579800/%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%8A-0-0-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D8%A7%D9%84%D8%AA%D8%B4%D9%83%D9%8A%D9%84",
-  "سعر الذهب اليوم في مصر.. عيار 21 يسجل 5630 جنيها بعد خسارة 1": "https://www.youm7.com/story/2026/12/27/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5630-%D8%AC%D9%86%D9%8A%D9%87%D8%A7/7670446",
-  "محافظ القاهرة يفتتح ملحق مدرسة الشهيد محمد أسامة عبدالحليم ل": "https://www.youm7.com/story/2026/12/27/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9-%D9%8A%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D9%84%D8%AD%D9%82-%D9%85%D8%AF%D8%B1%D8%B3%D8%A9-%D8%A7%D9%84%D8%B4%D9%87%D9%8A%D8%AF-%D9%85%D8%AD%D9%85%D8%AF-%D8%A3%D8%B3%D8%A7%D9%85%D8%A9-%D8%B9%D8%A8%D8%AF%D8%A7%D9%84%D8%AD%D9%84%D9%8A%D9%85-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84/7670454",
-  "أسعار الذهب اليوم في مصر الأحد 27 ديسمبر 2026..عيار 21 عند 5": "https://www.alkhaleej.ae/2026-12-27/%D8%A7%D9%82%D8%AA%D8%B5%D8%A7%D8%AF/%D8%A3%D8%B3%D9%88%D8%A7%D9%82-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%A3%D8%AD%D8%AF-27-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-2026%D8%B9%D9%8A%D8%A7%D8%B1-21-%D8%B9%D9%86%D8%AF-5640-%D8%AC%D9%86%D9%8A%D9%87%D8%A7",
-  "شعبة الذهب: الذهب فى مصر والعالم يواصل التراجع وعيار 21 يخسر": "https://www.youm7.com/story/2026/12/27/%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%89-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D9%8A%D9%88%D8%A7%D8%B5%D9%84-%D8%A7%D9%84%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-%D9%88%D8%B9%D9%8A%D8%A7%D8%B1-21/7670062",
-  "مصر.. وزارة العمل تطلق منظومة إلكترونية لرصد احتياجات المنشآ": "https://www.mubasher.info/news/21595150/%D9%85%D8%B5%D8%B1-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%AA%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D8%B1%D8%B5%D8%AF-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D9%85%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9",
   "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميد": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355368-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D9%8A%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%B6%D8%A8%D8%B7-%D9%81%D9%88%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7",
   "من عيد الميلاد إلى 6 أكتوبر.. تعرف على الإجازات الرسمية في م": "https://www.elbalad.news/7233630",
+  "الوظائف بمصر حتى 2030.. 45 مهنة تتجه للانكماش و66 تنمو أسرع.": "https://www.youm7.com/story/2026/12/26/%D8%A7%D9%84%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D8%A8%D9%85%D8%B5%D8%B1-%D8%AD%D8%AA%D9%89-2030-45-%D9%85%D9%87%D9%86%D8%A9-%D8%AA%D8%AA%D8%AC%D9%87-%D9%84%D9%84%D8%A7%D9%86%D9%83%D9%85%D8%A7%D8%B4-%D9%8866-%D8%AA%D9%86%D9%85%D9%88/7669379",
+  "جدول الإجازات الرسمية 2027 في مصر.. المواعيد الكاملة للأعياد": "https://www.almasryalyoum.com/news/details/4448986",
   "زيادة مرتبات يناير 2027 وموعد وصول الحد الأدنى للأجور لـ 15 ": "https://www.almasryalyoum.com/news/details/4448005",
+  "رابط التقديم على وظائف وزارة العمل 2026.. خطوات التسجيل والا": "https://www.almasryalyoum.com/news/details/4447434",
+  "مصر تعلن موعد زيادة الحد الأدنى للأجور.. تفاصيل تطبيق الزياد": "https://www.alarabiya.net/aswaq/egypt-economy/2026/12/24/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B9%D9%84%D9%86-%D9%85%D9%88%D8%B9%D8%AF-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A7%D8%AF%D9%86%D9%89-%D9%84%D9%84%D8%A7%D8%AC%D9%88%D8%B1",
   "حاسوبك الذي يعمل بنظام ويندوز 11 يستخدم برامج طورتها تقنيات ": "https://www.alarabiya.net/technology/applications/2026/12/27/%D8%AD%D8%A7%D8%B3%D9%88%D8%A8%D9%83-%D8%A7%D9%84%D8%B0%D9%8A-%D9%8A%D8%B9%D9%85%D9%84-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%D9%88%D9%8A%D9%86%D8%AF%D9%88%D8%B2-11-%D9%8A%D8%B3%D8%AA%D8%AE%D8%AF%D9%85-%D8%A8%D8%B1%D8%A7%D9%85%D8%AC-%D8%B7%D9%88%D8%B1%D8%AA%D9%87%D8%A7-%D8%AA%D9%82%D9%86%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-  "عرّاب الذكاء الاصطناعي: البشرية أمام مفترق طرق خطير": "https://www.skynewsarabia.com/technology/1913942-%D8%B9%D8%B1%D8%A7%D8%A8-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A7%D9%84%D8%A8%D8%B4%D8%B1%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D9%85%D9%81%D8%AA%D8%B1%D9%82-%D8%B7%D8%B1%D9%82-%D8%AE%D8%B7%D9%8A%D8%B1",
-  "في عصر الذكاء الاصطناعي.. هل يحتاج الكُتّاب إلى إثبات أنهم ب": "https://www.aljazeera.net/tech/2026/12/27/%D9%81%D9%8A-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%87%D9%84-%D9%8A%D8%AD%D8%AA%D8%A7%D8%AC",
   "هواتف تتمدد وأجهزة بلا شاشات.. مفاجآت تقنية تنتظرنا في 2027": "https://www.aljazeera.net/tech/2026/12/27/%D9%85%D9%86-%D8%A2%D9%8A%D9%81%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%81%D8%A7%D9%84%D9%8A-%D8%A5%D9%84%D9%89-%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA",
-  "إيلون ماسك يتحدى شركات الذكاء الاصطناعى: أنشأت OpenAI كهواية": "https://www.youm7.com/story/2026/12/27/%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%89-%D8%A3%D9%86%D8%B4%D8%A3%D8%AA-OpenAI-%D9%83%D9%87%D9%88%D8%A7%D9%8A%D8%A9-%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9/7670028"
+  "إيلون ماسك يتحدى شركات الذكاء الاصطناعى: أنشأت OpenAI كهواية": "https://www.youm7.com/story/2026/12/27/%D8%A5%D9%8A%D9%84%D9%88%D9%86-%D9%85%D8%A7%D8%B3%D9%83-%D9%8A%D8%AA%D8%AD%D8%AF%D9%89-%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%89-%D8%A3%D9%86%D8%B4%D8%A3%D8%AA-OpenAI-%D9%83%D9%87%D9%88%D8%A7%D9%8A%D8%A9-%D8%AC%D8%A7%D9%86%D8%A8%D9%8A%D8%A9/7670028",
+  "محافظ الإسكندرية: ندرس إطلاق اسم الكينج على إحدى محطات المتر": "https://www.youm7.com/story/2026/12/27/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%86%D8%AF%D8%B1%D8%B3-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D8%B3%D9%85-%D8%A7%D9%84%D9%83%D9%8A%D9%86%D8%AC-%D8%B9%D9%84%D9%89-%D8%A5%D8%AD%D8%AF%D9%89-%D9%85%D8%AD%D8%B7%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%AA%D8%B1%D9%88/7670880"
  }
 }
