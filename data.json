@@ -1,5 +1,5 @@
 {
- "at": "2027-01-02T01:27:07.946Z",
+ "at": "2027-01-02T08:17:30.600Z",
  "usd": {
   "rate": 53.34
  },
@@ -37,14 +37,9 @@
  "change": {
   "k21": -2,
   "usd": -0.02,
-  "since": "2027-01-01T03:33:35.711Z"
+  "since": "2027-01-01T12:15:09.292Z"
  },
  "history": [
-  {
-   "t": "2026-12-31T01:50:54.949Z",
-   "k21": 5458,
-   "usd": 53.45
-  },
   {
    "t": "2026-12-31T08:59:51.855Z",
    "k21": 5499,
@@ -79,6 +74,11 @@
    "t": "2027-01-02T01:27:07.946Z",
    "k21": 5519,
    "usd": 53.34
+  },
+  {
+   "t": "2027-01-02T08:17:30.600Z",
+   "k21": 5519,
+   "usd": 53.34
   }
  ],
  "fuel": {
@@ -92,19 +92,57 @@
  },
  "news": [
   {
+   "cat": "أسعار",
+   "title": "الأقباط متحدون - سعر الذهب اليوم السبت 2 يناير 2027 في مصر.. عيار 21 يسجل 5620 جنيهًا",
+   "source": "Copts United",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UcndId1BsUUxqWDdRSXlEd25rSGlkX2RENTkzUzQtaHZfb3JGV3dOd0FDQjNIaHJJMUFFOE50dUtibHVJWHdXTklZQzlKYW1pM2YxU0JxalE0VVFHZkM1ZTltV1llX1U?oc=5",
+   "t": "2027-01-02T08:15:40.000Z",
+   "sum": "الأقباط متحدون |سعر الذهب اليوم السبت 2 يناير 2027 في مصر.. عيار 21 يسجل 5620 جنيهًا"
+  },
+  {
+   "cat": "رياضة",
+   "title": "موعد مباراة الأهلي المقبلة أمام الجونة في الدوري المصري",
+   "source": "jadwallive.com",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tVGZZc2R3c1NwY0ZWaVJ0Qk5CeWNpR050Ynd0aF9sQ2hJOE9SOU1XRElNRklmZXFMRzhPWDE4bHY5Y25NcXRWdw?oc=5",
+   "t": "2027-01-02T07:28:59.000Z",
+   "sum": "الأهلي يحل ضيفا على الجونة الثلاثاء 5 يناير الساعة 5 مساء في الجولة 14 من الدوري، ثم يسافر إلى المغرب لمواجهة الرجاء. يحل الأهلي ضيفا على الجونة يوم ويدخل الأهلي اللقاء وهو في المركز الثاني برصيد 30 نقطة من 13 مباراة…"
+  },
+  {
    "cat": "اقتصاد",
-   "title": "أقل سعر الدولار في البنوك الآن",
-   "source": "صدى البلد",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9zMG1GSWZxNDFqeEhOaVdnRUdRX0gwTU83QVRJdXNzVDI3b2ZQS0MtSFA2eUdSMk5mVl9zNlNGS0hGUF93c2ZB?oc=5",
-   "t": "2027-01-01T23:00:00.000Z",
-   "sum": "وجاء آخر تحديث لـ أقل سعر دولار 53.2 جنيها للشراء و 53.3 جنيها للبيع في بنك الإسكندرية. وصل متوسط سعر الدولار في البنك المركزي المصري 53.25 جنيها للشراء و 53.35 جنيها للبيع."
+   "title": "سعر الدولار في مصر اليوم السبت 2/1/2027",
+   "source": "جريدة البورصة",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IcTk5TjY3a0ZiT2tkRE1xZWg3c0xGbWREOTREeW1sWXFRSDVBWW9WVlEwX0U0cVY4OHlmNGYtSGNkQW8yM1BpWEVPRDh2S1p5M1l4TTl3?oc=5",
+   "t": "2027-01-02T07:28:30.000Z",
+   "sum": "سجل سعر الدولار في مصر اليوم السبت 2/1/2027، استقرارًا في ظل توقف تعاملات البنوك العاملة في السوق المحلية، بفعل العطلة الأسبوعية. سُجل أعلى سعر لبيع العملة الأمريكية اليوم السبت، عند 53.95 جنيه في بنك فيصل، تلاه 53.93 جنيه في بنك البركة، وبنك التنمية الصناعية…"
   },
   {
    "cat": "أسعار",
-   "title": "رسميًا بعد الانخفاض بالبنوك.. سعر الدولار مقابل الجنيه المصري اليوم السبت 2 يناير 2027",
+   "title": "سعر الدولار اليوم السبت 2-1-2027 في مصر خلال عطلة البنوك",
+   "source": "صدى البلد",
+   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE15d1lCTjZMVEQ1MXdDdmtGUkh2SllHM3pZakVXNlBtdUxBOHZwcmJyRjR2V3BRT2cyTzItenBJTlpoejItVXJ3?oc=5",
+   "t": "2027-01-02T07:00:00.000Z",
+   "sum": "استقر سعر الدولار اليوم اليوم السبت 2 يناير 2027 مقابل الجنيه المصري، بالتزامن مع العطلة الأسبوعية للبنوك. على أن يُستأنف عملها غدًا الأحد حافظت العملة الأمريكية على مستواها لدى البنك المركزي عند 53.25 جنيه للشراء، و53.38 جنيه للبيع."
+  },
+  {
+   "cat": "اقتصاد",
+   "title": "سعر الدولار أمام الجنيه المصري اليوم السبت",
+   "source": "مباشر",
+   "url": "https://news.google.com/rss/articles/CBMi-gJBVV95cUxQR1FpQjZ6LXU0X082MmkzZ0dvd194N0RsLWNaZkxCaHNoTEZMcmlyQWxQSDZ0THpiRWQxNmhHeWdDT0J2TWtSZjVNVjZrWlAzSVdjMjI2T3hzdHFrVjNrYTBQTEs5S2JWbVZZRDhpU1EzWndSTXlDTDQxdDczTy1zQ3VKd0MzTHp4YnJycHBrUGFKVTR3STdYU1U3LVlUX2tJRnN4UEp5SWJrT1NXR1MwT1ViX0RlWnlrUDd2WlVrck9rZmQ4aHFpU3hmRUNsQllkVnJuUGM4UFEzdk95b3pLUWZBVjFsdVJ0Sm1tTUprd1BnQmVkRHF6OGd5S1Z0akZCNzJNWTBhU2N5ZHBhWmRsMVBkYWhOd212dG1IM01qQWlkZ2dYQ2NscjYyeVBlWjItaVVqUzVvMnl2TmlPaU5sdEZQWjJPZWdabnpPMmNMajc0QWJvRk5EVGJfM2VvYnBPUHg1QktDallCOEFONFdCYkF6RlJ3TVhFVGc?oc=5",
+   "t": "2027-01-02T04:54:20.000Z"
+  },
+  {
+   "cat": "أسعار",
+   "title": "النشرة الصباحية من «المصري اليوم».. سعر الذهب والدولار وحالة الطقس السبت.. ووزير النقل يكشف أسباب تكرار حوادث القطارات في العياط",
    "source": "المصري اليوم",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfVVVfUmxGbmhLUGNXbnlSVC1DYWIzbVFSMDNlN29hRVNTc1VydVpkME4xMWlwSTdmMUdaT0NteUM0VG1xY05kODVsa0h6TVdCYjhpXzQzUXRoYW16RFRr?oc=5",
-   "t": "2027-01-01T22:05:00.000Z"
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9hVk5KSmpfd1oxQjc1aHljTmZndlQ4UXlSQ0pwTnNxM1VXYlZWdndkZ3Q2amk1TEJjTjk2Um1maHA1MHdWbkZ2OHBReFhzeDF5Z2paVVJSY2Q2VXc1U1FZ?oc=5",
+   "t": "2027-01-02T04:46:00.000Z"
+  },
+  {
+   "cat": "اقتصاد",
+   "title": "فيديو| خبير: «المركزي المصري» قادر على التعامل مع أزمة الدولار ما لم تتدخل الحكومة",
+   "source": "www.alghad.tv",
+   "url": "https://news.google.com/rss/articles/CBMivAVBVV95cUxPX2NLTF9LYVp0bTN6bVBWMzZrTjdKTjF2QWpLQVFCMU9ZUjFpbk1hNWhmQzRTMkh0NjMtcW5ycjlFVjdHY1NSRWI5anE4LTdNU1lJN1NoY3pQTHYxOHVSNWF2cmhZMk9lWU45QjBOMEVEMnVVQXNZb2RMZko3YVBKazN4SmZOMGhidUM1WlNKb3F3VEh6eHZNa0hKOGpZUnpMM3hoN3JHdDZIa3N0X19lV3RiT3NWSkgyX25seFNUZHROWE42dWFCOG9aaEIzaVZzTXBUZTBKM0s3bmdDR3c2UG9sWGl2d3ZCNnpCQkxDNkN2OXk4UjNkSTZ4NXY3Nl9JSEZQQkxfclNob24xTm5keGtESW85R2V1aks3bEhKN1l6MDhNcFRjZ2pMOTl3VVZOU0xxbEFiRWM4eTNxdllMV3NjN2hVdmlWVTFIUENRN3B4X1oyTG4yb3dmb2FUZGNVdEt3aEw5bkYzV3I5WFJyZ1lkR3RjNTRrOWtDMzdaNlQ2ZW9rbkxlMTB3VnNkOEtRUDRzVmcyTjRFVjFOZ2h5a1JRdmUyRGlaaVdMZTEzNWdqMm5Md1NMNTZIRXJyN3czNmNNeE1kYlpoYXY1bTlJWWFVRE45YTcySFRzbE5pZHpUb3o0NHUtYkZRczlIclNVTy1hTEVGd1dnTzVaX1d0dXhEYVd3Zi04MXhrc2pQa09MUjhXZHVuenowWUlXd0E3MGR2eHlIOHBSNzdHV1cxN2ZZcG9SZ3hVblVLZW9SaU8wZUhYMERVakFxRmZ4em53Y2FyNDBZcXZfUEwwMXdKYXExTEo3ZElsRVJLbjJqeUNJU045VG1jck1Iek1xSERIeDR4eWw1bEFTZ2xUVjd2RG5INE05c2xyc3RrREdNLTR3YXVIWTdiS0hPLS0tMFNMRjl6STFLZFpQWnp2?oc=5",
+   "t": "2027-01-02T03:41:55.000Z"
   },
   {
    "cat": "رياضة",
@@ -123,51 +161,11 @@
    "sum": "وسجل زيزو هدفين في الدقيقتين 45+2 من ركلة جزاء و55، وأضاف هادي رياض الثالث (87). وعاد الاهلي الى سكة الانتصارات بعد تعادله مع سيراميكا كليوباترا 2-2 في المرحلة الماضية…"
   },
   {
-   "cat": "رياضة",
-   "title": "مطاردة بيراميدز.. موعد مباراة الأهلي والجونة في الدوري الممتاز",
-   "source": "صدى البلد",
-   "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBEV3NocEVMVm1sZXJITHlvcy1DWXpnX2FuNDZsbTdSYUpuYVZmLXU3SmZWSHVrUTRDLWtGSDVReVpweDhiaFpr?oc=5",
-   "t": "2027-01-01T18:11:00.000Z",
-   "sum": "يستعد الفريق الأول لكرة القدم بالنادي الأهلي للعودة إلى منافسات الدوري المصري الممتاز، عندما يواجه نظيره الجونة... ومن المقرر أن تقام مباراة الأهلي والجونة يوم الثلاثاء الموافق 5 يناير 2027، على استاد خالد بشارة…"
-  },
-  {
-   "cat": "اقتصاد",
-   "title": "في 6 بنوك.. تعرف على آخر تحديث لـ سعر الدولار اليوم الجمعة 1 يناير 2027 مقابل الجنيه",
-   "source": "المصري اليوم",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE94ZS1GMk93YWJrYmxBZEFkQVBBd0lwcXlnZ3p2Wk8yV0RfeXVyeU9qQTFWQWNwUEZlY25YVmlxSTRmRVZTLUdXb2hhRVh0NThqTEhReFFCZmQzNWhuZGpz?oc=5",
-   "t": "2027-01-01T17:06:00.000Z"
-  },
-  {
-   "cat": "أسعار",
-   "title": "جولد بيليون: الذهب في مصر ينهي 2026 على تراجع 4% بضغط من الدولار والفائدة",
-   "source": "Masrawy",
-   "url": "https://news.google.com/rss/articles/CBMitgRBVV95cUxNeGdRQ0h6Q1ZFSWdjNVl3VV9zYl8xdGY3ZTVDWE1SMVRnNW4zMnFUdzlnMm40Q1NOWEFfWDRscGdxWEozNE5CekVxWWJsNFN3MlI4Q3NtYTZ2Mk1jczNwT2VSbjlwbk5IckN0VXZtYU96UWhzd0V4OE1PcjJYbEtXc1dkM29nRVhQNFVXZXl0YW9wSzZTMUdQOUE5TldsVTBpS2prVFNEOWZkQUJOZzVfMElhUVQ3YlRSM1NlVkRId3oxV3FHLTJXZTFGNXBEaFVXanBRN0JrTE1pcHgtOWRSMmxoWHBUWXFIS1AwQmVXMnBfSTl6a1hMZk8yOG8xd1RLcjhuZ0Q1NHlBaGRwZ1NXZHdZQ1owcUE0MjRKYXc2ZHJwbWtTeWhiaVcxTER4b1lOb1ZNZGpkR0c3NzNPdWhaWmxLYTFsTnB3M1Y1YmJsMzd6akREeTlOdExZU3RxWG5fY0RuVVdZVUxXQzA5bWdFVkFXbGR0UkVEQUNKU3Z2OTdqNjZ0RWZxdWJLeGVUbmtPR1gzZnRNb1FLNm02WGxWQWFXck9mYTIzSk83Y1RrZVVSb0dBYk9GLWFBbDVKNUlCTEhjNGhWUzg3UDdteDJXNmNKelF3SWlabHZPTS1jZTdJOWsyb29Ka2FMTFRHc3drYTF6Y2xPbjc1TDNpZ1dRblROa09PalZiTDhkNUJpQkZxYXd1OVVWblJfRTJjOHJqeXlsTHFGeUVEM1BBUzdQcTNMQjhoZ9IBuwRBVV95cUxOWEFwTXR0MVZtT014dlVGUmZhRVhjZ1l6aWZKSmx0UGwzcWU4TkNVYlFUYkZUbVFxZXVWVE1yNF9ORE4zc3BoTVRHbUFWSlRTaTZEUW16RTNFSl9nOGFZNWxrTzdMcFNDTDVkb0hxMk0xR21ycmFoM2JhMWRZcEtSUmQ5czZTSzJRUHBXMEdGT1FhSmN0Q2k2T250Q1cyYVktQkdWS1dWZml6VXhKTHBTeGd0U2FqczV5aXllOC05djF0em5yWTYwcVVoRjZ1Rk1wVEMzdElYTXFVSTc4WXVlblFWN1RtZjVSejNyT2Ryd2p1UXN6YnpNSm9rd0RGN1gzdkFaMFhSQlRVbU1iNUZEeVRaNHo3VEpuZDZ3bUxWdFdxSTRzTHRwWk14V0J4MDJMSDV0Wnh5Q2d6aEx2WHN4NWFKdTR1WmQydUJnZXI5cTU3eWNQU2FzOG9KLXFBa1BrZ1ZJbkQtVjZIVVhwMklCcEt1VUxGajNiTTZSV2FYM3RZM2daeFNmVVQxVU01QmtwOTFSVkNLSVFKMU9CMDh0dEdQbWVaMVVQME1TTmN5MEtIcjBFeXRvMUg5OXdjNGZfNUFEdERDN0h4MnZhUjRyOXlPbmJSMXB5bGVSTVFuQjdtSE1VdjFKc01JVWdMNDhLWk1tdEp3ZW5EMUx3X0tkcmUtcjdUNWMxUC1pNEI4TWc5bWxHbF9XQzJVVURNdU52bmFnV19OSzk1dHV5RDg5ZXk4R1RHenBoNkJR?oc=5",
-   "t": "2027-01-01T14:51:24.000Z",
-   "sum": "أنهى الذهب في مصر تداولات عام 2026 على انخفاض، بعد عام شهد تقلبات سعرية حادة نتيجة تغير عوامل التسعير، وفي مقدمتها حركة أونصة الذهب عالميا وسعر صرف الدولار، إلى جانب تطورات العرض والطلب في السوق المحلية…"
-  },
-  {
-   "cat": "أسعار",
-   "title": "أسعار الذهب في مصر اليوم.. عيار 21 يسجل 5600 جنيه",
-   "source": "الطاقة - أول منصة عربية متخصصة في أخبار الطاقة",
-   "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxOSUZ0alFkeEtfUFJJUmVSU09pRGo1aXJaNmVKVmdtUy1palNBZ2ZGa3RMQnpuY3lkRkhDQzhRMUg5dzRuVG9uQ1FVUjVHSk81MVJwSVJkZUM2OEVmbXEtdmtmYy0tQUowMm1NNGlkclBrSUJaOXpSZGVkM052cm9BM2MwRXpNaUFDVVU4TlE1UmljU2dubXBvRGhyR1d5bno2WFdHMHprN1diSExWeTYySW4xUzJTUmEtRjBRN25DNmhidDgxNjVyQW80WVVBZjZ3LWsxZmlkTFFpZkRmT1dfeFVYTFJFaG1tSTdyOFJnaGVTUjZQdzMxblZ5RkdLUUtsTklYc1Q4TnhBY3M4ekE1cWRpamNtZng4SmlUdnpRUmNfSGhFdEtlcG85ME1CdnJkT0F2aHBFV1FZbWl3YmFqcWtyYWhGZVg2c2loeg?oc=5",
-   "t": "2027-01-01T10:03:01.000Z",
-   "sum": "استقرت أسعار الذهب في مصر خلال مستهل تعاملات اليوم الجمعة 1 يناير/كانون الثاني 2027، مع ترقب تطورات الأوضاع محليًا وعالميًا. وسجل سعر غرام الذهب عيار 21، الأكثر تداولًا في السوق المصرية، نحو 5600 جنيه…"
-  },
-  {
-   "cat": "اقتصاد",
-   "title": "إجراءات «حماية» مصرفية تُربك المغتربين المصريين",
-   "source": "الشرق الأوسط",
-   "url": "https://news.google.com/rss/articles/CBMixARBVV95cUxQR0NUejg4dWxDN1Fiank5QV9QdzRDV2VLT3pNZHF5YnZZSFNvZ3diUnBiT2VUeS16T3Nwcy10V183c0hoZjVkU2xxSElMVllCc0ZGZVNqeEZtTDh5eVczNGI3YkEtNlloUTlRVFNUd1pqb25RRlVndGJkaWE3Wk55Tm4wYzZuM1ktc2NLclg1eUlPUjdGTkpPSXVmU3c1VUY4ekMwRjktWUNhbHo3dUE0clFsQ1ZWeWQ4RjRzek01TXhzU0c4ajlydlQ4aUR4UFB1ODlTUXdNdzlyR1RVa0ZzVUVsOENWSzZJeDduUVNWOFEtLXF1eERaOTYwUTJyTE9yR08tQzdzbmMwQmt5bHk5WGVOM2JWeEJlcjhGV2JvYmdRTi1sSk1pRVhpMWZPRmhscklLOEY5cmQ5MW9wQ0lkWVI1Unpyaml6MEtKZFNFc3NxRmxWN2EyZWdGeXBrcDBxaHlacW9MM1huZnV2aG9fNk9faWt6UU9TSXFtY1lEcVBnUXN1UjNfT3dNWm9Ybkl1dGxYaHJ4NlpEWndsRDlzdjJGenZGRTlQTVN6WE96cHR1QzloX29zSFcxSjMtellxUnFpcDU0N2FKeloxM0huYlBTZ3g0OTZxamc3ZGZaOUJTSXlqYWVPRzN2QjhLN21mcWR5RUNWaUlXUnFTdGRZeFBXNkhzeGdBZ01sY2E0ZC1KQ3h3OUlDNE8wWWdPTGZDR1BLcndmUDBaaW55RWotZEUxQnd4MDVtNXI3U0tJUVQzalQ2?oc=5",
-   "t": "2027-01-01T09:41:58.000Z",
-   "sum": "أثارت إجراءات احترازية «حمائية» لبنوك مصرية ربكة لدى مغتربين، وشكاوى من عدم التمكن من إجراء تحويلات لعائلاتهم. تلك الخطوة يراها خبراء تحدثوا لـ«الشرق الأوسط» حماية ضرورية ستفعلها كل البنوك في ظل الهجمات السيبرانية المتصاعدة بالعالم…"
-  },
-  {
    "cat": "أهم الأخبار",
-   "title": "تليفزيون اليوم السابع يستعرض إدانة مصر للاعتداءات الإسرائيلية على درعا والقنيطرة بسوريا.. فيديو",
-   "source": "اليوم السابع",
-   "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPbXZwV0pEaHp5WFp5RWp6WjZYSHl2UktOSUpvRGJoQm11TVlQbGVYTlFXUXRlWUZmd29fLTU2ZjRyQ2xXbnphRllzMzF0cUZXMHVmN1U4VjZrUnIxZE5pY01WTUZOcFJyS25YMEdLaTdnMzdoQnNOVDFYU1ZnbThTazJEaW1MNk1rNENFY0NWZEdxUi1aNmtsR3lScGdhLUk1eHhEZm1pYVlGUUVJaGt0S29ZcG16VGNHb2lwLVNYajhDZmFFcTFIYy1Cdm9TdG43dXlUVExvNnJVWDdYOXRDRHdxOGVERERoOE1aVlFWSndXOVE2NmhjbERXR3k1NHpnUm11VXA2Yi1zTFZPVF9BRmRBUnpWWEY1cmFoRk5tX0pMRlIwWUlYRGljNVVPc2R1dXhWUTVLcTZaVl9sOWJRcVBya2gwRjUwS1pxZTUxaFJnY1pjU0pQSUJySUVwRXMzX3QxVGhnSmx0SFlsSk9rdF9hTi1nRllLUzVtNUQ0ZFIzRlo5cDNCN3oyc0dFbmxudW5TRUFxVExIZGJHb2tvbEpxNG1BTElkTUtOU3hJNFE0Ql9IeDVZc0VmWHBLczVjaXpCdjM1OUxCclR0aVhnX1hRX2NoRHh0Z2VxdklRQktyRlQwZzJNUExRcDZLR2Q2UkZQa250WVlZNTl4cnV5bEdFMy1meXl3ZXk0WVplNGQtX0dkMUt1R25RNDJJWERScUhoVGZIMWg0TVF0cDgzUFdXcHdZQ1Y2RXRSUm9oVENLSXl1MjVJMGdQbTTSAccEQVVfeXFMTXhWdTkyRGRtM0RPcDhnajlxbFZMSmxhNGdsbV84NnJycG5BNFRhQ29PV1NneWdXRVBFanAtcHJ2XzhHTWZQcEJLRXNjVmFsbW1TbjAtUGpqRWZ1YnZCTWlQTjRnTFo5Z3F3QVppOVFrZ3AwM1BSdldndFRlT1ozU0laOWdXZXA2WWlMQlJBSjFfdWtNdFlsV1JRUHJkV3lLUXllRnlOT0tnNmxYbmRUUTJpS3Bvd2dUeXdKLTZneTBOcXN4M1JPVnM2NlVTaTFMVDBFMW96aTJraERCa2JWQkYzdVU2Rmtoc3p3M2dyaG9KQ1ZRVnhOWndQV29hLVBaYUN4S3RIVkkzWVVwWkdOcHBaYnA5YkpzRG4yd0dBd1F5YUV4WlB0WUlOa3RicjNRZDd0dmFvZkhhNmttVmo2UzVkZmt1YmZYSUhNREFLOXNKYmdNY3N4QVEyTmo2Z1p3RFRpdUpVcFN1QmNkeXppZWxfRnZiV3lOeWpyQ1NiOUhTdHNaZWVoTUxJRERXQkFIanNUdHRyM3VYT1BLNWpYQzkxVlhYazk2N3ZhOExaSVIwcVEwUXNVZ29Sd0hmenhKWDZfR0MtREJIeFVLWWFrN3ZDTzZUN05yQnpteG1zN2psc1FNbEVZam14QnM0NEhndVhmN2R1NFBwUi14NWdfUkVCMHk2Sms2bUNMVkp5VWVMemFxRE8waUlhd0pnRGRXWHNYTTZWQmlXcDdoSUlXSjFLS1Jnb2ZDNGxqV1k0dWZhNnNfaFRzNA?oc=5",
-   "t": "2027-01-01T02:01:50.000Z",
-   "sum": "استعرض تليفزيون اليوم السابع في تغطية شاملة إدانة جمهورية مصر العربية الشديدة للاعتداءات الإسرائيلية التي استهدفت عدداً من المناطق في ريفي درعا والقنيطرة بالجمهورية العربية السورية الشقيقة…"
+   "title": "بعد تأهل الأهلي.. 4 مواجهات نارية في ربع نهائي كأس مصر",
+   "source": "المصري اليوم",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbTBab2c0dEh6aHRrVWpFbXZiT2ZpSGQ5Y2tlYkpEVERveW5QMGlVd3ZmaFBxSkw5ZVBVaTBiTDVEUDhuMmpkQXpPVVU1LThDQnZhU0pFaFhtam90MEhn?oc=5",
+   "t": "2027-01-01T18:14:00.000Z"
   },
   {
    "cat": "أهم الأخبار",
@@ -178,13 +176,6 @@
    "sum": "في تجربة جديدة من نوعها، جلس الأطفال على مقعد المحاور بكل ثقة وتلقائية مع الوزراء وكبار المسؤولين، في سلسلة اللقاءات الحصرية الأطفال يسألون.. المسؤولون يجيبون ومن جانبها، أكدت الدكتورة سحر السنباطي، رئيسة المجلس القومي للطفولة والأمومة…"
   },
   {
-   "cat": "أهم الأخبار",
-   "title": "ضلمة في عز الظهر.. موعد أطول كسوف كلي للشمس تشهده مصر و8 دول عربية (لا تنظروا للسماء)",
-   "source": "المصري اليوم",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oMmptUTh4b2xCUDItYTlFSW9QZGNLalhxekg2aTBjX1l6X21ic2ctMTBZSE1nUkRRYkRiMlZrSEJqd0dsaFVJNjVZb2I4WWM2MVJWNTJ3NGJHOHhNQXNB?oc=5",
-   "t": "2026-12-31T22:41:00.000Z"
-  },
-  {
    "cat": "محافظات",
    "title": "محافظ الإسكندرية لوالد فقيدي محطة صرف سموحة: «متعيطش يا حاج.. ابنك مات بطل»",
    "source": "المصري اليوم",
@@ -192,12 +183,11 @@
    "t": "2026-12-31T20:02:00.000Z"
   },
   {
-   "cat": "محافظات",
-   "title": "محافظ الإسكندرية يعلن حزمة دعم لأسرتي ضحيتي حادث محطة سموحة القبلية - صور",
-   "source": "Masrawy",
-   "url": "https://news.google.com/rss/articles/CBMi5wRBVV95cUxPZGNGd1M5ci00a3pucEpSUkItQ3FPeWRlUHR4T1ljZGNxWDZXQlcxbzFxVmpOelh4eW9yRWJ1X3lkaS10VEtZZ0R3WWs1Z3RiMVVhSEtmS0poVkZmS3RKVF92cVIyTlZHR2g3UlplRlhvcGtGVF8xY1VLcWl5YzV2WWRlMm1kM3VxOU1KQVB5QUZ0VzBRbVg4SG9uSTdsX0I1VndESkdyNURJNFZxdWF2bVBNSFJqUGczVldyaTlBSlEwVzRDQUNnbEoxYlotVEY2U05HQlhscGpSQ0k4RW9oYlVZcnQ5YWcxM3lZVFVSVGpyN1R6VUFoTFRwUUdfRnNnLXcwbkU1dUdHd1hZV2ZNaXFVekxETkdUZkt3NExhbXBEY3dOWDM1cmlnN21DVFkxU0JMV2dST0hSVld1a2pCNHVyTWRiOHlEN2RmejJpZ3o1dW9PSVl6ZncwUDZIeUtoblhGYk5VaE5SRFV3aTZpMDJqYWdGU2RQMnFnTDliS3VBeVlDT0dEblNDVkFxM3FsaUpXU1RwNHNDUXV0RmJVQk1EYmgyNVV2SEwzZUg3THJUb0RGOTl2N2JXSW9HSWVfckYxenRHeXdlamRnYlJaaFNUV1FpN2pySmR2VVRicUZDV240OUgtbnFvWHl5OEhfMi1KMTZnYktuVFFTWFBXMUVTZUlrbUFPekt5TFcwUzZ5bWdFT3RaOGVfcjVCcld2MWx1WDVrNU9YTUlpd05pRkRaY3B1TS0tMmVyM0tkeUQ0VlN6T1N2SFV3MTNHY25vRGdENGJ2c21VQVMtX1VVX25XcTNvU2PSAewEQVVfeXFMT3d6R3JTMUszY25CN0FkS2tGM2MwQ3ZTRDM1blhfcVVtV2VERmI3SDdZR1IybUNEeDFlS2tEQ3U4NUhfS0ZVUFR1VUszZDNGNzRNRnNjUlpBYkZ6eHBydEhwZ05LZVh2YWFMTmdBY3ZLUkpMZnlSZVNibTFTcTl6N2JSSFJXRmgwUm5SWk53MDNEcV9pSHVvc3Z6TGt2U19lM3ZYbExJQmh6bzlBbnFCSXNWbkZVSjBQRjgzTHFvNE9MeVZIY2lmQmJZSWtwSFNVT3hwc0RhYk9yeWxDRnpvQWFzVDVma3lsV1lheWdDdWJsWUo1ZjJmbFktNjZ3ZVVHQ1FTNmgzX1Rpd09VZnhJb2luVDkwbG50eVdoVGtjb19xQ1Y0blMwMi1tQU1PSjdpdGJkNXhHQ2hTQ3lRNGw3MzB5WThYdVZjdWQ4OGNXNDZRcXRvWFYtdzNZZzg0bDR5WWVmaXIzMWRadjlnYXZWVEQzU25QbzVyQmZGQUNSZDhaNjRqN01MRWpxTWhXVVRUbUxfeURhNEk1WGdkUzYtOWtZTE9CRTJHSVpyR3JROURPTmUzQ0FEQzAyV0p3d3hyNExETnlsQ3Vqd3hHMUEwTkNzanNNU1Q1VS1acTZnSG1kcFVfMk1xMEhSQmhaOTgtNDFJR2xRMFZUbkMxSmttbm1Gcnkyc3dsNjFPck5WN0hVekVHbUIwTmctV01PclN2czFzZ3FJbWNmaVlSRlFPTzNQUnlCUGZJUFNNZDlacFd3Nk1KczhzT213WjU4Y2xCSnhOZVBkM014b1B1Z05meG1hajMtTkVreGlKZzI?oc=5",
-   "t": "2026-12-31T16:44:13.000Z",
-   "sum": "استقبل المهندس أيمن عطية، محافظ الإسكندرية، اليوم الخميس، أسرتي الفقيدين محمد أبو بكر عباس، فني تشغيل، وسعد السيد فؤاد، عامل تشغيل بشركة الصرف الصحي بالإسكندرية، اللذين توفيا إثر الحادث الذي شهدته محطة سموحة القبلية للصرف الصحي أثناء تأدية مهام عملهما."
+   "cat": "أهم الأخبار",
+   "title": "سعر الذهب اليوم الخميس 31-12-2026 في مصر بعد التراجع",
+   "source": "بوابة الأهرام",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sMXYzUWRHUHNwbV9tNk9lLWVkeEo5YzVSYURXNGVuaGU4ZU9rdXZIQm5OWk1lYzFaM0RoajFrUWdPamhRY3UyZUdTVG85NDdobmNzMnV3?oc=5",
+   "t": "2026-12-31T18:25:00.000Z"
   },
   {
    "cat": "أهم الأخبار",
@@ -205,11 +195,18 @@
    "source": "اليوم السابع",
    "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxOTGpINk9IZVAxanA4Z08yQzB2NnhpTVFvUVdpeDd6Z29IdHduQi1xUTk0RkZhSktJSXpZTXBoZDZRT0VoZGRVZEFpekNtY2FESk9yVEhvcXF0LWR0bXFlQnQ0SHVXbVNOMk04MEd1VXBhZi00cVlXN3JwMWVGcXctWTV2bEtzQ05sdFp3MXVleDFxTnNXbmN4d1dOdnZocEQzZklmc0VqUXFlTmVnM0NNcHh3eXdiV1p2N1BhUExIRkJlaFB5RG1kbHhPaUxjWTBzQW5hN240QUFQdkhQWkdqdkpiQ1dab0xNemNSS1Zqbzd6djUteVhkMTRmSURxc0xkLXEwRDRneEI1czZWNkx2czlIa0hBdnF2aDZ5TWFxM2UxQzFYd2FlQk0yWmpUZTlISGxRVVhnZnIyOGJnRlFUUHo4X3lWVjJDM3Jucmx1SzRUazJjR3dXX2ZSTjRnV042WVcwUGxPOElnYU0zNHd0czFJVVQwVG9XUlFrUmdRcXlZOXlPQnpJTTJOOXJNYnl5eWtrLVZRb0FUdF92OHBTU0VNaXQyNnVXLS00Q0MzV3RHQ3c2SWZGcUQ0LWszNjU0cS03YlV3X2N1QdIBxANBVV95cUxQWG9vOWZVRlZCb3VEbzVrX1pkdVh1bzVSQmROdTBlTHY1LXVFaUdubWhacGJNZVoyMmlYSWZXc1hkNmlsWG9UUXVRUGNNM3pLVlczLTFsLUl2REhCMnNzX2hnZEIxcFUwRnh0VmNDS0dhcS12UlpTREl5T002TWZCUXY1YnJHVk5FWGxpbmNBRVZjOGZncjZGNS1teWdOS0MwN1F2NXNVUTB6a05NZ3l4UmZGNTVXWnNQa3dBWUVtRWFSRlJMU0VpMm9JaWdtdGdKa09iS0tJbFh6MHg5OURIT1RoOElaSF9nYVdSVGljM2pvZTVQWFdrd2I5YWlGdHFoUm5hMldhTWNBSzJoSmR4ZlltRi0zb1VvTVBlRjNkbUlOYm4yYl9ab3dOUTZ5YUFqZEFzZVBLNW8xa0xCdkc1dEJWd0E1a2tWSl9NM0dGd3BJcDFqU2RESXlUVFpiUm9ROFFtY0M2TDR2czg4c2I4aDVaQ2FOVmY1V2h3aTFOaVBIN2hDMjlVakc0TkpObjJFMHFCbmdRQWlIMk5fRTZTS0dYR2xNWEF6Uy1HeFc4bXZBdkd4dG1LUzJNbHppVEdZRW9TUQ?oc=5",
    "t": "2026-12-31T14:41:00.000Z"
+  },
+  {
+   "cat": "أهم الأخبار",
+   "title": "بث مباشر مباراة الزمالك والشرقية إنبى بكأس مصر",
+   "source": "اليوم السابع",
+   "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOWHZxRzAzbmNwRkNpdkNsRUV2SGpvS2N0M0E3ZDJsVzRCbnJFLTU4TVFIbW9FMUxBaUJxa3pqeUZqek9vTFZBYkM1eHFEQ1pWUzlINmRsSGJtSkU5endacVJVMDRHamFMZFIyNkQ5OXI5aUZMRXZ1V01sOXo4RUlidUJZeVJRMzk5T1FJM1QxMVA3a0F4WWFhcGkxMXc2M1ZqYm5WYUFobGxZa1R0OHg4RDRSVC1MOEZodGI2U0U3YkI3azVvcnRwX0RFbEF2Z0RaQ3dtcE1EbzViRndTLWFMT2ppbnVzc2JMbFFnalYyYS1oZ0FOVTJFNi1na0xMWVBHTDFPbVUtNFJJbnI5WjVINzhSXzg1UkNaZ2ljbDU5NTZSSnE5ZGFPNVJSOVlyUkFpS0Q2dGtUeHNzSG1pNm1XNVVDU084eEJzTHB3VFd5NFlZRlktQURGakhVZm12Tmg1N3VNQkwwWDFVRW9IZ29RUWFoZmU4dGNJd3BqcWFzQ0RyMVFSdE9FOWtLZDM1clFNWUdnUHFhdzU4V3Zn0gGXA0FVX3lxTE1zNE5nU0JBVVZaR2VzM2xRVTFIYllDN1otTk93U3R4RVJEcmtkSS1PTHVQRVBJME1YZjZfMGg1SlRFbkhXdXhoaTlSR2wwMVFLM25nZF9UOFQ1eklUMHJmZlB3Q1E5UXZIb0twdEpIbEZhQWM5aGMxRWJJRkF3RGRoS2EyZlVuZzluQndWM0I3XzBzZHVDaTFHSUhxMXZGNVE2V2JCZTBHM2VqT1VmUDQ3Wmk1ZGIwYjk3bU1GNnVmX1cxc3NjTmI3NUhMVVhia1dSd3FkUDd3MmJGcjNSZGo5ei1lNXBuQ3pSMG9FNF9LYVpkanhwQi1XaDExcVczSW9QRkFmZ2FTcTVKTkQ1Z1pRN2RlNnd3NEpVVkJVcEZBNjQyZXdUdU1Za1JjTXVPbXhrTnNicUN6ZF9KZWlNcEJ3N2xnb1RfS0steTlIVjdMOWFjdzJVSmVpVzVyRXJjNF8wTkhBRUVPWmJYcUlVMmRvNnI2QjNaSXFZUkd3bF9KclZlQlV2WnpfWlByQmxwQzlNM0xKZEVr?oc=5",
+   "t": "2026-12-31T13:00:00.000Z"
   }
  ],
- "fxAt": "2027-01-02T01:27:07.946Z",
- "goldAt": "2027-01-02T01:27:07.946Z",
- "newsAt": "2027-01-02T01:27:07.946Z",
+ "fxAt": "2027-01-02T08:17:30.600Z",
+ "goldAt": "2027-01-02T08:17:30.600Z",
+ "newsAt": "2027-01-02T08:17:30.600Z",
  "goldPremium": 1.028,
  "goldPremiumNote": "معايرة على سعر الصاغة يوم 17 ديسمبر 2026 (عيار 21 نحو 5810 جنيه)",
  "sections": {
@@ -221,6 +218,13 @@
     "url": "https://news.google.com/rss/articles/CBMiiAVBVV95cUxNQ1g4d2M3aHdzY1FPTXh5cVdkOVJCd2Y5eXl3OVhKN2FyOEFoQUhacENTRHVBUkd1dGNGU0JUS3lGZzZBNjVsQ2VtMEY4ZmVybE1SVWx6OHo5YWowUDhsY0pibmlnX0I1YTdBQ3NDdXczYThvSVNzNUdldWFVZVhXZkthRDcxVG82U2ZkODZhR3dVWGwyUmhfX2lJU0tvQWRlMTdZMkNWejdLZzYzczJUWnBCRlVjNmYtN1FzSHhEbnc5SGF1YlQ5bkR2X2pvcjhKTnRNQmMtSERfMXR1ZVBDcV93M25YU2owRDNNUjV0cGo1V2pOWGZvVWFjc2ROZFl2YldpZkxqV0JibElySVdpYUhLMVBzNzF3dEpIalZvTHhna2FhQTd3ckh6dnFJQ0d0Qlc3Z1h5Q2RvcnpVRkc5X01zWHlNMUg5aDF1amYxQ1JRZ0ZSREJEY3lCT2NJaFhCNGhtZmtORHZqaVRvRmdyMUlVeERBVkZHRUZEaVdZejBYeWpERVhQUHBCWElNR3ZuXzZHWUVDcGxDaTFsb1IxMVJpRmtvSW5DMmR5dUZPQVF0RC1tdGJFOU5LYy1LV1VjMGVpeGlVal9LQXd1WE5VTWFmU0M5ck9WcENwdHhpUmtiUnBtUWJWa2trY2ZxUnVTVzJJUFFlNUhYaFJBNHI0bjlOaFF4R1NLWDBNYk9kaWEzSk11RmJaWFQtUUI2XzAyTWRxX01kemF4dlBJd3F0UXFRTDRHSkVkN1g1WTRJZXF6MllsZS1MT1JmRzdmRnQzX2JLNDVZWWNsblVTNVBtNTM5UXBTdWJTYWlaYkJWNzRtTmV1ZkpmYllJRnJPT0g1dFJTQ25SNy0?oc=5",
     "t": "2027-01-01T09:52:38.000Z",
     "sum": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا» تابع صانع المحتوى السياسي والصحافي المصري جرجس فكري الأنباء المتداولة عن مناقشة مجلس النواب قريباً لمشروع قانون تقدمت به برلمانية لتدشين نقابة لصُناع المحتوى ستكون الأولى من نوعها في مصر…"
+   },
+   {
+    "cat": "التأمينات",
+    "title": "من زيادة المعاشات ووثيقة المعلمين لانتخابات المهندسين.. حصاد النقابات المهنية في مصر 2026",
+    "source": "بوابة الأهرام",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4wZ1pKUGZZVnkwLWdreWVWeXd5UlNoRUFOeHJvVG1FbVl2QTJxTjdVOXpaMkctSS16X1pSWmJUbng4MGVjQmxFdXMzb2ppakRhN2pjbENB?oc=5",
+    "t": "2026-12-31T19:18:00.000Z"
    },
    {
     "cat": "قانون العمل",
@@ -245,14 +249,6 @@
    },
    {
     "cat": "التأمينات",
-    "title": "معاشات يناير 2027.. موعد الصرف وأماكن الحصول على المستحقات لـ11.5 مليون مواطن",
-    "source": "اليوم السابع",
-    "url": "https://news.google.com/rss/articles/CBMi3wNBVV95cUxOUzExUDB1TEpibjI4TUN3NkZaNjZHMWxEQlZQWE5OaWgtdXFMVGdwR0xEamkwTjhMLS1adHc0bFBlek4yQmNKLTdza3o4c2VJOFNvOTIzdXN0Wm5jd0J5RXQxNG1odlJtTUJSX3FkS2d1bGoyOWFkQnZBUm1hMGdDT1FTNWRzZGVCTWpzNUU4RjdhTzBMX2pfU2kzeEIwTkZFV25pSGI3R1FxV0wzbXBSLWtfSTI0NEJBeWdiek54TVBJV0s2dnVyMkV0UkhXNjhyem1IYmdFcXFocWlJeExpUndiaGQyYnJPLWZOMEtMcEl1em5XdzdfR2hmX19QUnZud1NId3BEbURVSTNOZHMweE9CTVNfVk9CMXdwQUVEdi1LbUhPVEozdlM0VEdsZEZsbGtIZzZXTVZUV3NBSTNna2pvMUdGNy02bmtjbEw1RVM1ZGpYbVI5XzNXVXQwVjFLemQzeTBQQ2I1VXpra1pPNjJ1RUJoQWo2amNHNXVRNjk0QnVTaDFVeGVSOXNVOTFfdkRGNnhHU3RUUDZXWUpUY3U3aUEwUTYwc0d6NlRSVGhCbmU5QWY5OWxSZnNjX0FOZ2ZOaEhnZ1hnWmpRaWxpdS1jcDRQb0YyckFKb3BUZ9IB2gNBVV95cUxNcEVVLUJ2UWdPRVBLdXEtbkloWmRDdkxHUVEyUGU3c0xTTldOMG4zODRKVFdRY0paRWNDSVN2UTRUS2JBY2ludWNTQjhULVlUX0xYN1pfSTEwOV9SQVZPYldvak1OZ3d0VUtJUl9wOHF5M3hNMFVEUk9hVElPR2pSOUp6Zy1rNTZuUjEwczlFU1Y2eUlNRlNsejZZSGJydWo3WkVsaVREQTlBTnFvbV9aSEtNTFNxU0R4S1RBYWQyejltWU5oaEhVOEhtQmQ4Z0NIeVk5Ni0yaERzLURyYXhiSXU4b2YtSjJRb0NQVmNGWUJvZVZYRjhIZVRkN3BabEpZemh6UjBBeFZ5ZVB1bmg0V0ZYWnB1N3NJakVRQVh6US1SNUtmQnRncWo0cW0yLVczUmFFZG1EY09qT2VySDBUQ3dzemtCYVRLc2pubDNsR1NOd0Rya0tZeDRfQ21OR3VsNGhYZTBVdEw2UTdJR1FFdHpCSkZiNFMxX2RDckxvWXRZUnc4RHBSRE94QlpUOWdiZExSdF90SjgyWnFrTmlLT0RvV1Vxd3p3b1BCcThJbVRQSFdPd1JfNjdkVzRTM2VtTWlULWVYZkV0WWxRRmZmcUx3MmZxeUxsZkE?oc=5",
-    "t": "2026-12-29T05:00:00.000Z",
-    "sum": "يترقب ملايين أصحاب المعاشات والمستحقين موعد صرف معاشات يناير 2027، أول شهور العام الجديد، ويتساءل المواطنون عن موعد إتاحة المستحقات وأماكن الصرف. ومن المقرر أن تبدأ الهيئة القومية للتأمين الاجتماعي صرف معاشات يناير 2027 اعتبارًا من يوم الجمعة الموافق 1 يناير…"
-   },
-   {
-    "cat": "التأمينات",
     "title": "فيديو| أصحاب المعاشات: زيادة 10% لا تكفي لمواجهة الأسعار في مصر",
     "source": "www.alghad.tv",
     "url": "https://news.google.com/rss/articles/CBMiuwRBVV95cUxNZkhPd3NLZjFfbm82bDNwUnB6a0hQZUVBanpUVUpjNDYwVnJwd0NfU1ZFTXJKYUx6SXNEc0F6WXI5NDhPSkdNX1M2TVhDeVFWblRmaW1CZE9TbXRHY1VtLVV0d2pjT2JBd21LcWd4TGI0b0kya0NLWV9mcDJ4ZFlrN3o3MW5DSGs3RTFuX0UxT05Xdlc1cThINGJYWXBMS19ERVJ0b0dkS29DdlZVd2NLMUQ5UUhhcnpJYWdqdlZ3Ty10OE5kZTFfRmo5RVJ5Q0xPaDdyY0pjbFhNWHBQYUd2SktYYXljdVZNUDRqaUw4eUhlbGZjVWxKRHItNUp0a3BXVndfeUFBbEpkc3dHVUhZb1E1RnBodDhjMDBZbXhGR2wzc1d1bXphaldTcWpTa3BEZFYwTTJ5alQtQXZFOXA1VjY5c3F4a0J0dnBNaTFYREJmM3JYa1lhZ3MtaVpybXgtVXhyaGd6cU8yX2w2ZTJ5aHlfbmw3bWp2UnloZWY3RW5aNmFEOUF1aUl0cWlhT1pndERSS0pwejBIUlZrV2JpZUdiQTl2cjJtclIyUVhldldZVS1vS2Zya1dBOTkwcEY5blpHTzVPazQyN0FxSHo2YzR6VkM2ampsVUpodVBMaV9KSkg3TFpnVUlFbTY4LWFNSXFMb0hMamxMcG02eldQSmdyeVhLeDIwWFB5Mzh0SkJhbVBpbTRiUTlXRDFoVG5XVHZhek5lUHBIdFJxa3NKZUJ1d0RsbEx5Wnlv?oc=5",
@@ -260,6 +256,13 @@
    }
   ],
   "hr": [
+   {
+    "cat": "التوظيف",
+    "title": "«العمل» تحذر الشباب من عصابات النصب بشأن فرص توظيف بالخارج",
+    "source": "المصري اليوم",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jUloxRHZGNXpJTjFPR003aXNnQnQwWGl0djZ1MGNidE9SZHppeGVCb1gzNEZyaW5tdm95bXlPSlI4WGJtSDJlbmxKZ2VyVjNpUEtObGhqYi1fbTNQQmJv?oc=5",
+    "t": "2027-01-02T06:00:00.000Z"
+   },
    {
     "cat": "التوظيف",
     "title": "وظائف وهمية بالخارج.. تحذير مصري من مافيا \"التسفير\"",
@@ -273,14 +276,6 @@
     "source": "المصري اليوم",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5taVFna1RiRV9Bai04eGM1MU5UT2VWWHVsakh1YzQ0Qm45SzE5RWR5WU9uRFV5bWVxNmpDTzZ1dXFCTlhBczVNbHdXS2JWUEgxYTBNTzFrWGtnaVplcDdV?oc=5",
     "t": "2027-01-01T05:42:00.000Z"
-   },
-   {
-    "cat": "التوظيف",
-    "title": "وظائف وزارة العمل.. 350 فرصة بالقاهرة والشرقية و9 بمرسى علم",
-    "source": "جريدة الديار",
-    "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5TMW1OSmRseXR1Y3RNNk1WbjJuRWpGUFY2eHk5d1d0SnRhd3pEeVNoT1JzNTZIMFpRcHZ1UVA5eWowMEU?oc=5",
-    "t": "2026-12-30T21:14:56.000Z",
-    "sum": "أعلنت وزارة العمل عن توفير 359 فرصة عمل جديدة خلال شهر ديسمبر 2026، موزعة على عدد من التخصصات والمناطق بمحافظات القاهرة والشرقية والبحر الأحمر، من بينها 350 فرصة عمل بإحدى الشركات برواتب شهرية تتراوح بين 10 آلاف و10500 جنيه…"
    },
    {
     "cat": "الموارد البشرية",
@@ -309,25 +304,25 @@
   "tech": [
    {
     "cat": "الذكاء الاصطناعي",
-    "title": "SRMG تطلق GOAT360 أول منتجاتها المطورة بالكامل بدعم الذكاء الاصطناعي",
-    "source": "الشرق",
-    "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxPT0dCazluVUlvakhieWt6TkNCSXN6aGVpMG1vSnVsbG9lM2cxaUhDN09NLU9DbXBWcGpqcWsxaFBlamhUMmtTdTdwYTF4WHlkbHNxUjFfenhmSk1tN0U2Z2dWdUZKdmNlM2kxMTl4ZWpaOWtXM1IwN3JweEZkR2ZNdmdKRHo1aC1sQWZsU3BQa0JMaVIyNEFHNGVrejFLRWFjcHQyZEUyRjVxRDY4MXoxUEZ3cjhyWURCOUw4M0FvOF9xNE1DbGc5TXh2WkR2VkdzWXdmWXU5akMtVnpkX1VvczVmUXNvSFVLNzZvalR3Y1pKQmVISFJNcFpaOUFyRE1fUko5bGx6X05jU21PQi1mRk5xUTFvaVZoZ19lVmM5SU9JeVNfaF9KY1ZodGdDcTRSalNuS0lOTXMzdkFoaVpzNEJiNGpQbmtndkVPSlZVM2xPT0lUNjNBMjdKU01IRzBXZ1FIMDRsUW1hZ3ZKMl9DWkxNeWl3MjdXbFBielNCVEtVTy1LS0h6U1pKcHZINzF1OVU0?oc=5",
-    "t": "2027-01-01T23:11:33.000Z",
-    "sum": "أعلنت المجموعة السعودية للأبحاث والإعلام ( SRMG )، الجمعة، إطلاق GOAT360، النسخة المطوّرة من تطبيقها الرياضي G.O.A.T ، وأول منتج للمجموعة طُوّر بالكامل بدعم الذكاء الاصطناعي."
-   },
-   {
-    "cat": "الذكاء الاصطناعي",
-    "title": "من «الهلوسة» إلى «الوكيل الذكي».. كيف تتحدث لغة الذكاء الاصطناعي؟",
-    "source": "قناة الغد",
-    "url": "https://news.google.com/rss/articles/CBMinwRBVV95cUxNR1o3Y05sYTdwVXVGVjJLT1RxTkdHb25KbGdTQ1h4d2JuSHZnQVFORGRiU2hwOVJ4SG12b19YT2xONTNSQll4dHlkU2pLZjJkMlVuOHVITVNBVzJ6N2kwcVF5QmxReE1pLW5WQUxnODlIUGg0REJ0T3hTOXdvN2pieDVoYVZRdGJIVGtNQU5qYTNtVWZxYkpoNDJyTXZGNEFuaDlldG5oMU92a3dVS2U0TzAtOUt0ZGw5ZklZUWZ1ZHVLNTNkeEk4WmlCeUo4a3BKbEJtWmhTVHd4SUZqXzVHVUYycGdBTmU1aHNfa1FwZWFpVlhBYVVSNC1mOHd5UmxzZWRwR0dVR0dnMF8yMmN6SFpFa0YzelZ3ZFM2OUpocFdnak52RjlodjJPT294R0tJWDQ3UXFZRGRkM1FfT2ZsVFdCSWdoVnhzTDVlZnE1MUdqYUlmRmpmblpGUEIyUEU1OTd0ZmJQc2dKNEhTbVdEdUpjYS0xMDkzbklNZ3BKZTZ6SXFhek5zT2V5WlFwYVNDVW41SGUxRWRXYXVWaGc3OHJLWXpZanllNGlFY3dUZE1CcVh3cG15aHFENkpYd0JLelB6WU9QVGJGLU8ta181UnNaakl2UkFqTWZScVRpZEh5NG9CaFhiUGwtMmJ0RzkwTUtCQWVXeWhVZ2Z3clNtZVJ1bmtUcjlkZ1pBZGJrZWd4V1ozQmJWam1HTzk0dnM?oc=5",
-    "t": "2027-01-01T19:59:08.000Z"
-   },
-   {
-    "cat": "الذكاء الاصطناعي",
-    "title": "5 قواعد ذكية لاستخدام الذكاء الاصطناعي بأمان في 2027",
+    "title": "اختراق بالذكاء الاصطناعي يضرب شركة مرافق إيطالية ويسرق بيانات العملاء",
     "source": "العربية",
-    "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxPUVNuMGtndzN4d3JDUVNFbzlKZVhWVTFNeGJOU3Q5Ymlyc2FLUGRRczZPcS1QT2tyZHRZMHlCaTRQdFlGbV9sYUVWUmdEUHV3cWNrYXhjWk5hcElOcExUb3dJV2d5bF9EcXp6LTNiMmdWU1c1MXltekNQYThCaV9mSUx0OHBCRTFUMjJGTExORnFGSjg4eUFMb2dfZENlQ0g0ekxsQWwxUjdMamVQaHhhcm5aUXJXbV80MjhtZ0pmalhIVGF2SUxLc1ZTQmExbWhXY2l5TWREUXhqazhwQnhYN3IteW0tN2QxSmhSbFhGS3J6Z0I3UVBYU1ZBRzhyTUstZC1UYXB6cms2bnlMM2RuajIxalB0dXVUUEdhZUhPQnp2SDAzSW5maURRcHlHUnZjWGpBbkpVejNHSzRJTjJ5bHBtNzRCSWt2TUR5UFZIdzVMUXo0OWh0Nnp0Nk9ocnY4dXRlSjhaWWs4SW1LSWltUHhmakQzSVJXYzFXM2paeXR2SmJjSkpWRWV6dko0NUNTU2RsYjJ3UjVxYXRoZVljZTk4OWRNaXF0dVA4NtIBsgNBVV95cUxQZ01WaEFaVHJqRWp5OWx5R21JdVpucTMzT0pCZkdzcC1QV1hGTFhrcVdmMmlSQVdXZ3ZzOXM0MU9GazFKZXhabVZMeE5URjYwNmtYU2IzQUY5NzNlQkp0b1kxazZyN1BjUmRId1BoVzZvRUZJSEtGT1g3a2NzOEZ6OXlEYjhIdjhRZlJhS1I5bmU1RGtodGNOcldrellaeDgyd1YtN01ONmdHMk9JeXpyeWd4YUZDbXFXeWN6eWdqZ0dCTm5SVXhJT21mUkE4ZFdTNjZGSEZYZ01MX0prVUdBWE1XTTJZZzhvNHo3YWtVVEtkX2trRjZ0eWMyY29SWXRZWmswTHVUanhnRVNLblp6dHlSWlItVW0zNU1NUEo5bDVLNWxrdmdNTTdQZG1LOWZNX0ppbTlZQXFhZWlycWZMS3VDU1VoSnVEeDFid0xxallENHVwZEJvVTZ2TC10aGhLN0NSVGwzekk4VWU0cEdSZ2FpS3pRaGtBanVzYmtoTkRKQ0VTZDBFN1pPRnZOc2xRVlFWOERqdnIxWlQzVlRkcTFkRTdfaDFwbUtVT3NONGJEUQ?oc=5",
-    "t": "2027-01-01T10:50:00.000Z"
+    "url": "https://news.google.com/rss/articles/CBMi5gRBVV95cUxNSWFFbmlMRVliT2tFY1pSV25PWkdXVTFyd3V2RXM2bVZnTkN2VVhhd1NqNG1MQjA2bVFGazRvcUdoZ05BclRqbDV2T1Vpd2ZyX3U1RTVueFhsamk5bnhwZnJmYkQ0dmVyU2pwWTJqSHRLQ1N6VkNfclowNXlxMU1pN0VRaHVuWHNjRlVMZzlFX1lGZUVhU00yTGpTMm1BamV6dUMwcW0tV0YtSzJkUnBNVjFhOFlOZW1DLVRJZUE4OTEtckFlTjNwRmx6T3RuUjdNVXZpeFNSSmRuWHJXUWE1dm9pWUZjN0hDcDBFY2hGVzhTV1JhQ25VS1ZaMUNpeDBnVDI3NEk4U19lSDdtVFVIR1Q4Yk9nMzBxeFhfQXh0ODRid3drQUNEV0Q2T20xWmxPUDBaanVXNmpwWjRGN1FkNmRkSkxWVWNNNGc4S2F0UUFYcHhLNWdIQkVET0lBc0JuNVJVMFgxRmctMk15QmtoRFN3UHA5VWExQXdoenU0MWhBRnhRbmRlMS1QZjdlOXpGWFRObkRGX3BTMTNxMTg3Nlgya3JEVTUwV0hBV0FWR3JiTW9vLUt6RElLZUFfalJ5WFRHVEFBU09QY2lrNXFCcHZSRVkyTDY4UDktRnExSVhtQkFjbjh4cndERG44ekpHeVVzVlBsZDFuSGg0RXBXNkpMSXAwZkZrY0xsMFhNM01qWWRtUFFqcDhrQ2lfTjJVMzhlUnFUVjlOVDZWcnJ5aHI1VlZILVIxVkZoeXF1RnVsRVV6NzdIaWZyY0pLbHh2aGdkOURLaC1XVnY1bWdDRWxUX2h5QdIB6wRBVV95cUxNMFFoRzd6MmJ3TnBoZlEtN1BRMUdVNDQwZ21QTUJESUFWNGppbHpXNlBFRHBrbzBRNXRRdm1aekN4WEFYbTJ0dW14bzZCQnBpSHI4ek0wbE9YQVV2WFY4dUIwOTZmSEtDMWIxdUxrRzZYU3k3eTdTYnZIdk9jYVNVSXo4V19qWld5T1l2a0ZzaHRWNzl2dXRsVTNqU0RFLU1KUmVCcWtQRy1TZ3MwSUJ2cjd1VnQ1OU9sbWR6bDlvamZ3ZjByY2tWbWlraEJyb184Njl2XzhTd3JLS0NFT0w1ODE2cmI0TTNsUjMwVzVMeXg0TU0zSDB1TFRJbFBmbGdWZFZNUFpMOXQ1YnNwYnE1Z0hBaFZaSWJpUTFlaUo2VHFBd2ZXYzhQd3hJTU80Qklzd2hPb0U3QVpmT2RWNjVyY1FDb3NwNk9RNUlwRWpHeDQyNzBzVU5lcUozYmN2dkdMSlREQk1zNVp4ZXlKTHY4QThTZTN3cG55Vm9kb3F4aUw3Q2dTeWc5aDJqOE5MeDBUNU1taVdLM3VoQ29iTGhTSzNnQmpROUl4T3k2eUxjUmQ2NXg5UlAyN2poeTh0VjBqTFVpMFhCd3NNd1dNdDZDUlN5T0EwMFNnN0FtV3FEUjZfUHhpRVlHTjFNZ1huTkxvczk1WjFFYnRkSEFkVlJxSl8wZG1PNkV0TC00UVEtRTZSSmZiSTBLRy1oMi0zZTdOUmFYRUV4Wm9xWXJ3TE91UU16UjRyaVZMRW5Cb0RTT280b0hoamZ3dWNqcDJwQVRJMzlmZ3F4WTNublgydGtDNWVPdUZpU2dFbmp3?oc=5",
+    "t": "2027-01-02T06:59:00.000Z"
+   },
+   {
+    "cat": "الذكاء الاصطناعي",
+    "title": "6 كتب تساعدنا على استشراف مستقبل التكنولوجيا في 2027",
+    "source": "الشرق بلومبرغ",
+    "url": "https://news.google.com/rss/articles/CBMiywNBVV95cUxNR2VwN1JEWnRyZWVPajR5YWcwek5UR0E0UE8yR05WMEVBemQwVld2T0E0NEhWcUFWS1F5M05ZU2VXbll1XzB5aWxhazA5aFczVThkUXZfRFNFbWhLdUtOQ00xLWlpZ0stQjRvZFhqNXd6V0tRVEZQQTZhNXlkS0hSUzJpYmxldjA5dnU3aVE1YnJtMzgtM2hRdGJIS1hBZlZ0OHlBUHNTRTFGZ0I3MkNCS3dmTllCaU80VFBpc18zNlRfdEtrb3YyNUFfSTl6OFB3SXhCS3c4enpIQjd1RWtIaDFjd1MxdF9JeTYxaDhJc1Rxd00yeDFmRTBtWEV5S0xVUFE5ZzZ4emVnSzkzZW1jWjk0UUxiWUU3R0s5QnkzQnJpaHlVQ2xVUkFGbVZpZWx5TTFpQ2FwaHhQenJGYlQ4ZzZZWUJ6bUhpNFhmZi1VSkVwcVNtRWpZcHZlRHNQbkRndEdkbklqSW5TZkdoQlB0eTlCQlhEZXJYak8xclhoMFR4TzBSMkcwYlNnUmVVdkdHYm1OTWNsMmxzSkZVUUs1U0VGUmZvWnBlaE5OSzRVUUlSYjBKd0RISFJXR0tjQU9QZHNKVWVvMTdyR1E?oc=5",
+    "t": "2027-01-02T04:16:06.000Z",
+    "sum": "حين نجتمع لإعداد قائمتنا السنوية لمواد القراءة في مجال التكنولوجيا التي نوصي فيها بكتب أسهمت في تشكيل رؤيتنا ونحن نستقبل عاماً جديداً، لا نناقش عادةً اختيار موضوع واحد يجمع بينها. مع ذلك، يبدو أن قاسماً مشتركاً يبرز دائماً بوضوح."
+   },
+   {
+    "cat": "الذكاء الاصطناعي",
+    "title": "الذكاء الاصطناعي ليس صديقك.. تذكّر هذه النصائح الأربع",
+    "source": "الجزيرة نت",
+    "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxOSHVLa1JvVWVadzFiRkpvQmVIbmFfS19RTkVYVWRyQ3FmalVJaVR5a241UkIxa2VFWXFsMTJwSmp0Y1QyMnBNSkd4ZVpBdGpKZlhud0JvdUFqTkxwcUp5QVhNdEZDRDlJNUQ5bHJNeEplZzJWNHFmSV9FekJRZ2UyLWJINDlyQXQ1RW1xbWNzbHR4TUJCN0RxN3pMQTdQWnFHc2JYX01WVk52bkhRaS1tbF9MbU44MWJDY0s4VVB6ek0yV283TmtLalF0OFV5dkFsQm9rZ0w0SktuQ3ZqbzhVVEhzSHRYQklMU29Id2YzSFI1R0VrV09WVU85RzhyQ3I5ei1BdHlDOEI0M180b0VYYlFPYy1kRUJoMWNhS2FyV3NETGZiSlFobmNVS1FqZ3lfV3pMRTVVdGl5aE9NeTBuNGZZeXZNZ1A3QzBTWE93?oc=5",
+    "t": "2027-01-02T04:10:45.000Z"
    },
    {
     "cat": "تقنية",
@@ -1242,29 +1237,13 @@
   ]
  },
  "sums": {
+  "التعنت ضده وارد.. يلا كورة يكشف مستقبل رضا سليم مع الأهلي": {
+   "s": "يبذل مسئولو النادي الأهلي قصارى جهدهم من أجل إنهاء ملف اللاعب المغربي رضا سليم، والذي من المفترض أن ينتهي عقده في صيف 2027. صاحب الـ27 عامًا كان قد انتقل إلى صفوف الأهلي في صيف 2023 قادمًا من الجيش الملكي المغربي…",
+   "u": "https://www.yallakora.com/egyptian-league/3031/news/580595/%D8%A7%D9%84%D8%AA%D8%B9%D9%86%D8%AA-%D8%B6%D8%AF%D9%87-%D9%88%D8%A7%D8%B1%D8%AF-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B1%D8%B6%D8%A7-%D8%B3%D9%84%D9%8A%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
+  },
   "«الدوري المصري»: زيزو يقود الأهلي للإطاحة بالاتحاد السكندري": {
    "s": "وسجل زيزو هدفين في الدقيقتين 45+2 من ركلة جزاء و55، وأضاف هادي رياض الثالث (87). وعاد الاهلي الى سكة الانتصارات بعد تعادله مع سيراميكا كليوباترا 2-2 في المرحلة الماضية…",
    "u": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/5357924-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%B2%D9%8A%D8%B2%D9%88-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A"
-  },
-  "مطاردة بيراميدز.. موعد مباراة الأهلي والجونة في الدوري الممت": {
-   "s": "يستعد الفريق الأول لكرة القدم بالنادي الأهلي للعودة إلى منافسات الدوري المصري الممتاز، عندما يواجه نظيره الجونة... ومن المقرر أن تقام مباراة الأهلي والجونة يوم الثلاثاء الموافق 5 يناير 2027، على استاد خالد بشارة…",
-   "u": "https://www.elbalad.news/7240031"
-  },
-  "جولد بيليون: الذهب في مصر ينهي 2026 على تراجع 4% بضغط من الد": {
-   "s": "أنهى الذهب في مصر تداولات عام 2026 على انخفاض، بعد عام شهد تقلبات سعرية حادة نتيجة تغير عوامل التسعير، وفي مقدمتها حركة أونصة الذهب عالميا وسعر صرف الدولار، إلى جانب تطورات العرض والطلب في السوق المحلية…",
-   "u": "https://www.masrawy.com/news/news_economy/details/2027/1/1/3102433/%D8%AC%D9%88%D9%84%D8%AF-%D8%A8%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%86%D9%87%D9%8A-2026-%D8%B9%D9%84%D9%89-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-4-%D8%A8%D8%B6%D8%BA%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9"
-  },
-  "أسعار الذهب في مصر اليوم.. عيار 21 يسجل 5600 جنيه": {
-   "s": "استقرت أسعار الذهب في مصر خلال مستهل تعاملات اليوم الجمعة 1 يناير/كانون الثاني 2027، مع ترقب تطورات الأوضاع محليًا وعالميًا. وسجل سعر غرام الذهب عيار 21، الأكثر تداولًا في السوق المصرية، نحو 5600 جنيه…",
-   "u": "https://attaqa.net/2027/01/01/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5600-%D8%AC%D9%86-2/"
-  },
-  "إجراءات «حماية» مصرفية تُربك المغتربين المصريين": {
-   "s": "أثارت إجراءات احترازية «حمائية» لبنوك مصرية ربكة لدى مغتربين، وشكاوى من عدم التمكن من إجراء تحويلات لعائلاتهم. تلك الخطوة يراها خبراء تحدثوا لـ«الشرق الأوسط» حماية ضرورية ستفعلها كل البنوك في ظل الهجمات السيبرانية المتصاعدة بالعالم…",
-   "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5358181-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86"
-  },
-  "تليفزيون اليوم السابع يستعرض إدانة مصر للاعتداءات الإسرائيلي": {
-   "s": "استعرض تليفزيون اليوم السابع في تغطية شاملة إدانة جمهورية مصر العربية الشديدة للاعتداءات الإسرائيلية التي استهدفت عدداً من المناطق في ريفي درعا والقنيطرة بالجمهورية العربية السورية الشقيقة…",
-   "u": "https://www.youm7.com/story/2027/1/1/%D8%AA%D9%84%D9%8A%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%AF%D8%B1%D8%B9%D8%A7/7675967"
   },
   "\"الأطفال يسألون.. والوزراء يجيبون\"| في تجربة فريدة.. صغار مص": {
    "s": "في تجربة جديدة من نوعها، جلس الأطفال على مقعد المحاور بكل ثقة وتلقائية مع الوزراء وكبار المسؤولين، في سلسلة اللقاءات الحصرية الأطفال يسألون.. المسؤولون يجيبون ومن جانبها، أكدت الدكتورة سحر السنباطي، رئيسة المجلس القومي للطفولة والأمومة…",
@@ -1273,14 +1252,6 @@
   "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميد": {
    "s": "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميديا» تابع صانع المحتوى السياسي والصحافي المصري جرجس فكري الأنباء المتداولة عن مناقشة مجلس النواب قريباً لمشروع قانون تقدمت به برلمانية لتدشين نقابة لصُناع المحتوى ستكون الأولى من نوعها في مصر…",
    "u": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355368-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D9%8A%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%B6%D8%A8%D8%B7-%D9%81%D9%88%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7"
-  },
-  "معاشات يناير 2027.. موعد الصرف وأماكن الحصول على المستحقات ل": {
-   "s": "يترقب ملايين أصحاب المعاشات والمستحقين موعد صرف معاشات يناير 2027، أول شهور العام الجديد، ويتساءل المواطنون عن موعد إتاحة المستحقات وأماكن الصرف. ومن المقرر أن تبدأ الهيئة القومية للتأمين الاجتماعي صرف معاشات يناير 2027 اعتبارًا من يوم الجمعة الموافق 1 يناير…",
-   "u": "https://www.youm7.com/story/2026/12/29/%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D9%88%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D9%8011/7671452"
-  },
-  "وظائف وزارة العمل.. 350 فرصة بالقاهرة والشرقية و9 بمرسى علم": {
-   "s": "أعلنت وزارة العمل عن توفير 359 فرصة عمل جديدة خلال شهر ديسمبر 2026، موزعة على عدد من التخصصات والمناطق بمحافظات القاهرة والشرقية والبحر الأحمر، من بينها 350 فرصة عمل بإحدى الشركات برواتب شهرية تتراوح بين 10 آلاف و10500 جنيه…",
-   "u": "https://www.eldyar.net/646621"
   },
   "الإجازات الرسمية في مصر 2027.. مواعيد العطلات طوال العام": {
    "s": "مع انطلاق العام الميلادي الجديد ، يبحث الملايين من الموظفين بالقطاعين العام والخاص والطلاب وأولياء الأمور عن جدول الإجازات الرسمية في مصر خلال عام 2027، بهدف تنظيم أوقات الراحة وترتيب الالتزامات المهنية والدراسية والتخطيط للسفر والرحلات العائلية.",
@@ -1294,72 +1265,76 @@
    "s": "فحين يقول مستخدم في رسالة صوتية إن يومه كان رائعاً، بنبرة توحي بالحزن أو السخرية، فهل يلتقط الذكاء الاصطناعي ما توحي به نبرته أم يكتفي بمعنى الكلمات؟ وإذا سأله عن سبب اصفرار أوراق شجرة في صورة، فهل يلاحظ أيضاً موقعها من النافذة، ومقدار الضوء الذي يصل إليها…",
    "u": "https://asharq.com/technology/207289/%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-gemini-%D9%88opus-%D9%88gpt-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%B0%D9%83%D8%A7%D8%A1/"
   },
-  "التعنت ضده وارد.. يلا كورة يكشف مستقبل رضا سليم مع الأهلي": {
-   "s": "يبذل مسئولو النادي الأهلي قصارى جهدهم من أجل إنهاء ملف اللاعب المغربي رضا سليم، والذي من المفترض أن ينتهي عقده في صيف 2027. صاحب الـ27 عامًا كان قد انتقل إلى صفوف الأهلي في صيف 2023 قادمًا من الجيش الملكي المغربي…",
-   "u": "https://www.yallakora.com/egyptian-league/3031/news/580595/%D8%A7%D9%84%D8%AA%D8%B9%D9%86%D8%AA-%D8%B6%D8%AF%D9%87-%D9%88%D8%A7%D8%B1%D8%AF-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B1%D8%B6%D8%A7-%D8%B3%D9%84%D9%8A%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A"
-  },
-  "أقل سعر الدولار في البنوك الآن": {
-   "s": "وجاء آخر تحديث لـ أقل سعر دولار 53.2 جنيها للشراء و 53.3 جنيها للبيع في بنك الإسكندرية. وصل متوسط سعر الدولار في البنك المركزي المصري 53.25 جنيها للشراء و 53.35 جنيها للبيع.",
-   "u": "https://www.elbalad.news/7239939"
-  },
-  "محافظ الإسكندرية يعلن حزمة دعم لأسرتي ضحيتي حادث محطة سموحة ": {
-   "s": "استقبل المهندس أيمن عطية، محافظ الإسكندرية، اليوم الخميس، أسرتي الفقيدين محمد أبو بكر عباس، فني تشغيل، وسعد السيد فؤاد، عامل تشغيل بشركة الصرف الصحي بالإسكندرية، اللذين توفيا إثر الحادث الذي شهدته محطة سموحة القبلية للصرف الصحي أثناء تأدية مهام عملهما.",
-   "u": "https://www.masrawy.com/news/news_regions/details/2026/12/31/3102090/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B2%D9%85%D8%A9-%D8%AF%D8%B9%D9%85-%D9%84%D8%A3%D8%B3%D8%B1%D8%AA%D9%8A-%D8%B6%D8%AD%D9%8A%D8%AA%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%AD%D8%B7%D8%A9-%D8%B3%D9%85%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1"
-  },
-  "SRMG تطلق GOAT360 أول منتجاتها المطورة بالكامل بدعم الذكاء ا": {
-   "s": "أعلنت المجموعة السعودية للأبحاث والإعلام ( SRMG )، الجمعة، إطلاق GOAT360، النسخة المطوّرة من تطبيقها الرياضي G.O.A.T ، وأول منتج للمجموعة طُوّر بالكامل بدعم الذكاء الاصطناعي.",
-   "u": "https://asharq.com/reports/207944/srmg-%D8%AA%D8%B7%D9%84%D9%82-goat360-%D8%A3%D9%88%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/"
-  },
   "عام المعجزات والكوارث.. توقعات مثيرة لمسؤول الذكاء الاصطناعي": {
    "s": "يأتي عام 2027 حاملا معه مجموعة من المفاجآت لتقنيات الذكاء الاصطناعي وفق تنبؤات الرئيس التنفيذي لمايكروسوفت للذكاء الاصطناعي. ورغم أنه سيقدم تطورات عدة في المجال الطبي، فإنه يهدد بحدوث كوارث.",
    "u": "https://www.aljazeera.net/tech/2026/12/31/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D8%B2%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%B1%D8%AB-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9"
+  },
+  "سعر الدولار في مصر اليوم السبت 2/1/2027": {
+   "s": "سجل سعر الدولار في مصر اليوم السبت 2/1/2027، استقرارًا في ظل توقف تعاملات البنوك العاملة في السوق المحلية، بفعل العطلة الأسبوعية. سُجل أعلى سعر لبيع العملة الأمريكية اليوم السبت، عند 53.95 جنيه في بنك فيصل، تلاه 53.93 جنيه في بنك البركة، وبنك التنمية الصناعية…",
+   "u": "https://alborsaanews.com/2027/01/02/2017424"
+  },
+  "الأقباط متحدون - سعر الذهب اليوم السبت 2 يناير 2027 في مصر..": {
+   "s": "الأقباط متحدون |سعر الذهب اليوم السبت 2 يناير 2027 في مصر.. عيار 21 يسجل 5620 جنيهًا",
+   "u": "https://www.copts-united.com/Article.php?I=6507&A=888799"
+  },
+  "موعد مباراة الأهلي المقبلة أمام الجونة في الدوري المصري": {
+   "s": "الأهلي يحل ضيفا على الجونة الثلاثاء 5 يناير الساعة 5 مساء في الجولة 14 من الدوري، ثم يسافر إلى المغرب لمواجهة الرجاء. يحل الأهلي ضيفا على الجونة يوم ويدخل الأهلي اللقاء وهو في المركز الثاني برصيد 30 نقطة من 13 مباراة…",
+   "u": "https://jadwallive.com/news/24277"
+  },
+  "سعر الدولار اليوم السبت 2-1-2027 في مصر خلال عطلة البنوك": {
+   "s": "استقر سعر الدولار اليوم اليوم السبت 2 يناير 2027 مقابل الجنيه المصري، بالتزامن مع العطلة الأسبوعية للبنوك. على أن يُستأنف عملها غدًا الأحد حافظت العملة الأمريكية على مستواها لدى البنك المركزي عند 53.25 جنيه للشراء، و53.38 جنيه للبيع.",
+   "u": "https://www.elbalad.news/7240328"
+  },
+  "6 كتب تساعدنا على استشراف مستقبل التكنولوجيا في 2027": {
+   "s": "حين نجتمع لإعداد قائمتنا السنوية لمواد القراءة في مجال التكنولوجيا التي نوصي فيها بكتب أسهمت في تشكيل رؤيتنا ونحن نستقبل عاماً جديداً، لا نناقش عادةً اختيار موضوع واحد يجمع بينها. مع ذلك، يبدو أن قاسماً مشتركاً يبرز دائماً بوضوح.",
+   "u": "https://asharqbusiness.com/economics/161845/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-6-%D9%83%D8%AA%D8%A8-%D8%AA%D8%B3%D8%AA%D8%B4%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%86%D8%A7/"
   }
  },
  "sumStat": {
-  "todo": 20,
-  "decoded": 20,
+  "todo": 25,
+  "decoded": 24,
   "fetched": 5,
   "ok": 5,
   "fail": {
-   "status 403": 12,
-   "status 503": 3
+   "status 403": 15,
+   "status 503": 4,
+   "status 429": 1
   },
   "ai": "off (no key)"
  },
  "sumsV": 2,
  "gurl": {
+  "التعنت ضده وارد.. يلا كورة يكشف مستقبل رضا سليم مع الأهلي": "https://www.yallakora.com/egyptian-league/3031/news/580595/%D8%A7%D9%84%D8%AA%D8%B9%D9%86%D8%AA-%D8%B6%D8%AF%D9%87-%D9%88%D8%A7%D8%B1%D8%AF-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B1%D8%B6%D8%A7-%D8%B3%D9%84%D9%8A%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
   "«الدوري المصري»: زيزو يقود الأهلي للإطاحة بالاتحاد السكندري": "https://aawsat.com/%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9/%D8%B1%D9%8A%D8%A7%D8%B6%D8%A9-%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/5357924-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%B2%D9%8A%D8%B2%D9%88-%D9%8A%D9%82%D9%88%D8%AF-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D8%B7%D8%A7%D8%AD%D8%A9-%D8%A8%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF-%D8%A7%D9%84%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A",
-  "مطاردة بيراميدز.. موعد مباراة الأهلي والجونة في الدوري الممت": "https://www.elbalad.news/7240031",
-  "في 6 بنوك.. تعرف على آخر تحديث لـ سعر الدولار اليوم الجمعة 1": "https://www.almasryalyoum.com/news/details/4454491",
-  "جولد بيليون: الذهب في مصر ينهي 2026 على تراجع 4% بضغط من الد": "https://www.masrawy.com/news/news_economy/details/2027/1/1/3102433/%D8%AC%D9%88%D9%84%D8%AF-%D8%A8%D9%8A%D9%84%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D9%8A%D9%86%D9%87%D9%8A-2026-%D8%B9%D9%84%D9%89-%D8%AA%D8%B1%D8%A7%D8%AC%D8%B9-4-%D8%A8%D8%B6%D8%BA%D8%B7-%D9%85%D9%86-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9",
-  "أسعار الذهب في مصر اليوم.. عيار 21 يسجل 5600 جنيه": "https://attaqa.net/2027/01/01/%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D8%A7%D9%84%D8%B0%D9%87%D8%A8-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%B9%D9%8A%D8%A7%D8%B1-21-%D9%8A%D8%B3%D8%AC%D9%84-5600-%D8%AC%D9%86-2/",
-  "إجراءات «حماية» مصرفية تُربك المغتربين المصريين": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5358181-%D8%A5%D8%AC%D8%B1%D8%A7%D8%A1%D8%A7%D8%AA-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%85%D8%B5%D8%B1%D9%81%D9%8A%D8%A9-%D8%AA%D9%8F%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D9%85%D8%BA%D8%AA%D8%B1%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D9%8A%D9%86",
-  "تليفزيون اليوم السابع يستعرض إدانة مصر للاعتداءات الإسرائيلي": "https://www.youm7.com/story/2027/1/1/%D8%AA%D9%84%D9%8A%D9%81%D8%B2%D9%8A%D9%88%D9%86-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D8%A5%D8%AF%D8%A7%D9%86%D8%A9-%D9%85%D8%B5%D8%B1-%D9%84%D9%84%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7%D8%A1%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D8%AF%D8%B1%D8%B9%D8%A7/7675967",
   "\"الأطفال يسألون.. والوزراء يجيبون\"| في تجربة فريدة.. صغار مص": "https://www.elbalad.news/7239298",
-  "ضلمة في عز الظهر.. موعد أطول كسوف كلي للشمس تشهده مصر و8 دول": "https://www.almasryalyoum.com/news/details/4454026",
+  "محافظ الإسكندرية لوالد فقيدي محطة صرف سموحة: «متعيطش يا حاج.": "https://www.almasryalyoum.com/news/details/4453960",
   "بنك مصر يرفع عائد الشهادة الثلاثية المتناقصة ليصل لـ 23% سنو": "https://www.youm7.com/story/2026/12/31/%D8%A8%D9%86%D9%83-%D9%85%D8%B5%D8%B1-%D9%8A%D8%B1%D9%81%D8%B9-%D8%B9%D8%A7%D8%A6%D8%AF-%D8%A7%D9%84%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%A7%D9%84%D8%AB%D9%84%D8%A7%D8%AB%D9%8A%D8%A9-%D8%A7%D9%84%D9%85%D8%AA%D9%86%D8%A7%D9%82%D8%B5%D8%A9-%D9%84%D9%8A%D8%B5%D9%84-%D9%84%D9%80-23/7675706",
   "«نقابة المؤثرين»... مشروع قانون مصري لضبط «فوضى السوشيال ميد": "https://aawsat.com/%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A/%D8%B4%D9%85%D8%A7%D9%84-%D8%A7%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7/5355368-%D9%86%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%A4%D8%AB%D8%B1%D9%8A%D9%86-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D9%84%D8%B6%D8%A8%D8%B7-%D9%81%D9%88%D8%B6%D9%89-%D8%A7%D9%84%D8%B3%D9%88%D8%B4%D9%8A%D8%A7%D9%84-%D9%85%D9%8A%D8%AF%D9%8A%D8%A7",
   "منحة العمالة غير المنتظمة في مصر 2027: موعد الصرف المتوقع وش": "https://www.akhbrna.ae/services/mnha-alamala-ghyr-almntzma-fy/",
+  "مجلس النواب يوافق نهائيا على تعديلات قانون الجمارك": "https://www.youm7.com/story/2026/12/29/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83/7673159",
   "تحرك برلماني جديد بشأن قانون العمل": "https://akhbarelyom.com/news/newdetails/4930339/1/%D8%AA%D8%AD%D8%B1%D9%83-%D8%A8%D8%B1%D9%84%D9%85%D8%A7%D9%86%D9%8A-%D8%AC%D8%AF%D9%8A%D8%AF-%D8%A8%D8%B4%D8%A3%D9%86-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B9%D9%85%D9%84",
-  "معاشات يناير 2027.. موعد الصرف وأماكن الحصول على المستحقات ل": "https://www.youm7.com/story/2026/12/29/%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA-%D9%8A%D9%86%D8%A7%D9%8A%D8%B1-2027-%D9%85%D9%88%D8%B9%D8%AF-%D8%A7%D9%84%D8%B5%D8%B1%D9%81-%D9%88%D8%A3%D9%85%D8%A7%D9%83%D9%86-%D8%A7%D9%84%D8%AD%D8%B5%D9%88%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%AD%D9%82%D8%A7%D8%AA-%D9%84%D9%8011/7671452",
   "فيديو| أصحاب المعاشات: زيادة 10% لا تكفي لمواجهة الأسعار في ": "https://www.alghad.tv/index.php/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D9%81%D9%8A%D8%AF%D9%8A%D9%88%7C-%D8%A3%D8%B5%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%B4%D8%A7%D8%AA:-%D8%B2%D9%8A%D8%A7%D8%AF%D8%A9-10%25-%D9%84%D8%A7-%D8%AA%D9%83%D9%81%D9%8A-%D9%84%D9%85%D9%88%D8%A7%D8%AC%D9%87%D8%A9-%D8%A7%D9%84%D8%A3%D8%B3%D8%B9%D8%A7%D8%B1-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-%C2%A0",
   "وظائف وهمية بالخارج.. تحذير مصري من مافيا \"التسفير\"": "https://www.alarabiya.net/amp/arab-and-world/egypt/2027/01/01/%D9%88%D8%B8%D8%A7%D8%A6%D9%81-%D9%88%D9%87%D9%85%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC-%D8%AA%D8%AD%D8%B0%D9%8A%D8%B1-%D9%85%D8%B5%D8%B1%D9%8A-%D9%85%D9%86-%D9%85%D8%A7%D9%81%D9%8A%D8%A7-%D8%A7%D9%84%D8%B3%D9%81%D8%B1",
-  "وظائف وزارة العمل.. 350 فرصة بالقاهرة والشرقية و9 بمرسى علم": "https://www.eldyar.net/646621",
+  "تطبيق زيادة المرتبات اليوم 1-1-2027.. موعد صرف مرتبات يناير ": "https://www.almasryalyoum.com/news/details/4454182",
   "الإجازات الرسمية في مصر 2027.. مواعيد العطلات طوال العام": "https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A5%D8%AC%D8%A7%D8%B2%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1-2027-%D9%85%D9%88%D8%A7%D8%B9%D9%8A%D8%AF-%D8%A7%D9%84%D8%B9%D8%B7%D9%84%D8%A7%D8%AA-%D8%B7%D9%88%D8%A7%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D9%85/7673732",
   "الحد الأدنى للأجور بالقطاع الخاص 2027.. موعد تطبيق الـ8500 ج": "https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%AD%D8%AF-%D8%A7%D9%84%D8%A3%D8%AF%D9%86%D9%89-%D9%84%D9%84%D8%A3%D8%AC%D9%88%D8%B1-%D8%A8%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5-2027-%D9%85%D9%88%D8%B9%D8%AF-%D8%AA%D8%B7%D8%A8%D9%8A%D9%82-%D8%A7%D9%84%D9%808500-%D8%AC%D9%86%D9%8A%D9%87/7673552",
   "جدول الإجازات الرسمية 2027 في مصر.. المواعيد الكاملة للأعياد": "https://www.almasryalyoum.com/news/details/4448986",
-  "من «الهلوسة» إلى «الوكيل الذكي».. كيف تتحدث لغة الذكاء الاصط": "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%84%D9%88%D8%B3%D8%A9-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%88%D9%83%D9%8A%D9%84-%D8%A7%D9%84%D8%B0%D9%83%D9%8A-%D9%83%D9%8A%D9%81-%D8%AA%D8%AA%D8%AD%D8%AF%D8%AB-%D9%84%D8%BA%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A",
-  "5 قواعد ذكية لاستخدام الذكاء الاصطناعي بأمان في 2027": "https://www.alarabiya.net/technology/tips/2027/01/01/5-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%B0%D9%83%D9%8A%D8%A9-%D9%84%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%A7%D9%85%D8%A7%D9%86-%D9%81%D9%8A-2027",
   "هل يفهم الذكاء الاصطناعي سخريتك؟ مقارنة بين ChatGPT وGemini ": "https://asharq.com/technology/207289/%D9%85%D9%82%D8%A7%D8%B1%D9%86%D8%A9-%D8%A8%D9%8A%D9%86-gemini-%D9%88opus-%D9%88gpt-%D8%AA%D8%B9%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D9%86%D9%85%D9%88%D8%B0%D8%AC-%D8%A7%D9%84%D8%A3%D9%83%D8%AB%D8%B1-%D8%B0%D9%83%D8%A7%D8%A1/",
+  "عام المعجزات والكوارث.. توقعات مثيرة لمسؤول الذكاء الاصطناعي": "https://www.aljazeera.net/tech/2026/12/31/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D8%B2%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%B1%D8%AB-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9",
   "الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل ": "https://www.youm7.com/story/2026/12/31/%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-2026-%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%88%D8%A7%D8%AE%D8%AA%D8%A8%D8%A7%D8%B1-%D8%AA%D8%AD%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7/7675328",
-  "أقل سعر الدولار في البنوك الآن": "https://www.elbalad.news/7239939",
-  "التعنت ضده وارد.. يلا كورة يكشف مستقبل رضا سليم مع الأهلي": "https://www.yallakora.com/egyptian-league/3031/news/580595/%D8%A7%D9%84%D8%AA%D8%B9%D9%86%D8%AA-%D8%B6%D8%AF%D9%87-%D9%88%D8%A7%D8%B1%D8%AF-%D9%8A%D9%84%D8%A7-%D9%83%D9%88%D8%B1%D8%A9-%D9%8A%D9%83%D8%B4%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84-%D8%B1%D8%B6%D8%A7-%D8%B3%D9%84%D9%8A%D9%85-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%87%D9%84%D9%8A",
-  "رسميًا بعد الانخفاض بالبنوك.. سعر الدولار مقابل الجنيه المصر": "https://www.almasryalyoum.com/news/details/4454671",
-  "محافظ الإسكندرية لوالد فقيدي محطة صرف سموحة: «متعيطش يا حاج.": "https://www.almasryalyoum.com/news/details/4453960",
-  "محافظ الإسكندرية يعلن حزمة دعم لأسرتي ضحيتي حادث محطة سموحة ": "https://www.masrawy.com/news/news_regions/details/2026/12/31/3102090/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B9%D9%84%D9%86-%D8%AD%D8%B2%D9%85%D8%A9-%D8%AF%D8%B9%D9%85-%D9%84%D8%A3%D8%B3%D8%B1%D8%AA%D9%8A-%D8%B6%D8%AD%D9%8A%D8%AA%D9%8A-%D8%AD%D8%A7%D8%AF%D8%AB-%D9%85%D8%AD%D8%B7%D8%A9-%D8%B3%D9%85%D9%88%D8%AD%D8%A9-%D8%A7%D9%84%D9%82%D8%A8%D9%84%D9%8A%D8%A9-%D8%B5%D9%88%D8%B1",
-  "مجلس النواب يوافق نهائيا على تعديلات قانون الجمارك": "https://www.youm7.com/story/2026/12/29/%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D9%8A%D9%88%D8%A7%D9%81%D9%82-%D9%86%D9%87%D8%A7%D8%A6%D9%8A%D8%A7-%D8%B9%D9%84%D9%89-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84%D8%A7%D8%AA-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%AC%D9%85%D8%A7%D8%B1%D9%83/7673159",
-  "تطبيق زيادة المرتبات اليوم 1-1-2027.. موعد صرف مرتبات يناير ": "https://www.almasryalyoum.com/news/details/4454182",
-  "SRMG تطلق GOAT360 أول منتجاتها المطورة بالكامل بدعم الذكاء ا": "https://asharq.com/reports/207944/srmg-%D8%AA%D8%B7%D9%84%D9%82-goat360-%D8%A3%D9%88%D9%84-%D9%85%D9%86%D8%AA%D8%AC%D8%A7%D8%AA%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D8%A9-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A/",
-  "عام المعجزات والكوارث.. توقعات مثيرة لمسؤول الذكاء الاصطناعي": "https://www.aljazeera.net/tech/2026/12/31/%D8%B9%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B9%D8%AC%D8%B2%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%83%D9%88%D8%A7%D8%B1%D8%AB-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D8%AA-%D9%85%D8%AB%D9%8A%D8%B1%D8%A9"
+  "سعر الدولار في مصر اليوم السبت 2/1/2027": "https://alborsaanews.com/2027/01/02/2017424",
+  "موعد مباراة الأهلي المقبلة أمام الجونة في الدوري المصري": "https://jadwallive.com/news/24277",
+  "الأقباط متحدون - سعر الذهب اليوم السبت 2 يناير 2027 في مصر..": "https://www.copts-united.com/Article.php?I=6507&A=888799",
+  "سعر الدولار اليوم السبت 2-1-2027 في مصر خلال عطلة البنوك": "https://www.elbalad.news/7240328",
+  "سعر الدولار أمام الجنيه المصري اليوم السبت": "https://www.mubasher.info/news/21596143/%D8%B3%D8%B9%D8%B1-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AC%D9%86%D9%8A%D9%87-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A-%D8%A7%D9%84%D9%8A%D9%88%D9%85-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA",
+  "النشرة الصباحية من «المصري اليوم».. سعر الذهب والدولار وحالة": "https://www.almasryalyoum.com/news/details/4454831",
+  "فيديو| خبير: «المركزي المصري» قادر على التعامل مع أزمة الدول": "https://www.alghad.tv/%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%BA%D8%AF/news/%D9%81%D9%8A%D8%AF%D9%8A%D9%88%7C-%D8%AE%D8%A8%D9%8A%D8%B1%3A-%C2%AB%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%C2%BB-%D9%82%D8%A7%D8%AF%D8%B1-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%85%D8%B9-%D8%A3%D8%B2%D9%85%D8%A9-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D8%A7-%D9%84%D9%85-%D8%AA%D8%AA%D8%AF%D8%AE%D9%84-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9",
+  "بعد تأهل الأهلي.. 4 مواجهات نارية في ربع نهائي كأس مصر": "https://www.almasryalyoum.com/news/details/4454531",
+  "سعر الذهب اليوم الخميس 31-12-2026 في مصر بعد التراجع": "https://gate.ahram.org.eg/News/6043427.aspx",
+  "بث مباشر مباراة الزمالك والشرقية إنبى بكأس مصر": "https://www.youm7.com/story/2026/12/31/%D8%A8%D8%AB-%D9%85%D8%A8%D8%A7%D8%B4%D8%B1-%D9%85%D8%A8%D8%A7%D8%B1%D8%A7%D8%A9-%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83-%D9%88%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9-%D8%A5%D9%86%D8%A8%D9%89-%D8%A8%D9%83%D8%A3%D8%B3-%D9%85%D8%B5%D8%B1/7675449",
+  "من زيادة المعاشات ووثيقة المعلمين لانتخابات المهندسين.. حصاد": "https://gate.ahram.org.eg/News/6043388.aspx",
+  "«العمل» تحذر الشباب من عصابات النصب بشأن فرص توظيف بالخارج": "https://www.almasryalyoum.com/news/details/4454855",
+  "اختراق بالذكاء الاصطناعي يضرب شركة مرافق إيطالية ويسرق بيانا": "https://www.alarabiya.net/technology/cybersecurity-privacy/2027/01/02/%D8%A7%D8%AE%D8%AA%D8%B1%D8%A7%D9%82-%D8%A8%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%8A%D8%B6%D8%B1%D8%A8-%D8%B4%D8%B1%D9%83%D8%A9-%D9%85%D8%B1%D8%A7%D9%81%D9%82-%D8%A7%D9%8A%D8%B7%D8%A7%D9%84%D9%8A%D8%A9-%D9%88%D9%8A%D8%B3%D8%B1%D9%82-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1",
+  "6 كتب تساعدنا على استشراف مستقبل التكنولوجيا في 2027": "https://asharqbusiness.com/economics/161845/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88%D9%85%D8%B9%D8%B1%D9%83%D8%A9-%D8%A7%D9%84%D8%B3%D9%8A%D8%B7%D8%B1%D8%A9-6-%D9%83%D8%AA%D8%A8-%D8%AA%D8%B3%D8%AA%D8%B4%D8%B1%D9%81-%D9%85%D8%B3%D8%AA%D9%82%D8%A8%D9%84%D9%86%D8%A7/"
  }
 }
